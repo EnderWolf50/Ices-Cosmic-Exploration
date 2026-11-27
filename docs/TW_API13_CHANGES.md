@@ -46,15 +46,23 @@ Evidence for the 7.3 values:
 
 ## Build and package
 
+Build command, run from the repository root:
+
 ```bash
-dotnet build ICE/ICE.csproj -c Release "-p:DalamudLibPath=$DALAMUD_HOME/"
+dotnet restore ICE/ICE.csproj --locked-mode "-p:DalamudLibPath=$DALAMUD_HOME/" --nologo
+dotnet build ICE/ICE.csproj -c Release --no-restore "-p:DalamudLibPath=$DALAMUD_HOME/" --nologo
 ```
 
-`python api13/build_deploy.py` runs that build and checks the package. `--dry-run` also compares it with the deployed copy, and `--deploy` copies it. The deploy destination is `deployRoot` in the home repo's `.local/dalamud.json`, one folder above this repo. `ICE.dll` always shows as differing after a rebuild, because `ICE.csproj` writes the build time into `InformationalVersion`.
+Last verified build: 2026-11-27, commit `7dcdf25fe`:
+
+- `DalamudApiLevel`: 13.
+- `AssemblyVersion`: 1.0.0.7.
+- Package: `ICE/bin/Release/ICE/latest.zip`.
+- `latest.zip` SHA-256: `5d1e02d51bee6cd1a49e77f7a98b801123c977ebd2e1451f31f7e8ab6ee9edca`.
+
+`python api13/build_deploy.py` builds the same project and checks the package. `--dry-run` also compares it with the deployed copy, and `--deploy` copies it. The deploy destination is `deployRoot` in the home repo's `.local/dalamud.json`, one folder above this repo. `ICE.dll` always shows as differing after a rebuild, because `ICE.csproj` writes the build time into `InformationalVersion`.
 
 `DALAMUD_HOME` points at the API 13 Dalamud (`Dalamud.dll` 13.0.0.16 was used). The .NET 10 SDK compiles the C# 14 sources, and every project still targets .NET 9.
-
-Last package: `ICE/bin/Release/ICE/latest.zip`, `DalamudApiLevel` 13, `AssemblyVersion` 1.0.0.7, built 2026-11-27 (date from the package timestamp).
 
 ## Runtime verification
 
