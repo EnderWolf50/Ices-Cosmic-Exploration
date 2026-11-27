@@ -140,7 +140,12 @@ public static class CosmicMoonRegistry
         ResearchIconResource = "ICE.Resources.ResearchIcons.expert.png",
     };
 
+#if API13
+    // API 13: only the moons this client's game data has released (ICE/Api13/ContentGate.cs).
+    public static readonly CosmicMoonDefinition[] All = ContentGate.ReleasedMoons([Sinus, Phaenna, Oizys, Auxesia]);
+#else
     public static readonly CosmicMoonDefinition[] All = [Sinus, Phaenna, Oizys, Auxesia];
+#endif
 
     public static readonly IReadOnlyList<uint> TerritoryIds = All.Select(m => m.TerritoryId).ToArray();
 

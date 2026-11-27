@@ -9,8 +9,18 @@ namespace ICE.Ui.Debug_Tabs.Debug_Hud
     internal class Hud_ShopExchange
     {
         private static int BuyAmount = 1;
+#if API13
+        private static string? LastDump;
+#endif
         public static void Draw()
         {
+#if API13
+            // Writes the open window's AtkValues to a file, to re-map the layout after a client patch.
+            if (ImGui.Button("Dump ShopExchangeItem AtkValues"))
+                LastDump = Api13.AddonDump.DumpAtkValues("ShopExchangeItem") ?? "ShopExchangeItem is not open.";
+            if (LastDump != null)
+                ImGui.TextWrapped(LastDump);
+#endif
             if (ImGui.Button("Merge Items"))
             {
                 if (EzThrottler.Throttle("Merge Throttle"))

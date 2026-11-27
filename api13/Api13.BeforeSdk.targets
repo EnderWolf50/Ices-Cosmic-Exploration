@@ -1,0 +1,44 @@
+<Project>
+  <!-- Imported through BeforeMicrosoftNETSdkTargets: after each project body, before TFM inference. -->
+
+  <PropertyGroup>
+    <!-- Dalamud API 13 runs on .NET 9; upstream targets .NET 10 (API 14+). -->
+    <TargetFramework>net9.0-windows7.0</TargetFramework>
+    <!-- Upstream sources use C# 14 syntax; the .NET 10 compiler still emits .NET 9 assemblies. -->
+    <LangVersion Condition="'$(LangVersion)' != 'preview'">14.0</LangVersion>
+    <DalamudLibPath Condition="'$(DALAMUD_HOME)' != ''">$([MSBuild]::EnsureTrailingSlash('$(DALAMUD_HOME)'))</DalamudLibPath>
+  </PropertyGroup>
+
+  <!--
+    Submodules keep their own net10 packages.lock.json. Restoring them for net9 writes a
+    separate lock file under obj/ so the submodule working trees stay clean.
+  -->
+  <PropertyGroup Condition="'$(MSBuildProjectName)' != 'ICE'">
+    <NuGetLockFilePath>$(MSBuildProjectDirectory)/obj/api13.packages.lock.json</NuGetLockFilePath>
+  </PropertyGroup>
+
+  <!--
+    ICE: API13 guards the few upstream code paths that need 7.3 behaviour (grep "#if API13").
+    API 13 marks IUnlockState experimental (Dalamud001); API 14+ does not.
+  -->
+  <PropertyGroup Condition="'$(MSBuildProjectName)' == 'ICE'">
+    <DefineConstants>$(DefineConstants);API13</DefineConstants>
+    <NoWarn>$(NoWarn);Dalamud001</NoWarn>
+  </PropertyGroup>
+
+  <!--
+    Pictomancy 1.0.9 references KamiToolKit 1.1.2, which ships net10 binaries only.
+    KamiToolKit backs PctOptions.EnableKtkOutput (default false); ICE never enables it,
+    so the overlay node files are dropped and replaced by inert stubs. Api13Compat.cs also
+    maps two FFXIVClientStructs/Dalamud renames.
+  -->
+  <ItemGroup Condition="'$(MSBuildProjectName)' == 'Pictomancy'">
+    <PackageReference Remove="KamiToolKit" />
+    <Compile Remove="PctOverlayNode.cs;TextureImageNode.cs" />
+    <Compile Include="$(MSBuildThisFileDirectory)Pictomancy/Api13Compat.cs" Link="Api13/Api13Compat.cs" />
+  </ItemGroup>
+
+  <ItemGroup Condition="'$(MSBuildProjectName)' == 'NotificationMasterAPI'">
+    <Compile Include="$(MSBuildThisFileDirectory)NotificationMasterAPI/Api13Compat.cs" Link="Api13/Api13Compat.cs" />
+  </ItemGroup>
+</Project>

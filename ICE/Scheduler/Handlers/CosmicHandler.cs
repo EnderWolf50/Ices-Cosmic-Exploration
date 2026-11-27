@@ -35,6 +35,12 @@ namespace ICE.Utilities
 
         internal unsafe static bool IsMissionTimedOut()
         {
+#if API13
+            // API 13 (game 7.3) exposes no MassivePcContentTodos; this is upstream's 7.3 check
+            // from ICE 0.0.73.39 (9c95ac3, ICE/Utilities/CosmicHandler.cs).
+            var timeoutNode = AddonHelper.GetAtkTextNode("WKSMissionInfomation", 23);
+            return timeoutNode != null && timeoutNode->IsVisible();
+#else
             var c = UIState.Instance()->MassivePcContentTodo.Director;
             if (c != null)
             {
@@ -55,6 +61,7 @@ namespace ICE.Utilities
             {
                 return false;
             }
+#endif
         }
 
         public enum WKSEvents

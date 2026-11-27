@@ -97,6 +97,12 @@ internal class DebugWindow : Window
             ["ImGui Testing"] = () => UI_Test.Draw(),
             ["Sheet: Mission Rewards"] = () => Sheet_MissionRewards.Draw(),
         },
+#if API13
+        ["API13"] = new()
+        {
+            ["IPC Probe"] = () => Api13.IpcProbe.Draw(),
+        },
+#endif
     };
 
     private string _selectedGroup = "Hud";

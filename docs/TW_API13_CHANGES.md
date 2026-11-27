@@ -1,0 +1,79 @@
+# ICE Taiwan API 13 maintenance
+
+## Lineage
+
+- Upstream: <https://github.com/LeontopodiumNivale14/Ices-Cosmic-Exploration> (remote `origin`, default branch `Main-Branch`).
+- Base: `cf564300b693874c04af54ff9852e3564224f670` "Last patch", committed 2026-11-20, no tag. It is ICE 1.0.0.7 on `Dalamud.NET.Sdk/15.0.0` (API 15) and the current tip of `origin/Main-Branch`. Unlike the other plugin forks, this branch backports the latest upstream revision to API 13 instead of stopping at the last API 13 revision.
+- Last API 13 revision: `9c95ac350de6ab483c0d0448acbf6cb01f44c38a` "Last thing for 7.4" (2025-12-17), ICE 0.0.73.39, `net9.0-windows7.0`, `DalamudPackager` 13.1.0. The local `api13` branch points at it. Its child `56bee42` "Got it "up", need to fix some internals" (2025-12-17) moves to `net10.0-windows8.0` and `DalamudPackager` 14.0.0. `git log -G'Dalamud.NET.Sdk|DalamudApiLevel' origin/Main-Branch` finds `bb65c7f` "Update to 7.4 [Pre-Release]" (2025-12-19) as the first commit after it, moving `Dalamud.NET.Sdk/13.0` to `14.0`. The range from the base to `origin/Main-Branch` is empty, because the base is the tip.
+- Compared against: remote `cycleapple` (<https://github.com/cycleapple/Ices-Cosmic-Exploration>), a Traditional Chinese fork with branches `api13-tw` (tip `45c08c0`, 2026-11-20), `api13-next-evaluation`, and `api14-tw`. `api13-tw` and `api14-tw` fork from upstream `f3b7a69` (2025-12-15). This branch takes no code from it. In particular, the Taiwan-only NPC ID variants that downstream forks added are not needed (see Runtime verification).
+
+## Changes
+
+All uncommitted. The submodule additions are staged. The rest are unstaged or untracked.
+
+- `.gitmodules`, `ECommons`, `ffxiv_pictomancy`: add NightmareXIV/ECommons and sourpuh/ffxiv_pictomancy as submodules, so both build from source for .NET 9. The ECommons 3.2.1.15 NuGet package is net10, and its source needs API 15. ECommons is checked out at `b606bd0` on NightmareXIV's `tw13` branch, its API 13 branch for Taiwan, which also carries the 7.3 addon `AtkValues` indices. The staged gitlink still records `cd1a88d`. Pictomancy is at `c5fb722` (1.0.9), the version upstream ICE references for `PctDxParams` and `PctContext`.
+- `Directory.Build.props`, `api13/Api13.BeforeSdk.targets` (new): retarget every project, submodules included, to `net9.0-windows7.0` before the SDK infers the framework. They set C# 14, derive `DalamudLibPath` from `DALAMUD_HOME`, and write submodule lock files to `obj/api13.packages.lock.json` so submodule working trees stay clean. For ICE they define `API13` and suppress `Dalamud001`, because API 13 marks `IUnlockState` experimental. Submodule sources stay untouched. OtterGui, Glamourer.Api, and NotificationMasterAPI keep upstream's pins and build from source for net9.
+- `ICE/ICE.csproj`: `Dalamud.NET.Sdk/15.0.0` to `13.0.0`, `net10.0-windows8.0` to `net9.0-windows7.0`, and `DalamudPackager` 15.0.0 to 13.1.0. ECommons 3.2.1.15 and Pictomancy 1.0.9 change from NuGet packages to project references on the submodules. `TerraFX.Interop.Windows` 10.0.26100.6 is net10-only, so ICE references the copy Dalamud ships.
+- `ICE/packages.lock.json`: regenerated for `net9.0-windows7.0`, without the ECommons, Pictomancy, TerraFX.Interop.Windows, and KamiToolKit packages.
+- `api13/Pictomancy/Api13Compat.cs` (new): KamiToolKit 1.1.2 is net10-only, so its two overlay files are dropped and stubbed. ICE never sets `EnableKtkOutput`. It also maps the `ISigScanner` namespace and reads `RenderTargetManager.DepthStencil` as API 13's `Unk70`, which both builds place at 0x70.
+- `api13/NotificationMasterAPI/Api13Compat.cs` (new): adds `HasFunction` for the five-argument call gate that API 13 lacks.
+- `ICE/Api13/` (new): `WksCompat.cs` puts `WKSManager.State` at its 7.3 offsets and defines `MissionRank`. `SheetCompat.cs` maps Lumina column names. `UiCompat.cs` maps Dalamud and ECommons UI members. `ContentGate.cs` hides the moons the client's game data has not released. `AddonDump.cs` writes an addon's `AtkValues` to a file. `IpcProbe.cs` adds the IPC probe described under Runtime verification. `GlobalUsings.cs` imports `ICE.Api13`.
+- `ICE/Utilities/Cosmic_Helper/WKSMissionState.cs`: `MissionStateCorrect` uses the 7.3 record layout, with Score at +8 (16-bit), Rank at +12, CollectedTotal at +18, and CollectedIndividual at +20. `EffectiveScore` is the 16-bit score. Upstream's 7.5 layout uses +12, +16, +22, and +24 with a 32-bit score.
+- `ICE/Scheduler/Tasks/Task_AbandonMission.cs`, `Task_CheckScore.cs`, `Task_Gather.cs`, `Task_TurninMission.cs`: alias `MissionRank` to `ICE.Api13.MissionRank`.
+- `ICE/ICE.cs`: adds an `OnTerritoryChange(ushort)` overload, because API 13 raises `TerritoryChanged` with a `ushort`.
+- `ICE/Scheduler/Handlers/CosmicHandler.cs`: under `API13`, `IsMissionTimedOut` checks whether text node 23 of `WKSMissionInfomation` is visible. API 13 exposes no `MassivePcContentTodo`, and this is upstream's 7.3 check from ICE 0.0.73.39 (`9c95ac3`).
+- `ICE/Ui/Debug_Tabs/Debug_CS/CS_TimerInfo.cs`: the debug timer tab shows that `MassivePcContentTodos` is not mapped in the API 13 build.
+- `ICE/Scheduler/Tasks/Task_NavmeshMove.cs`, `ICE/Ui/Debug_Tabs/Debug_Hud/Hud_Aethernet.cs`: skip the `WKSAetheryte` aethernet table, because 7.3 game data has no `WKSAetheryte` sheet.
+- `ICE/Utilities/Cosmic_Helper/AgentWKSMissionEx.cs`: skips the `GetMasterMissions` signature scan, which has no match in the Taiwan binary. 7.3 has no master missions, so `GetMasterMissions` returns false.
+- `ICE/Utilities/Cosmic_Helper/CosmicMissionLists.cs`, `CustomNotes.cs`, `ICE/Ui/OverlayWindow.cs`: skip mission IDs that 7.3 game data lacks. The hand-written lists and notes name 7.4+ missions, for example 1389 to 1592, and saved config can name them too.
+- `ICE/Utilities/Cosmic_Helper/RedAlert_Selection.cs`: skips critical spots 101 and up (Oizys and Auxesia), which 7.3 game data lacks.
+- `ICE/Utilities/Cosmic_Helper/CosmicMoonRegistry.cs`: `All` keeps only the moons `ContentGate.ReleasedMoons` reports as released.
+- `ICE/Ui/MainUi/SelectableSidebar.cs`: calls `IconButtonWithText` without a size, because ECommons `tw13` has no size parameter.
+- `ICE/Ui/DebugWindow.cs`: adds an **API13** group with the **IPC Probe** tab.
+- `ICE/Utilities/ShopExchangeItem.cs`: uses the 7.3 `ShopExchangeItem` layout, where every list starts two entries before upstream's 7.5 index (item IDs 1064, category icons 210, owned quantity 698, callback indices 1308, required amounts 2773, required items 3139). `ShopItemInfo.Select` fires only when the callback index points back at the same item ID. The item list returns empty when the window holds fewer values than its rows need.
+- `ICE/Scheduler/Tasks/Task_BuyCosmoItems.cs`: stops when a booklet does not cost the planet token or the mount does not cost booklets, since either means a misread row.
+- `ICE/Ui/Debug_Tabs/Debug_Hud/Hud_ShopExchange.cs`: adds a button that dumps the open `ShopExchangeItem` window's `AtkValues` through `AddonDump`, to re-map the layout after a client patch. The **Token Exchange** tab of `/ice d` shows it.
+- `api13/build_deploy.py` (new): builds, checks the package, compares it with the deployed copy (`--dry-run`), and deploys it (`--deploy`).
+- `AGENTS.md`, `docs/TW_API13_CHANGES.md`: this record.
+
+Evidence for the 7.3 values:
+
+- Game data: Taiwan client game version 2026.11.05. `TerritoryType` 1310 (Oizys) and 1319 (Auxesia) exist with `PlaceName` 0. 1237 and 1291 name 5219 and 5301. `WKSMissionUnit` has rows 0 to 1072, and upstream's Auxesia block starts at 1370. `WKSAetheryte` is absent.
+- `WKSManager`: the API 13 FFXIVClientStructs layout (`CurrentMissionUnitRowId` 0xC10, `FishingBait` 0xC4C, `_scores` 0xD68) equals aers/FFXIVClientStructs `3f7b3d71c` (2025-09). The 7.4 revision `9e5899625` maps the mission record at 0xC18 with Score +8, Rank +12, CollectedTotal +18, CollectedIndividual +20, and FishingBait +60. 7.3 has the same +60, so the record is taken as the 7.4 one at 0xC10.
+- Lumina columns: byte offsets read from both Lumina.Excel builds, the `.exh` column tables of the Taiwan data, and upstream's own 7.3 code in ICE 0.0.73.39 (`9c95ac3`). `ICE/Api13/SheetCompat.cs` quotes them per field.
+- Signatures in `AgentWKSMissionEx`, scanned in the Taiwan `ffxiv_dx11.exe`: `GetCriticalMissions` 1 hit, `JobIndexToClassJobId` 1 hit, `GetMasterMissions` 0 hits, and the `WKSAetheryte` static address 1 hit. Only the aethernet path that API 13 disables reads that address.
+- `ShopExchangeItem`: a Taiwan client dump of the Phaenna booklet exchange, with two rows (mount 47336 for 60 booklets, booklet 47343 for 100 tokens 47594). The row count stays at index 3. Owned quantity 698 follows the same two-entry shift, but the dump showed only zeros there.
+
+## Build and package
+
+```bash
+dotnet build ICE/ICE.csproj -c Release "-p:DalamudLibPath=$DALAMUD_HOME/"
+```
+
+`python api13/build_deploy.py` runs that build and checks the package. `--dry-run` also compares it with the deployed copy, and `--deploy` copies it. The deploy destination is `deployRoot` in the home repo's `.local/dalamud.json`, one folder above this repo. `ICE.dll` always shows as differing after a rebuild, because `ICE.csproj` writes the build time into `InformationalVersion`.
+
+`DALAMUD_HOME` points at the API 13 Dalamud (`Dalamud.dll` 13.0.0.16 was used). The .NET 10 SDK compiles the C# 14 sources, and every project still targets .NET 9.
+
+Last package: `ICE/bin/Release/ICE/latest.zip`, `DalamudApiLevel` 13, `AssemblyVersion` 1.0.0.7, built 2026-11-27 (date from the package timestamp).
+
+## Runtime verification
+
+Confirmed in game on the Taiwan client:
+
+- 2026-11-27: ICE finds the cosmic hub NPCs by upstream's IDs for the relic turn-in.
+- 2026-11-27: the IPC probe baseline was 60 Ok, 1 Mismatch, and 25 NotRegistered.
+- ICE loads and runs missions, but three groups of IPC calls to Artisan and AutoHook fail silently (date not recorded). The home repo's `docs/ice-ipc-compat-api13.md` plans the fix.
+
+The IPC probe is at `/ice d`, **API13**, **IPC Probe** (`ICE/Api13/IpcProbe.cs`). It lists every `[EzIPC]` subscriber of the Artisan, AutoHook, vnavmesh, Lifestream, visland, PandorasBox, and NotificationMaster wrappers, and compares its delegate type with the delegate the provider registered on that call gate. It reads only Dalamud's call gate channel and invokes nothing. It also writes the results to `api13-ipc-probe-<time>.txt` in ICE's config directory.
+
+Pending, each needing an in-game check:
+
+1. Score, rank, and collected counts from the 7.3 mission record. Turn-in decisions depend on them.
+2. The `GetCriticalMissions` and `JobIndexToClassJobId` functions behind the unique signature hits.
+3. `CosmicHandler` reads the WKSMission tab from `AtkValues[27]`.
+4. The mission timeout from `WKSMissionInfomation` text node 23, upstream's 7.3 check.
+5. Dependent plugins (vnavmesh, Lifestream, Artisan, AutoHook) at their API 13 versions.
+
+## Rebase policy
+
+Not recorded. Every API 13 change sits in the `#if API13` guards, `ICE/Api13/`, `api13/`, and the files listed under Changes.

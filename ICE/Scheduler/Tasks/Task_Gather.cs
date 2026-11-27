@@ -11,7 +11,7 @@ using System.Collections.Generic;
 using static ECommons.UIHelpers.AddonMasterImplementations.AddonMaster;
 using static ICE.ConfigFiles.Config;
 using static ICE.Ui.MainUi.Settings.GatherSettings;
-using MissionRank = FFXIVClientStructs.FFXIV.Client.Game.WKS.WKSMissionModule.MissionRank;
+using MissionRank = ICE.Api13.MissionRank; // API 13: see ICE/Api13/WksCompat.cs
 
 namespace ICE.Scheduler.Tasks
 {

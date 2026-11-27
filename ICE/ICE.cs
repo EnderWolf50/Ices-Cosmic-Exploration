@@ -181,6 +181,11 @@ public sealed partial class ICE : IDalamudPlugin
         }
     }
 
+#if API13
+    // API 13 raises TerritoryChanged with a ushort.
+    private void OnTerritoryChange(ushort TerritoryId) => OnTerritoryChange((uint)TerritoryId);
+
+#endif
     private void OnTerritoryChange(uint TerritoryId)
     {
         bool isInCosmic = PlayerHelper.IsInCosmicZone();

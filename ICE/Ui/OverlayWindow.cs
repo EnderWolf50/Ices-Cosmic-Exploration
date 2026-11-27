@@ -311,7 +311,13 @@ namespace ICE.Ui
                         if (!mission.Value.Enabled)
                             continue;
 
+#if API13
+                        // Saved config can name missions that 7.3 game data lacks.
+                        if (!CosmicHelper.SheetMissionDict.TryGetValue(mission.Key, out var sheetInfo))
+                            continue;
+#else
                         var sheetInfo = CosmicHelper.SheetMissionDict[mission.Key];
+#endif
                         if (sheetInfo.Weather == CosmicWeather.None)
                             continue;
 

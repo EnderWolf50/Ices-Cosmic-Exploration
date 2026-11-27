@@ -22,6 +22,9 @@ namespace ICE.Ui.Debug_Tabs.Debug_CS
 
         private static unsafe void TimerUpdate()
         {
+#if API13
+            ImGuiEx.Text("MassivePcContentTodos is not mapped in the API 13 build.");
+#else
             var c = UIState.Instance()->MassivePcContentTodo.Director;
             if (c != null)
             {
@@ -38,6 +41,7 @@ namespace ICE.Ui.Debug_Tabs.Debug_CS
                     }
                 }
             }
+#endif
         }
     }
 }

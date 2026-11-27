@@ -546,6 +546,14 @@ namespace ICE.Scheduler.Tasks
 
                         int maxExchange = 9;
                         var bookletShop = shopExchange.ItemInfo.Where(x => x.ItemId == tokenInfo.bookletId).FirstOrDefault();
+#if API13
+                        // A booklet costs planet tokens; any other price means the row was misread.
+                        if (bookletShop != null && (bookletShop.ExchangeItems.Count == 0 || bookletShop.ExchangeItems[0].ItemId != tokenInfo.tokenId))
+                        {
+                            IceLogging.Error($"Booklet row {tokenInfo.bookletId} does not cost token {tokenInfo.tokenId}; stopping.", tag);
+                            return true;
+                        }
+#endif
                         if (bookletShop != null)
                         {
                             long buyAmountLong = tokenCount / bookletShop.ExchangeItems[0].RequiredAmount;
@@ -636,6 +644,14 @@ namespace ICE.Scheduler.Tasks
                         int maxExchange = 1;
 
                         var mountShop = shopExchange.ItemInfo.Where(x => x.ItemId == tokenInfo.mountId).FirstOrDefault();
+#if API13
+                        // The mount costs booklets; any other price means the row was misread.
+                        if (mountShop != null && (mountShop.ExchangeItems.Count == 0 || mountShop.ExchangeItems[0].ItemId != tokenInfo.bookletId))
+                        {
+                            IceLogging.Error($"Mount row {tokenInfo.mountId} does not cost booklet {tokenInfo.bookletId}; stopping.", tag);
+                            return true;
+                        }
+#endif
                         if (mountShop != null)
                         {
                             long buyAmountLong = mountCount / mountShop.ExchangeItems[0].RequiredAmount;

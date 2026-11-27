@@ -1,0 +1,10 @@
+<Project>
+  <!--
+    API 13 backport of upstream ICE. Every project under this repository, including the
+    submodules, picks up api13/Api13.BeforeSdk.targets right before the .NET SDK infers the
+    target framework, so the submodule sources stay untouched. See docs/TW_API13_CHANGES.md.
+  -->
+  <PropertyGroup>
+    <BeforeMicrosoftNETSdkTargets Condition="'$(BeforeMicrosoftNETSdkTargets)' == ''">$(MSBuildThisFileDirectory)api13/Api13.BeforeSdk.targets</BeforeMicrosoftNETSdkTargets>
+  </PropertyGroup>
+</Project>

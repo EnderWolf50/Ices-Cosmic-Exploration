@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<Project Sdk="Dalamud.NET.Sdk/15.0.0">
+<Project Sdk="Dalamud.NET.Sdk/13.0.0">
 
 	<PropertyGroup>
 		<Version>1.0.0.7</Version>
@@ -8,7 +8,7 @@
 		<PackageLicenseExpression>AGPL-3.0-or-later</PackageLicenseExpression>
 		<IsPackable>true</IsPackable>
 		<RootNamespace>ICE</RootNamespace>
-		<TargetFramework>net10.0-windows8.0</TargetFramework>
+		<TargetFramework>net9.0-windows7.0</TargetFramework>
 		<InformationalVersion>$([System.DateTime]::UtcNow.ToString("yyyy\-MM\-dd HH\:mm\:ss"))</InformationalVersion>
 		<IncludeSourceRevisionInInformationalVersion>false</IncludeSourceRevisionInInformationalVersion>
 		<NoWarn>CS8618; CS8625; CS8629; </NoWarn>
@@ -57,19 +57,27 @@
 	</ItemGroup>
 
 	<ItemGroup>
-		<PackageReference Include="ECommons" Version="3.2.1.15" />
 		<PackageReference Include="NAudio" Version="2.3.0" />
-		<PackageReference Include="Pictomancy" Version="1.0.9" />
-		<PackageReference Include="TerraFX.Interop.Windows" Version="10.0.26100.6" />
 	</ItemGroup>
 
 	<ItemGroup>
+		<!-- API 13: TerraFX.Interop.Windows 10.0.26100.6 is net10-only; use the copy Dalamud ships. -->
+		<Reference Include="TerraFX.Interop.Windows">
+			<HintPath>$(DalamudLibPath)TerraFX.Interop.Windows.dll</HintPath>
+			<Private>false</Private>
+		</Reference>
+	</ItemGroup>
+
+	<ItemGroup>
+		<!-- API 13: ECommons 3.2.1.15 and Pictomancy 1.0.9 ship net10 NuGet binaries; build them from the pinned submodules. -->
+		<ProjectReference Include="..\ECommons\ECommons\ECommons.csproj" />
+		<ProjectReference Include="..\ffxiv_pictomancy\Pictomancy\Pictomancy.csproj" />
 		<ProjectReference Include="..\OtterGui\OtterGui.csproj" />
 		<ProjectReference Include="..\Glamourer.Api\Glamourer.Api.csproj" />
 	</ItemGroup>
 
 	<ItemGroup>
-		<PackageReference Update="DalamudPackager" Version="15.0.0" />
+		<PackageReference Update="DalamudPackager" Version="13.1.0" />
 		<PackageReference Update="DotNet.ReproducibleBuilds" Version="2.0.5" />
 	</ItemGroup>
 

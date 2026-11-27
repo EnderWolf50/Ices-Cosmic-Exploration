@@ -1,7 +1,7 @@
 ﻿using ECommons.GameHelpers;
 using FFXIVClientStructs.FFXIV.Client.Game.WKS;
 using ICE.Utilities.Cosmic_Helper;
-using MissionRank = FFXIVClientStructs.FFXIV.Client.Game.WKS.WKSMissionModule.MissionRank;
+using MissionRank = ICE.Api13.MissionRank; // API 13: see ICE/Api13/WksCompat.cs
 
 namespace ICE.Scheduler.Tasks
 {

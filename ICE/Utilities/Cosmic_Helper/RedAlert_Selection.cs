@@ -302,6 +302,11 @@ public static partial class CosmicHelper
     }
     private static void CriticalUpdate(CriticalInfo details, uint key)
     {
+#if API13
+        // Oizys and Auxesia critical spots (101+) are absent from 7.3 game data.
+        if (!GatheringUtil.CriticalSpots.ContainsKey(key))
+            return;
+#endif
         GatheringUtil.CriticalSpots[key].WorldCords = details.RawLocation;
         GatheringUtil.CriticalSpots[key].NpcSelector = details.NpcSelection;
     }

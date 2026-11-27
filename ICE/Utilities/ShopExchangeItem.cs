@@ -12,6 +12,16 @@ public unsafe class ShopExchangeItem : AddonMasterBase<AtkUnitBase>
     public ShopExchangeItem(void* addon) : base(addon) { }
 
     public uint NumEntries => Addon->AtkValues[3].UInt;
+
+#if API13
+    // 7.3 layout, mapped from a Taiwan client dump of the Phaenna booklet exchange
+    // (docs/TW_API13_CHANGES.md): every list starts two entries before upstream's 7.5 index.
+    private const int ItemIdBase = 1064, CategoryIconBase = 210, QuantityBase = 698, IndexBase = 1308,
+        RequiredAmountBase = 2773, TradeItemBase = 3139;
+#else
+    private const int ItemIdBase = 1066, CategoryIconBase = 212, QuantityBase = 700, IndexBase = 1310,
+        RequiredAmountBase = 2775, TradeItemBase = 3141;
+#endif
     public class ShopItemInfo(ShopExchangeItem master)
     {
         public uint ItemId;
@@ -21,6 +31,14 @@ public unsafe class ShopExchangeItem : AddonMasterBase<AtkUnitBase>
         public List<ExchangableItems> ExchangeItems;
         public void Select(int amount = 1)
         {
+#if API13
+            // Fire only when the callback index points back at this item's row.
+            if (Index >= master.NumEntries || master.Addon->AtkValues[ItemIdBase + (int)Index].UInt != ItemId)
+            {
+                global::ICE.Utilities.Cosmic_Helper.IceLogging.Error($"Exchange row check failed for item {ItemId} (index {Index}); nothing bought.", "[ShopExchangeItem]");
+                return;
+            }
+#endif
             Callback.Fire(master.Base, true, 0, Index, amount);
         }
     }
@@ -36,23 +54,31 @@ public unsafe class ShopExchangeItem : AddonMasterBase<AtkUnitBase>
         get
         {
             var ret = new List<ShopItemInfo>();
+#if API13
+            // Never read past the values the window actually holds.
+            if (TradeItemBase + NumEntries * 3 > Addon->AtkValuesCount)
+            {
+                global::ICE.Utilities.Cosmic_Helper.IceLogging.Error($"ShopExchangeItem holds {Addon->AtkValuesCount} values, fewer than {NumEntries} rows need.", "[ShopExchangeItem]");
+                return [];
+            }
+#endif
             for (int i = 0; i < NumEntries; i++)
             {
-                var itemId = Addon->AtkValues[1066 + (i * 1)].UInt;
+                var itemId = Addon->AtkValues[ItemIdBase + (i * 1)].UInt;
 
-                var categoryIconId = Addon->AtkValues[212 + (i * 1)].UInt;
-                var quantity = Addon->AtkValues[700 + (i * 1)].UInt;
-                var index = Addon->AtkValues[1310 + (i * 1)].UInt;
+                var categoryIconId = Addon->AtkValues[CategoryIconBase + (i * 1)].UInt;
+                var quantity = Addon->AtkValues[QuantityBase + (i * 1)].UInt;
+                var index = Addon->AtkValues[IndexBase + (i * 1)].UInt;
 
                 List<ExchangableItems> reqItems = new();
                 for (int x = 0; x < 3; x++)
                 {
                     int location = (i * 3) + x;
 
-                    var tradeItemId = Addon->AtkValues[3141 + location].UInt;
+                    var tradeItemId = Addon->AtkValues[TradeItemBase + location].UInt;
                     if (tradeItemId != 0)
                     {
-                        var requiredAmount = Addon->AtkValues[2775 + location].UInt;
+                        var requiredAmount = Addon->AtkValues[RequiredAmountBase + location].UInt;
                         reqItems.Add(new() { ItemId = tradeItemId, RequiredAmount = requiredAmount });
                     }
                 }

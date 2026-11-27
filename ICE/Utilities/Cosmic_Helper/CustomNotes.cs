@@ -135,7 +135,14 @@ public static partial class CosmicHelper
 
         foreach (var mission in notesDictonary)
         {
+#if API13
+            // The notes also cover 7.4+ missions (e.g. 1389-1592) that 7.3 game data lacks.
+            if (!SheetMissionDict.TryGetValue(mission.Key, out var sheetMission))
+                continue;
+            sheetMission.BestSPM = mission.Value;
+#else
             SheetMissionDict[mission.Key].BestSPM = mission.Value;
+#endif
         }
     }
 

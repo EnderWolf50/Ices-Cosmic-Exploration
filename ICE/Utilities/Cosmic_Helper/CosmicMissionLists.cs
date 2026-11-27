@@ -79,11 +79,20 @@ public static class CosmicMissionLists
                 UnlockMissionIds.Add(missionId);
         }
 
+#if API13
+        // The manual lists also name 7.4+ missions that 7.3 game data lacks.
+        foreach (var id in ManualUnlockAdditions.Where(CosmicHelper.SheetMissionDict.ContainsKey))
+            UnlockMissionIds.Add(id);
+
+        foreach (var id in ManualQuickLevelAdditions.Where(CosmicHelper.SheetMissionDict.ContainsKey))
+            QuickLevelMissionIds.Add(id);
+#else
         foreach (var id in ManualUnlockAdditions)
             UnlockMissionIds.Add(id);
 
         foreach (var id in ManualQuickLevelAdditions)
             QuickLevelMissionIds.Add(id);
+#endif
     }
 
     public static bool IsUnlockMission(uint missionId) => UnlockMissionIds.Contains(missionId);

@@ -562,6 +562,10 @@ namespace ICE.Scheduler.Tasks
         public static Dictionary<uint, WKSAetherInfo> MoonAethernet = new();
         private static void UpdateDict()
         {
+#if API13
+            // The WKSAetheryte sheet (cosmic hub aethernet) is absent from 7.3 game data.
+            return;
+#else
             if (MoonAethernet.Count == 0)
             {
                 var wksAetheryteSheet = Svc.Data.GetExcelSheet<WKSAetheryte>();
@@ -584,6 +588,7 @@ namespace ICE.Scheduler.Tasks
                     };
                 }
             }
+#endif
         }
 
         public static void Enqueue_NavmeshTask(Vector3 destination, bool waitForBusy = true, float distance = 2.0f)
