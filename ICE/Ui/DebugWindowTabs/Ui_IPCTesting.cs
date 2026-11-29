@@ -149,15 +149,15 @@ namespace ICE.Ui.DebugWindowTabs
                 baitSwapped = await TaskSwapBait(baitId);
             });
 
-            _ = Task.Run(async () =>
+            _ = Task.Run(() =>
             {
-                await P.AutoHook.SwapBaitById(baitId);
+                P.AutoHook.SwapBaitById(baitId);
             });
         }
 
         private static async Task<bool> TaskSwapBait(uint bait)
         {
-            return await P.AutoHook.SwapBaitById(bait);
+            return await Task.FromResult(P.AutoHook.SwapBaitById(bait));
         }
     }
 }
