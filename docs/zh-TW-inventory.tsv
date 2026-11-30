@@ -587,7 +587,7 @@ ad24f26ec0	ICE/Scheduler/Tasks/Task_CheckMissions.cs	116	internal-id	-	Recheck s
 1bbaddd20c	ICE/Scheduler/Tasks/Task_CheckMissions.cs	173	log	-	Current TerritoryID: {0}			
 72ee944495	ICE/Scheduler/Tasks/Task_CheckMissions.cs	306	log	-	We're missing a mission from the config, please report back so I can fix this.\n			
 ed8f963e0a	ICE/Scheduler/Tasks/Task_CheckMissions.cs	307	log	-	MissionID: {0} | Job (First) {1} | Rank: {2}	Job=特職技能#Addon:684:0;Job=特職#Addon:804:0		
-bbf3d50f51	ICE/Scheduler/Tasks/Task_CheckMissions.cs	315	translate	P0	"""Only selected missions"" is enabled for Relic Grind, but no selected missions match your current job. Please select missions for this job, switch jobs, or disable the option."		Relic Grind 已啟用「Only selected missions」，但沒有符合目前職業的所選任務。請為此職業選擇任務、切換職業，或停用此選項。	
+bbf3d50f51	ICE/Scheduler/Tasks/Task_CheckMissions.cs	315	translate	P0	"""Only selected missions"" is enabled for Relic Grind, but no selected missions match your current job. Please select missions for this job, switch jobs, or disable the option."		Relic Grind 已啟用「僅所選任務」，但沒有符合目前職業的所選任務。請為此職業選擇任務、切換職業，或停用此選項。	
 299c85fd36	ICE/Scheduler/Tasks/Task_CheckMissions.cs	315	preserve	-	[I.C.E.]			
 1a31d5ba78	ICE/Scheduler/Tasks/Task_CheckMissions.cs	323	log	-	We currently have no viable missions... which is odd. Please make sure you have some enabled, or report back if this is incorrect\n			
 ebf33f6aae	ICE/Scheduler/Tasks/Task_CheckMissions.cs	324	log	-	Config Mode: {0} | Mode going into this: {1}			
@@ -3337,10 +3337,10 @@ e505df1d89	ICE/Ui/MainUi/HelpFolder/Tips_Folder/ModeSelection.cs	64	translate	P1
 b896a56b2a	ICE/Ui/MainUi/HelpFolder/Tips_Folder/ModeSelection.cs	73	translate	P1	A mode designed to automate mission selection for relic progression with minimal intervention. 	Mission Selection=任務領取#Addon:16746:0	此模式能在最少介入下，為宇宙工具進度自動化任務領取。	
 891c2de29e	ICE/Ui/MainUi/HelpFolder/Tips_Folder/ModeSelection.cs	74	translate	P1	It scans all available missions, evaluates the experience each one provides, and picks whichever 		它會掃描所有可接的任務，評估每個任務提供的經驗值，並挑選	
 ea01f5c55e	ICE/Ui/MainUi/HelpFolder/Tips_Folder/ModeSelection.cs	75	translate	P1	yields the most for your current level.		對你目前等級收益最高的任務。	
-a59f7e5374	ICE/Ui/MainUi/HelpFolder/Tips_Folder/ModeSelection.cs	77	translate	P1	If you're high enough level to need the next rank category but haven't unlocked it yet 	Next Rank=距離下一個段位#Addon:12380:0;Next Rank=下一等級#Addon:13819:0	如果你的等級已需要下一等級的任務類別但還沒解鎖	
+a59f7e5374	ICE/Ui/MainUi/HelpFolder/Tips_Folder/ModeSelection.cs	77	translate	P1	If you're high enough level to need the next rank category but haven't unlocked it yet 	!Next Rank=距離下一個段位#Addon:12380:0;!Next Rank=下一等級#Addon:13819:0	如果你的等級已需要下一階的任務類別但還沒解鎖	
 c83b9718f5	ICE/Ui/MainUi/HelpFolder/Tips_Folder/ModeSelection.cs	78	translate	P1	(e.g. Rank D completed but Rank C not yet unlocked), make sure to unlock it manually before starting.		（例如 D 階已完成但 C 階尚未解鎖），開始前請務必手動解鎖。	
 7c270d560d	ICE/Ui/MainUi/HelpFolder/Tips_Folder/ModeSelection.cs	79	translate	P1	Note: this mode does not swap planets for you. Each planet also has an exp cap:		注意：此模式不會替你切換星球。每顆星球也有經驗值上限：	
-1c49aef06b	ICE/Ui/MainUi/HelpFolder/Tips_Folder/ModeSelection.cs	80	translate	P1	Sinus   — Rank IV Max	!IV=肆型#Addon:4375:0	Sinus   — 最高 Rank IV	
+1c49aef06b	ICE/Ui/MainUi/HelpFolder/Tips_Folder/ModeSelection.cs	80	translate	P1	Sinus   — Rank IV Max	!IV=肆型#Addon:4375:0	渴望灣 — 最高 Rank IV	
 7b025515b0	ICE/Ui/MainUi/HelpFolder/Tips_Folder/ModeSelection.cs	81	translate	P1	Phaenna — Rank V Max	Phaenna=行星法恩娜#Addon:16904:0	行星法恩娜 — 最高 Rank V	
 41e048ccf8	ICE/Ui/MainUi/HelpFolder/Tips_Folder/ModeSelection.cs	82	translate	P1	Oizys   — Rank VI Max		Oizys   — 最高 Rank VI	
 88c9f590db	ICE/Ui/MainUi/HelpFolder/Tips_Folder/ModeSelection.cs	83	translate	P1	Auxesia - Rank VII Max		Auxesia - 最高 Rank VII	
@@ -3645,7 +3645,7 @@ a8da2de462	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1103	tran
 4e7db8ac58	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1108	internal-id	-				
 015db0ab2f	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1116	translate	P1	Quick Turnin		快速遞交	
 beed1f506c	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1123	translate	P1	Will turnin the mission as soon as it can\n		會盡快遞交任務\n	
-0ad510a797	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1124	translate	P1	Very useful for quick score farming, mount tokens.\n		非常適合快速刷評價、坐騎代幣。\n	
+0ad510a797	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1124	translate	P1	Very useful for quick score farming, mount tokens.\n		非常適合快速刷分數、坐騎代幣。\n	
 aa7bac8312	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1125	translate	P1	For BTN/MIN, this will gather the non-collectable item		對園藝師／採掘師而言，這會採集非收藏品的物品	
 3fce684ae5	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1141	internal-id	-	Mission_{0}			
 57e8b33c80	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1152	internal-id	-				
@@ -3685,7 +3685,7 @@ bfad74f3b0	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1416	tran
 2df406cf93	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1433	translate	P1	Allows testing to make sure that you have the preset name\n		用來測試你的預設名稱\n	
 39acbaa02f	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1434	translate	P1	typed in correctly. This is *case* specific so		是否輸入正確。這會區分*大小寫*，所以	
 a8e2006afc	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1437	translate	P1	Clear Profile	profile=設定檔#glossary	清除設定檔	
-adb7c4fddf	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1456	translate	P1	Best Score Per Minute		每分鐘最高評價	
+adb7c4fddf	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1456	translate	P1	Best Score Per Minute		每分鐘最高分數	
 5712eb6b6f	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1456	translate	P1	Sequence		連續任務	
 03fa9dbaed	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1456	translate	P1	Needs Unlocked		需要解鎖	
 f08854d274	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1456	translate	P1	No Notes		無備註	
@@ -3745,7 +3745,7 @@ ab48d8471d	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1931	tran
 65c20a4beb	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1936	internal-id	-				
 37b460d5e7	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1944	translate	P1	Quick Turnin		快速遞交	
 7c3be88ea2	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1951	translate	P1	Will turnin the mission as soon as it can\n		會盡快遞交任務\n	
-d60dd459bd	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1952	translate	P1	Very useful for quick score farming, mount tokens.\n		非常適合快速刷評價、坐騎代幣。\n	
+d60dd459bd	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1952	translate	P1	Very useful for quick score farming, mount tokens.\n		非常適合快速刷分數、坐騎代幣。\n	
 54df9b80e0	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1953	translate	P1	For BTN/MIN, this will gather the non-collectable item		對園藝師／採掘師而言，這會採集非收藏品的物品	
 6d378ab17b	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1969	internal-id	-	Mission_{0}			
 ed8e096c8b	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1980	internal-id	-				
@@ -3884,7 +3884,7 @@ b1c5330f54	ICE/Ui/MainUi/ModeSelect_Modes/Cosmic_Agenda.cs	482	internal-id	-	Job
 4a45a6e310	ICE/Ui/MainUi/ModeSelect_Modes/Cosmic_Agenda.cs	575	internal-id	-				
 ae3afbec1a	ICE/Ui/MainUi/ModeSelect_Modes/Cosmic_Agenda.cs	584	internal-id	-				
 2f8c19b47d	ICE/Ui/MainUi/ModeSelect_Modes/Cosmic_Agenda.cs	593	internal-id	-				
-f1d38d113e	ICE/Ui/MainUi/ModeSelect_Modes/Cosmic_Agenda.cs	603	translate	P1	Current Score: {0:N0}	Current Score=當前評價#Addon:16787:0	當前評價：{0:N0}	
+f1d38d113e	ICE/Ui/MainUi/ModeSelect_Modes/Cosmic_Agenda.cs	603	translate	P1	Current Score: {0:N0}	!Current Score=當前評價#Addon:16787:0	目前分數：{0:N0}	
 365665c83b	ICE/Ui/MainUi/ModeSelect_Modes/Cosmic_Agenda.cs	607	translate	P1	No score can be loaded		無法載入分數	
 dc6d508a28	ICE/Ui/MainUi/ModeSelect_Modes/Cosmic_Agenda.cs	614	internal-id	-				
 4362657701	ICE/Ui/MainUi/ModeSelect_Modes/Cosmic_Agenda.cs	624	translate	P1	Current Mastery: {0:N0}	Mastery=熟練度#Addon:10681:0	目前熟練度：{0:N0}	
@@ -4253,7 +4253,7 @@ e33796b5d3	ICE/Ui/MainUi/Settings/GambaWheel.cs	18	translate	P1	Enable Auto Gamb
 c6d0c7cb5e	ICE/Ui/MainUi/Settings/GambaWheel.cs	31	translate	P1	Gamble Between Runs		在執行之間抽轉盤	
 21a077332d	ICE/Ui/MainUi/Settings/GambaWheel.cs	39	translate	P1	Gamba Delay		轉盤延遲	
 fd49eb6ddf	ICE/Ui/MainUi/Settings/GambaWheel.cs	45	translate	P1	Prefer smaller wheel		偏好較小的轉盤	
-38fbbbf222	ICE/Ui/MainUi/Settings/GambaWheel.cs	50	translate	P1	This will make the Gamba prefer wheels with less items.		讓轉盤偏好物品較少的轉盤。	
+38fbbbf222	ICE/Ui/MainUi/Settings/GambaWheel.cs	50	translate	P1	This will make the Gamba prefer wheels with less items.		讓自動抽獎偏好物品較少的轉盤。	
 c87d8ec4dd	ICE/Ui/MainUi/Settings/GambaWheel.cs	58	translate	P1	Current location: {0} | Currency Amount: {1}	Currency=貨幣#Addon:761:0;Currency=貨幣一覽#Addon:3660:0	目前位置：{0} | 貨幣數量：{1}	
 c57567ab2d	ICE/Ui/MainUi/Settings/GambaWheel.cs	63	translate	P1	Configure the weights for each item in the Gamba. Higher weight = more desirable.		設定轉盤中每個物品的權重。權重越高 = 越想要。	
 cf14c60dda	ICE/Ui/MainUi/Settings/GambaWheel.cs	69	preserve	-	{0} ({1})			
@@ -4265,7 +4265,7 @@ e1eacf1497	ICE/Ui/MainUi/Settings/GambaWheel.cs	103	translate	P1	Mininum credits
 15a18cb256	ICE/Ui/MainUi/Settings/GambaWheel.cs	109	translate	P1	Gamble Between Runs		在執行之間抽轉盤	
 3b4e5e9dec	ICE/Ui/MainUi/Settings/GambaWheel.cs	116	translate	P1	Gamba Delay		轉盤延遲	
 3b62c4afdf	ICE/Ui/MainUi/Settings/GambaWheel.cs	122	translate	P1	Prefer smaller wheel		偏好較小的轉盤	
-99f9f6ca7f	ICE/Ui/MainUi/Settings/GambaWheel.cs	127	translate	P1	This will make the Gamba prefer wheels with less items.		讓轉盤偏好物品較少的轉盤。	
+99f9f6ca7f	ICE/Ui/MainUi/Settings/GambaWheel.cs	127	translate	P1	This will make the Gamba prefer wheels with less items.		讓自動抽獎偏好物品較少的轉盤。	
 9ed663fd87	ICE/Ui/MainUi/Settings/GambaWheel.cs	135	translate	P1	Current location: {0} | Currency Amount: {1}	Currency=貨幣#Addon:761:0;Currency=貨幣一覽#Addon:3660:0	目前位置：{0} | 貨幣數量：{1}	
 cfb64b05df	ICE/Ui/MainUi/Settings/GambaWheel.cs	140	translate	P1	Configure the weights for each item in the Gamba. Higher weight = more desirable.		設定轉盤中每個物品的權重。權重越高 = 越想要。	
 1bad0eb03e	ICE/Ui/MainUi/Settings/GambaWheel.cs	142	translate	P1	Reset Weights		重設權重	
@@ -4281,7 +4281,7 @@ b882fc15d0	ICE/Ui/MainUi/Settings/GambaWheel.cs	160	translate	P1	Name		名稱
 15e67c2700	ICE/Ui/MainUi/Settings/GambaWheel.cs	190	preserve	-	-			
 1076c05181	ICE/Ui/MainUi/Settings/GambaWheel.cs	193	preserve	-	{0}			
 8f85eef1c6	ICE/Ui/MainUi/Settings/GambaWheel.cs	197	internal-id	-				
-3bdd85703b	ICE/Ui/MainUi/Settings/GambaWheel.cs	228	translate	P1	Start Gambling @		開始抽轉盤 @	
+3bdd85703b	ICE/Ui/MainUi/Settings/GambaWheel.cs	228	translate	P1	Start Gambling @		開始抽轉盤門檻	
 4022a75581	ICE/Ui/MainUi/Settings/GatherSettings.cs	31	preserve	-				
 b37f97f631	ICE/Ui/MainUi/Settings/GatherSettings.cs	34	translate	P1	Limited Nodes		限定採集點	wrapped at use: GatherSettings draws MissionTypes through Loc.T in the Mission Type combo
 6ce6be2302	ICE/Ui/MainUi/Settings/GatherSettings.cs	35	translate	P1	Gather x Amount		採集 x 數量	wrapped at use: GatherSettings draws MissionTypes through Loc.T in the Mission Type combo
@@ -4948,9 +4948,9 @@ e6e75f1d64	ICE/Ui/MainUi/Settings/Shop_Dronebit.cs	57	translate	P1	0 = will just
 5e846dd5f7	ICE/Ui/MainUi/Settings/Shop_Dronebit.cs	68	translate	P1	Do you want to run the automated drone finding? If yes, enable this\n		要執行自動尋找 Drone 嗎？要的話請啟用\n	
 94b8e5fecd	ICE/Ui/MainUi/Settings/Shop_Dronebit.cs	69	translate	P1	PLEASE NOTE. DO. NOT. LEAVE. THIS. ALONE. This is still being worked on heavily		請注意。不要。放著。它。不管。這仍在大幅開發中	
 0d13778c1d	ICE/Ui/MainUi/Settings/Shop_Tokens.cs	21	translate	P1	Buy Booklets		購買冊子	
-0f09cc4684	ICE/Ui/MainUi/Settings/Shop_Tokens.cs	27	translate	P1	Buy Booklets @		購買冊子 @	
+0f09cc4684	ICE/Ui/MainUi/Settings/Shop_Tokens.cs	27	translate	P1	Buy Booklets @		購買冊子門檻	
 81e027c675	ICE/Ui/MainUi/Settings/Shop_Tokens.cs	36	translate	P1	Buy Mounts	Mounts=坐騎指令#Addon:4901:0;Mounts=坐騎#Addon:13971:0	購買坐騎	
-53907591d9	ICE/Ui/MainUi/Settings/Shop_Tokens.cs	42	translate	P1	Buy Mount @	Mount=乘上坐騎#Addon:774:0;Mount=坐騎#Addon:4964:0;Mount=搭乘機動兵器#Addon:11382:0	購買坐騎 @	
+53907591d9	ICE/Ui/MainUi/Settings/Shop_Tokens.cs	42	translate	P1	Buy Mount @	Mount=乘上坐騎#Addon:774:0;Mount=坐騎#Addon:4964:0;Mount=搭乘機動兵器#Addon:11382:0	購買坐騎門檻	
 46401c3641	ICE/Ui/MainUi/Settings/Shop_Tokens.cs	51	internal-id	-	Mount Token Info			
 a42b9118a7	ICE/Ui/MainUi/Settings/Shop_Tokens.cs	53	translate	P1	Planet		星球	
 b143aa2295	ICE/Ui/MainUi/Settings/Shop_Tokens.cs	54	translate	P1	Tokens		代幣	
@@ -5082,7 +5082,7 @@ af372bf4a1	ICE/Ui/MainWindow.cs	165	translate	P1	-> Automatically select which m
 2625052557	ICE/Ui/MainWindow.cs	166	translate	P1	-> These are weighed based on what is needed to complete the tool to the next step\n		-> 依工具升到下一階段所需的內容加權\n	
 d2d052e2da	ICE/Ui/MainWindow.cs	167	translate	P1	-> If you want to only do certain missions, enable the option and select which ones you want to do		-> 若只想做特定任務，請啟用該選項並選擇要做的任務	
 94756c4736	ICE/Ui/MainWindow.cs	169	translate	P1	This mode is if you want to do a series of things in a particular order. So for example, if you wanted to grind out all the relics on all the classes back to back\n		此模式用於依特定順序完成一連串事項。例如想連續把所有職業的宇宙工具都刷完\n	
-de2189d59a	ICE/Ui/MainWindow.cs	170	translate	P1	Or if you wanted to do the relic on WVR -> Then farm score on BTN -> Farm credits on BSM\n		或是先做 WVR 的宇宙工具 -> 再用 BTN 刷分數 -> 再用 BSM 刷信用點數\n	
+de2189d59a	ICE/Ui/MainWindow.cs	170	translate	P1	Or if you wanted to do the relic on WVR -> Then farm score on BTN -> Farm credits on BSM\n		或是先做裁縫師的宇宙工具 -> 再用園藝師刷分數 -> 再用鍛造師刷信用點數\n	
 8173f078e9	ICE/Ui/MainWindow.cs	171	translate	P1	"Really is the ""I want to do this order of things"" kind of thing.\n"		就是「我想照這個順序做事」的那種東西。\n	
 24b2900100	ICE/Ui/MainWindow.cs	172	translate	P1	Note. I'm not responsible if you leave this on and get banned for it. I'm not one for leaving things at their pc, but people are watching always. Keep this in mind		注意：若你開著這個掛機而被停權，我概不負責。我不是會離開電腦掛著的人，但總是有人在看。請記住這點	
 a4dbaa2264	ICE/Ui/MainWindow.cs	174	preserve	-	Gold Completion Mode\n			
@@ -5173,14 +5173,14 @@ c4610ffd86	ICE/Ui/Relic_XP.cs	89	translate	P1	Type: {0}		類型：{0}
 b650349851	ICE/Ui/Relic_XP.cs	98	preserve	-	{0}: {1:N0} / {2:N0}			
 643fda445d	ICE/Ui/Relic_XP.cs	99	preserve	-	{0}: {1:N0} / {2:N0}			
 5add46d64a	ICE/Ui/Window_ExternalDetails.cs	20	translate	P1	What is a pirates favorite letter?\n		海盜最喜歡的字母是什麼？\n	
-a777ec6444	ICE/Ui/Window_ExternalDetails.cs	21	translate	P1	You might thing it's R, but tis first love was the C\n		你可能以為是 R，但它的初戀是 C\n	
+a777ec6444	ICE/Ui/Window_ExternalDetails.cs	21	translate	P1	You might thing it's R, but tis first love was the C\n		你可能以為是 R，但他的初戀是 C\n	
 5ae5fb1f61	ICE/Ui/Window_ExternalDetails.cs	22	translate	P1	(It helps if you verbally say it like a pirate)		（用海盜的口氣念出來會更好懂）	
 9673b8f681	ICE/Ui/Window_ExternalDetails.cs	24	translate	P1	You know, I was reading this book about anti-gravity recently,\n		最近我在讀一本關於反重力的書，\n	
 a0f3217c3e	ICE/Ui/Window_ExternalDetails.cs	25	translate	P1	and honestly I'm having a hard time putting it down		老實說，我實在放不下它	
 9ac2b000e5	ICE/Ui/Window_ExternalDetails.cs	27	translate	P1	Why are tennis pros always hugging each other?\n		為什麼網球選手總是互相擁抱？\n	
 4ecf66908a	ICE/Ui/Window_ExternalDetails.cs	28	translate	P1	"Because they start their match at ""Love All"""		因為他們的比賽從「Love All」開始	
 d980bc3cf2	ICE/Ui/Window_ExternalDetails.cs	30	translate	P1	Why can't ghost have babies?\n		為什麼鬼不能生小孩？\n	
-eacd07e1fc	ICE/Ui/Window_ExternalDetails.cs	31	translate	P1	Because they have hallow-eenies		因為它們都是 hallow-eenies	
+eacd07e1fc	ICE/Ui/Window_ExternalDetails.cs	31	translate	P1	Because they have hallow-eenies		因為它們有 hallow-eenies	
 5234e9515a	ICE/Ui/Window_ExternalDetails.cs	33	translate	P1	How do you save a drowning pirate?\n		要怎麼救溺水的海盜？\n	
 11cb39a130	ICE/Ui/Window_ExternalDetails.cs	34	translate	P1	You give him Cprrrrrr		給他做 CPRRRRRR	
 245f31caef	ICE/Ui/Window_ExternalDetails.cs	36	translate	P1	What is a skeleton's favorite snack?\n	!skeleton=骨架#glossary	骷髏最喜歡的點心是什麼？\n	
@@ -5278,7 +5278,7 @@ da9ffb8529	ICE/Ui/Window_ExternalDetails.cs	544	translate	P1	Best Time: --:--:--
 3ef5f9557f	ICE/Ui/Window_ExternalDetails.cs	545	translate	P1	Average Time: --:--:--		平均時間：--:--:--	
 c28443cced	ICE/Ui/Window_ExternalDetails.cs	548	translate	P1	Times Completed: {0}		完成次數：{0}	
 f0cc8e2cb5	ICE/Ui/Window_ExternalDetails.cs	549	translate	P1	Times Attempted: {0}		嘗試次數：{0}	
-96fc2d5e60	ICE/Ui/Window_ExternalDetails.cs	556	translate	P1	Estimated Score Per Hour:		預估每小時評價：	
+96fc2d5e60	ICE/Ui/Window_ExternalDetails.cs	556	translate	P1	Estimated Score Per Hour:		預估每小時分數：	
 8a10f228f9	ICE/Ui/Window_ExternalDetails.cs	558	preserve	-	?			
 baad0a740a	ICE/Ui/Window_ExternalDetails.cs	562	translate	P1	This is ASSUMING:		這是「假設」：	
 92795a5a1c	ICE/Ui/Window_ExternalDetails.cs	563	translate	P1	1: You have immaculate rng of getting the mission you want every time		1：你的運氣好到每次都拿到想要的任務	
@@ -5469,27 +5469,27 @@ cba78c0517	ICE/Utilities/Cosmic_Helper/CosmicTerritoryResolver.cs	168	log	-	[Cos
 7f0dad2441	ICE/Utilities/Cosmic_Helper/CustomNotes.cs	26	translate	P1	I would HIGHLY recommend doing these as you first start out.\n		剛開始時我「非常」推薦做這些。\n	
 4dd92322bd	ICE/Utilities/Cosmic_Helper/CustomNotes.cs	27	translate	P1	Knocks out 2 classes at once, allowing you to double dip and get done quicker.\n		一次搞定 2 個職業，一魚兩吃，更快完成。\n	
 c03b1ca442	ICE/Utilities/Cosmic_Helper/CustomNotes.cs	28	translate	P1	Make sure the turnin is on silver, gold isn't worth the extra time		請確認遞交設定為銀星，金星不值得多花時間	
-bf801f4256	ICE/Utilities/Cosmic_Helper/CustomNotes.cs	29	translate	P1	Also, best for A Rank level on Sinus		另外，這是 Sinus 上 A 階等級最好的	
+bf801f4256	ICE/Utilities/Cosmic_Helper/CustomNotes.cs	29	translate	P1	Also, best for A Rank level on Sinus		另外，這是渴望灣上 A 階等級最好的	
 985ba4b8a5	ICE/Utilities/Cosmic_Helper/CustomNotes.cs	32	preserve	-				
 8e3b5ee3ea	ICE/Utilities/Cosmic_Helper/CustomNotes.cs	33	translate	P1	Best fishing mission.... period. Which sucks.\n		最好的釣魚任務……就這樣。很爛。\n	
 1259cfa102	ICE/Utilities/Cosmic_Helper/CustomNotes.cs	34	translate	P1	Turnin on silver for best results. Don't do the other dual class, it's not worth\n		以銀星遞交效果最好。別做另一個雙職業任務，不值得\n	
 212795402d	ICE/Utilities/Cosmic_Helper/CustomNotes.cs	35	translate	P1	Recommend Raphael Solver	solver=求解器#glossary	推薦 Raphael 求解器	
-e3816f5bf0	ICE/Utilities/Cosmic_Helper/CustomNotes.cs	40	translate	P1	Best Score Per Minute outside of weather missions		天氣限定任務以外每分鐘評價最高	
-e14a79058b	ICE/Utilities/Cosmic_Helper/CustomNotes.cs	45	translate	P1	Best Score Per Minute on Sinus. Ideally you would want to focus these as much as possible.\n		Sinus 上每分鐘評價最高。理想上應該盡量專注做這些。\n	
+e3816f5bf0	ICE/Utilities/Cosmic_Helper/CustomNotes.cs	40	translate	P1	Best Score Per Minute outside of weather missions		天氣限定任務以外每分鐘分數最高	
+e14a79058b	ICE/Utilities/Cosmic_Helper/CustomNotes.cs	45	translate	P1	Best Score Per Minute on Sinus. Ideally you would want to focus these as much as possible.\n		渴望灣上每分鐘分數最高。理想上應該盡量專注做這些。\n	
 f5cb3d1650	ICE/Utilities/Cosmic_Helper/CustomNotes.cs	46	translate	P1	Aim to complete these on silver, that's the best SPM you'll get with the lv. 100 gear		以銀星完成為目標，這是 Lv. 100 裝備能拿到的最佳 SPM	
 995123f3fd	ICE/Utilities/Cosmic_Helper/CustomNotes.cs	51	translate	P1	If you're not doing the dual craft missions (you should be, this is worse), then this is the 2nd best \n	2nd=第2名#Addon:4583:0	如果你不做雙製作任務（你應該要做，這個比較差），那這是第2名 \n	
 4afc7b0d7a	ICE/Utilities/Cosmic_Helper/CustomNotes.cs	52	translate	P1	Aim for silver or gold on this, they average about the same		以銀星或金星為目標，平均起來差不多	
-62c1908ead	ICE/Utilities/Cosmic_Helper/CustomNotes.cs	57	translate	P1	Always aim to do criticals when you can for score		能做的時候一定要做緊急任務來拿評價	
-31b33fd330	ICE/Utilities/Cosmic_Helper/CustomNotes.cs	62	translate	P1	Best Score Per Minute out of weather missions.\n		天氣限定任務中每分鐘評價最高。\n	
+62c1908ead	ICE/Utilities/Cosmic_Helper/CustomNotes.cs	57	translate	P1	Always aim to do criticals when you can for score		能做的時候一定要做緊急任務來拿分數	
+31b33fd330	ICE/Utilities/Cosmic_Helper/CustomNotes.cs	62	translate	P1	Best Score Per Minute out of weather missions.\n		天氣限定任務中每分鐘分數最高。\n	
 fbee5b2a1d	ICE/Utilities/Cosmic_Helper/CustomNotes.cs	63	translate	P1	Raphael Solver is a hard requirement to reach this	solver=求解器#glossary	要達到這個一定要用 Raphael 求解器	
 fc15bdeb73	ICE/Utilities/Cosmic_Helper/CustomNotes.cs	68	translate	P1	This set of sequence missions is the best if you're chaining missions \n		如果你要連著做任務，這組連續任務是最好的 \n	
 e2d1c35186	ICE/Utilities/Cosmic_Helper/CustomNotes.cs	69	translate	P1	This averages out to being better than a normal mission.		平均起來比一般任務好。	
 8b22bb43a3	ICE/Utilities/Cosmic_Helper/CustomNotes.cs	74	translate	P1	Best Weather missions that are here, not really worth doing over the basic missions IMHO. But The info is here for you	Weather=天氣#Addon:8555:0;Basic Missions=基礎任務#Addon:16748:0	這裡最好的天氣限定任務，個人認為不太值得取代基礎任務。但資訊放在這給你參考	
-5b5d33af68	ICE/Utilities/Cosmic_Helper/CustomNotes.cs	78	translate	P1	Criticals are always worth doing for score		緊急任務一定值得做來拿評價	
+5b5d33af68	ICE/Utilities/Cosmic_Helper/CustomNotes.cs	78	translate	P1	Criticals are always worth doing for score		緊急任務一定值得做來拿分數	
 821b9487fc	ICE/Utilities/Cosmic_Helper/CustomNotes.cs	83	translate	P1	Best general gathering ones to do on Phaenna, not better than dual class.\n	Phaenna=行星法恩娜#Addon:16904:0	行星法恩娜上最好的一般採集任務，但不比雙職業任務好。\n	
 ec23b28291	ICE/Utilities/Cosmic_Helper/CustomNotes.cs	84	translate	P1	But if you're sticking around for weather missions, might as well do this.		不過如果你要待著等天氣限定任務，不妨做這個。	
-bf182c9cfd	ICE/Utilities/Cosmic_Helper/CustomNotes.cs	88	translate	P1	Really good weather missions for scoring, if these are up, you typically want to aim to do them.		拿評價非常好的天氣限定任務，出現時通常都該去做。	
-b16288113c	ICE/Utilities/Cosmic_Helper/CustomNotes.cs	92	translate	P1	Second best weather missions for scoring, still good to focus over the basic A Ranks		拿評價第二好的天氣限定任務，仍比基礎 A 階任務值得專注	
+bf182c9cfd	ICE/Utilities/Cosmic_Helper/CustomNotes.cs	88	translate	P1	Really good weather missions for scoring, if these are up, you typically want to aim to do them.		拿分數非常好的天氣限定任務，出現時通常都該去做。	
+b16288113c	ICE/Utilities/Cosmic_Helper/CustomNotes.cs	92	translate	P1	Second best weather missions for scoring, still good to focus over the basic A Ranks		拿分數第二好的天氣限定任務，仍比基礎 A 階任務值得專注	
 a845f3a80b	ICE/Utilities/Cosmic_Helper/CustomNotes.cs	100	translate	P1	Food: All I Pebre HQ\n	!Food=飽腹度#Addon:15209:0;All i Pebre=椒麻鰻魚#Item:46253:9;HQ=優質率#Addon:217:0;HQ=優質#Addon:493:0	食物：椒麻鰻魚 優質\n	
 d019bd5475	ICE/Utilities/Cosmic_Helper/CustomNotes.cs	101	translate	P1	Pots: Cunning Craftsman's Tisane\n	Cunning Craftsman's Tisane=魔匠藥液#Item:44169:9	藥品：魔匠藥液\n	
 d30129564b	ICE/Utilities/Cosmic_Helper/CustomNotes.cs	102	translate	P1	Solver: Macro / Raphael\n	solver=求解器#glossary;macro=巨集#glossary	求解器：巨集／Raphael\n	
@@ -5959,7 +5959,7 @@ d9ca8fa3db	ICE/Utilities/NpcInfo.cs	192	game-data	-	Kaede
 cf7480e195	ICE/Utilities/Old Utils/Kofi.cs	34	preserve	-	ECommonsPatreonBannerRandomColor			
 d436cc03b5	ICE/Utilities/Old Utils/Kofi.cs	43	preserve	-	♥ Ko-fi			
 eda75e006d	ICE/Utilities/Old Utils/Kofi.cs	44	preserve	-	https://ko-fi.com/ice643269			
-9cf755c022	ICE/Utilities/Old Utils/Kofi.cs	52	translate	P1	If you like {0}, please consider supporting it's developer via Ko-Fi! \nHelp prevent against global warning by telling good dad jokes and keeping me warm.\nLeft click - to go to Ko-Fi;		如果你喜歡 {0}，請考慮透過 Ko-Fi 支持它的開發者！\n講好聽的冷笑話、讓我保持溫暖，一起對抗全球暖化。\n左鍵點擊 - 前往 Ko-Fi;	
+9cf755c022	ICE/Utilities/Old Utils/Kofi.cs	52	translate	P1	If you like {0}, please consider supporting it's developer via Ko-Fi! \nHelp prevent against global warning by telling good dad jokes and keeping me warm.\nLeft click - to go to Ko-Fi;		如果你喜歡 {0}，請考慮透過 Ko-Fi 支持它的開發者！\n講好笑的冷笑話、讓我保持溫暖，一起對抗全球暖化。\n左鍵點擊 - 前往 Ko-Fi;	
 fda11e340c	ICE/Utilities/PlayerHelper.cs	98	log	-	Needs Repair	Repair=裝備修理#Addon:107:0;Repair=修理#Addon:902:0;Repair=同意修理#Addon:14939:0		
 50c93954c6	ICE/Utilities/PlayerHelper.cs	103	log	-	InventoryManager was null			
 1d71059d23	ICE/Utilities/PlayerHelper.cs	110	log	-	InventoryContainer was null			
