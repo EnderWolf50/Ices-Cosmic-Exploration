@@ -246,6 +246,11 @@ namespace ICE.IPC
 
         public bool UpdatedArtisan()
         {
+#if API13
+            // The Taiwan Artisan keeps upstream's 4.0.4.8 DLL version, so show the consumable settings once it
+            // registers the IPC that applies them (see docs/TW_API13_CHANGES.md).
+            return IpcProbe.IsRegistered("Artisan.ChangeFood");
+#else
             if (DalamudReflector.TryGetDalamudPlugin($"Artisan", out var plogon, false, true))
             {
                 if (plogon.GetType().Assembly.GetName().Version < new Version(4, 0, 4, 45))
@@ -255,6 +260,7 @@ namespace ICE.IPC
             }
 
             return false;
+#endif
         }
 
         /*

@@ -52,6 +52,21 @@ public static class IpcProbe
         LastFile = Write(results);
     }
 
+    /// <summary>Whether a plugin has registered an action on the call gate. Invokes nothing.</summary>
+    public static bool IsRegistered(string gate)
+    {
+        try
+        {
+            var subscriber = Svc.PluginInterface.GetIpcSubscriber<object>(gate);
+            var channel = subscriber.GetType().GetProperty("Channel", Members)?.GetValue(subscriber);
+            return channel?.GetType().GetProperty("Action", Members)?.GetValue(channel) is Delegate;
+        }
+        catch
+        {
+            return false;
+        }
+    }
+
     private static Result Probe(string gate, MethodInfo expected)
     {
         var expectedText = Describe(expected.GetParameters().Select(p => p.ParameterType), expected.ReturnType);
