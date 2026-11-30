@@ -120,7 +120,7 @@ public class PlayerHelper
         for (var i = 0; i < equipped->Size; i++)
         {
             var item = equipped->GetInventorySlot(i);
-            if (item == null)
+            if (item == null || item->ItemId == 0)
                 continue;
 
             var itemCondition = Convert.ToInt32(Convert.ToDouble(item->Condition) / 30000.0 * 100.0);
@@ -180,7 +180,7 @@ public class PlayerHelper
             for (var i = 0; i < inventory->Size; i++)
             {
                 var item = inventory->GetInventorySlot(i);
-                if (item == null)
+                if (item == null || item->ItemId == 0)
                     continue;
 
                 var itemCondition = Convert.ToInt32(Convert.ToDouble(item->Condition) / 30000.0 * 100.0);

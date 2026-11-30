@@ -10,6 +10,11 @@ namespace ICE.Scheduler.Tasks
 {
     internal static class Task_Repair
     {
+        // Self repair cannot fix gear above the player's crafter levels, so the durability check alone
+        // can stay true with the window open. Each window gets this many repair requests at most.
+        private const int MaxSelfRepairRequests = 3;
+        private static int selfRepairRequests;
+
         public static void Enqueue()
         {
             if (PlayerHelper.AnyNeedsRepair(Char_Info.RepairPercent) && Char_Info.RepairAllGear)
@@ -193,6 +198,7 @@ namespace ICE.Scheduler.Tasks
 
             if (GenericHelpers.TryGetAddonByName<AtkUnitBase>("Repair", out var x) && GenericHelpers.IsAddonReady(x))
             {
+                selfRepairRequests = 0;
                 return true;
             }
 
@@ -224,9 +230,15 @@ namespace ICE.Scheduler.Tasks
             }
             else if (GenericHelpers.TryGetAddonByName<AtkUnitBase>("Repair", out var addon2) && GenericHelpers.IsAddonReady(addon2))
             {
-                if (FrameThrottler.Throttle("Firing off repair request", 300))
+                if (selfRepairRequests >= MaxSelfRepairRequests)
                 {
-                    IceLogging.Debug("Repair Callback", "[Self Repair Task]");
+                    IceLogging.Warning($"Equipped gear is still at or below {Char_Info.RepairPercent}% after {MaxSelfRepairRequests} repair requests, so self repair cannot fix it. Continuing", "[Self Repair Task]");
+                    return true;
+                }
+                if (EzThrottler.Throttle("Self repair request", 2000))
+                {
+                    selfRepairRequests++;
+                    IceLogging.Debug($"Repair Callback ({selfRepairRequests}/{MaxSelfRepairRequests})", "[Self Repair Task]");
                     ECommons.Automation.Callback.Fire(addon2, true, 0);
                 }
             }
@@ -274,9 +286,15 @@ namespace ICE.Scheduler.Tasks
             }
             else if (GenericHelpers.TryGetAddonByName<AtkUnitBase>("Repair", out var addon2) && GenericHelpers.IsAddonReady(addon2))
             {
-                if (FrameThrottler.Throttle("Firing off repair request", 300))
+                if (selfRepairRequests >= MaxSelfRepairRequests)
                 {
-                    IceLogging.Debug("Repair Callback", tag);
+                    IceLogging.Warning($"Gear is still at or below {Char_Info.RepairPercent}% after {MaxSelfRepairRequests} repair requests, so self repair cannot fix it. Continuing", tag);
+                    return true;
+                }
+                if (EzThrottler.Throttle("Self repair request", 2000))
+                {
+                    selfRepairRequests++;
+                    IceLogging.Debug($"Repair Callback ({selfRepairRequests}/{MaxSelfRepairRequests})", tag);
                     ECommons.Automation.Callback.Fire(addon2, true, 1);
                 }
             }
@@ -306,6 +324,10 @@ namespace ICE.Scheduler.Tasks
                 {
                     return true;
                 }
+            }
+            else
+            {
+                return true;
             }
 
             return false;
