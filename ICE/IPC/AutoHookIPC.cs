@@ -42,7 +42,12 @@ namespace ICE.IPC
         [EzIPC] public Action<string> ImportAndSelectPreset;
         [EzIPC] public Action DeleteSelectedPreset;
         [EzIPC] public Action DeleteAllAnonymousPresets;
+#if API13
+        // AutoHook's API 13 provider registers SwapBaitById as (uint) -> bool; a Task<bool> subscriber never binds.
+        [EzIPC] public Func<uint, bool> SwapBaitById;
+#else
         [EzIPC] public Func<uint, Task<bool>> SwapBaitById;
+#endif
 
         public void Ah_State(bool state)
         {

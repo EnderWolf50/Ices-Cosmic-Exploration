@@ -127,6 +127,16 @@ namespace ICE.Scheduler.Tasks
             if (presetList.Count == 0)
                 return;
 
+#if API13
+            // ICE 0.0.73.39's import: every preset in order, so the presets a mission swaps between by name
+            // all exist and AutoHook ends on the last one (see ICE/Api13/LegacyFishingPresets.cs).
+            P.AutoHook.CreateAndSelectAnonymousPreset(presetList[0]);
+            foreach (var other in presetList.Skip(1))
+            {
+                P.TaskManager.EnqueueDelay(100);
+                P.TaskManager.Enqueue(() => { P.AutoHook.CreateAndSelectAnonymousPreset(other); return true; });
+            }
+#else
             var preset = presetList[0];
             if (preset.StartsWith("AHFOLDER"))
             {
@@ -138,6 +148,7 @@ namespace ICE.Scheduler.Tasks
                 IceLogging.Verbose("Basic Fishing preset (bless) single import it is", "AH Import");
                 P.AutoHook.CreateAndSelectAnonymousPreset(preset);
             }
+#endif
         }
     }
 }

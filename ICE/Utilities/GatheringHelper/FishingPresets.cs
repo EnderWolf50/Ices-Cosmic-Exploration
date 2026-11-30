@@ -18,6 +18,10 @@ public static partial class GatheringUtil
 
     public static void RegisterPresets()
     {
+#if API13
+        // AutoHook's api13 branch imports AH4_ only; the registrars below hold AH6_ and AHFOLDER_.
+        LegacyFishingPresets.Register(FishingPreset);
+#else
         foreach (var moon in CosmicMoonRegistry.All)
         {
             if (FishingRegistrars.TryGetValue(moon.TerritoryId, out var register))
@@ -28,6 +32,7 @@ public static partial class GatheringUtil
             else
                 PluginLog.Warning($"[FishingPresets] No registrar for {moon.DisplayName} ({moon.TerritoryId})");
         }
+#endif
     }
 
     internal static bool HasFishingRegistrar(uint territoryId) =>

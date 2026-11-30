@@ -240,15 +240,26 @@ namespace ICE.Ui.Debug_Tabs.Debug_Ui
                 baitSwapped = await TaskSwapBait(baitId);
             });
 
+#if API13
+            _ = Task.Run(() =>
+            {
+                P.AutoHook.SwapBaitById(baitId);
+            });
+#else
             _ = Task.Run(async () =>
             {
                 await P.AutoHook.SwapBaitById(baitId);
             });
+#endif
         }
 
         private static async Task<bool> TaskSwapBait(uint bait)
         {
+#if API13
+            return await Task.FromResult(P.AutoHook.SwapBaitById(bait));
+#else
             return await P.AutoHook.SwapBaitById(bait);
+#endif
         }
     }
 }
