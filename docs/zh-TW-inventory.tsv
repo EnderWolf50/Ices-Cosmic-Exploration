@@ -4586,12 +4586,12 @@ eb9771831d	ICE/Ui/MainUi/Settings/Settings_Misc/DebugUi.cs	46	translate	P2	Only 
 f3f8e5a0da	ICE/Ui/MainUi/Settings/Settings_Misc/DebugUi.cs	47	preserve	-	Mission			
 5acc0878b6	ICE/Ui/MainUi/Settings/Settings_Misc/DebugUi.cs	62	translate	P2	{0} Weather - {1}	Weather=天氣#Addon:8555:0		
 371eb85b16	ICE/Ui/MainUi/Settings/Settings_Misc/DebugUi.cs	69	translate	P2	{0} In {1}			
-2f50bc9bc5	ICE/Ui/MainUi/Settings/Settings_Misc/MiscUi.cs	10	translate	P1	Auto-Use		自動使用	
-88fedf2c3c	ICE/Ui/MainUi/Settings/Settings_Misc/MiscUi.cs	11	translate	P1	Post Mission Settings		任務後設定	
-61b1ac33eb	ICE/Ui/MainUi/Settings/Settings_Misc/MiscUi.cs	12	translate	P1	Record Settings		記錄設定	
-a1b2d26be7	ICE/Ui/MainUi/Settings/Settings_Misc/MiscUi.cs	13	translate	P1	Post Mission Commands	Commands=功能#Addon:1308:0;Commands=指令#Addon:10462:0	任務後指令	
-21c2920fda	ICE/Ui/MainUi/Settings/Settings_Misc/MiscUi.cs	14	translate	P1	Dev Favorites	!Favorites=常用列表#Addon:1166:0;!Favorites=常用配方#Addon:1406:0;!Favorites=顯示我的最愛#Addon:2080:0;!Favorites=我的最愛#Addon:2081:0;!Favorites=常用技能#Addon:13417:0	開發者私心推薦	
-baa6b526ab	ICE/Ui/MainUi/Settings/Settings_Misc/MiscUi.cs	15	translate	P1	Notification Master	!Master=公會長#Addon:2622:0;!Master=管理員#Addon:2811:0;!Master=會長#Addon:12952:0	Notification Master	
+2f50bc9bc5	ICE/Ui/MainUi/Settings/Settings_Misc/MiscUi.cs	10	translate	P1	Auto-Use		自動使用	wrapped at use: ICE/Ui/MainUi/Settings/Settings_Misc/SettingsUi.cs:214
+88fedf2c3c	ICE/Ui/MainUi/Settings/Settings_Misc/MiscUi.cs	11	translate	P1	Post Mission Settings		任務後設定	wrapped at use: ICE/Ui/MainUi/Settings/Settings_Misc/SettingsUi.cs:214
+61b1ac33eb	ICE/Ui/MainUi/Settings/Settings_Misc/MiscUi.cs	12	translate	P1	Record Settings		記錄設定	wrapped at use: ICE/Ui/MainUi/Settings/Settings_Misc/SettingsUi.cs:214
+a1b2d26be7	ICE/Ui/MainUi/Settings/Settings_Misc/MiscUi.cs	13	translate	P1	Post Mission Commands	Commands=功能#Addon:1308:0;Commands=指令#Addon:10462:0	任務後指令	wrapped at use: ICE/Ui/MainUi/Settings/Settings_Misc/SettingsUi.cs:214
+21c2920fda	ICE/Ui/MainUi/Settings/Settings_Misc/MiscUi.cs	14	translate	P1	Dev Favorites	!Favorites=常用列表#Addon:1166:0;!Favorites=常用配方#Addon:1406:0;!Favorites=顯示我的最愛#Addon:2080:0;!Favorites=我的最愛#Addon:2081:0;!Favorites=常用技能#Addon:13417:0	開發者私心推薦	wrapped at use: ICE/Ui/MainUi/Settings/Settings_Misc/SettingsUi.cs:214
+baa6b526ab	ICE/Ui/MainUi/Settings/Settings_Misc/MiscUi.cs	15	translate	P1	Notification Master	!Master=公會長#Addon:2622:0;!Master=管理員#Addon:2811:0;!Master=會長#Addon:12952:0	Notification Master	wrapped at use: ICE/Ui/MainUi/Settings/Settings_Misc/SettingsUi.cs:214
 ab0b5a7d75	ICE/Ui/MainUi/Settings/Settings_Misc/MiscUi.cs	21	preserve	-	Auto-Remove Stellar Status			
 b4214950cf	ICE/Ui/MainUi/Settings/Settings_Misc/MiscUi.cs	23	preserve	-	Stellar			
 22dfd7613c	ICE/Ui/MainUi/Settings/Settings_Misc/MiscUi.cs	23	preserve	-	Status			
@@ -4655,7 +4655,7 @@ ef0f433038	ICE/Ui/MainUi/Settings/Settings_Misc/MiscUi.cs	167	internal-id	-	{0}_
 a54313d8db	ICE/Ui/MainUi/Settings/Settings_Misc/MiscUi.cs	170	internal-id	-				
 87b37d9eef	ICE/Ui/MainUi/Settings/Settings_Misc/MiscUi.cs	179	internal-id	-				
 bc17da2738	ICE/Ui/MainUi/Settings/Settings_Misc/MiscUi.cs	186	internal-id	-	remove{0}			
-4af46fcbfb	ICE/Ui/MainUi/Settings/Settings_Misc/MiscUi.cs	207	translate	P1	Show Crazy Taxi Arrow when navmeshing		導航移動時顯示 Crazy Taxi 箭頭	
+4af46fcbfb	ICE/Ui/MainUi/Settings/Settings_Misc/MiscUi.cs	207	translate	P1	Show Crazy Taxi Arrow when navmeshing		導航移動時顯示 Crazy Taxi 箭頭	wrapped at use: ICE/Ui/MainUi/Settings/Settings_Misc/SettingsUi.cs:233
 5b2496d4e6	ICE/Ui/MainUi/Settings/Settings_Misc/MiscUi.cs	208	preserve	-	Crazy Taxi			
 9fe28e5243	ICE/Ui/MainUi/Settings/Settings_Misc/MiscUi.cs	208	preserve	-	Arrow			
 11d06eaf60	ICE/Ui/MainUi/Settings/Settings_Misc/MiscUi.cs	208	preserve	-	Navmesh			
@@ -4703,7 +4703,7 @@ d9e33224e9	ICE/Ui/MainUi/Settings/Settings_Misc/MiscUi.cs	305	preserve	-	Flash	F
 7dd8de1dee	ICE/Ui/MainUi/Settings/Settings_Misc/MiscUi.cs	305	preserve	-	Notification			
 a37912cbfd	ICE/Ui/MainUi/Settings/Settings_Misc/MiscUi.cs	309	translate	P1	Flash the icon on your bar	!Flash=閃光#Addon:722:0	閃爍工作列上的圖示	
 7f21ead9cb	ICE/Ui/MainUi/Settings/Settings_Misc/MiscUi.cs	317	translate	P1	Need to install Notification Master	!Master=公會長#Addon:2622:0;!Master=管理員#Addon:2811:0;!Master=會長#Addon:12952:0	需要安裝 Notification Master	
-9089325704	ICE/Ui/MainUi/Settings/Settings_Misc/OverlayUi.cs	10	translate	P1	Overlay Window	overlay=覆蓋層#glossary	覆蓋層視窗	
+9089325704	ICE/Ui/MainUi/Settings/Settings_Misc/OverlayUi.cs	10	translate	P1	Overlay Window	overlay=覆蓋層#glossary	覆蓋層視窗	wrapped at use: ICE/Ui/MainUi/Settings/Settings_Misc/SettingsUi.cs:214
 d7d0d8c847	ICE/Ui/MainUi/Settings/Settings_Misc/OverlayUi.cs	14	preserve	-	CRP			
 e7bec6d5db	ICE/Ui/MainUi/Settings/Settings_Misc/OverlayUi.cs	15	preserve	-	BSM			
 97488c1f96	ICE/Ui/MainUi/Settings/Settings_Misc/OverlayUi.cs	16	preserve	-	ARM			
@@ -4721,13 +4721,13 @@ c042c17578	ICE/Ui/MainUi/Settings/Settings_Misc/OverlayUi.cs	29	preserve	-	Auto-
 00907eaaa1	ICE/Ui/MainUi/Settings/Settings_Misc/OverlayUi.cs	31	preserve	-	Auto			
 baecb2b62b	ICE/Ui/MainUi/Settings/Settings_Misc/OverlayUi.cs	35	translate	P1	Auto-Open Overlay	overlay=覆蓋層#glossary	自動開啟覆蓋層	
 96b29d07c8	ICE/Ui/MainUi/Settings/Settings_Misc/OverlayUi.cs	42	translate	P1	Open Overlay	overlay=覆蓋層#glossary	開啟覆蓋層	
-6b92121728	ICE/Ui/MainUi/Settings/Settings_Misc/OverlayUi.cs	48	translate	P1	Use cogs button instead of home		使用齒輪按鈕取代主頁按鈕	
+6b92121728	ICE/Ui/MainUi/Settings/Settings_Misc/OverlayUi.cs	48	translate	P1	Use cogs button instead of home		使用齒輪按鈕取代主頁按鈕	wrapped at use: ICE/Ui/MainUi/Settings/Settings_Misc/SettingsUi.cs:233
 7a97edb986	ICE/Ui/MainUi/Settings/Settings_Misc/OverlayUi.cs	49	preserve	-	Overlay	overlay=覆蓋層#glossary		
 993c0e8941	ICE/Ui/MainUi/Settings/Settings_Misc/OverlayUi.cs	49	preserve	-	Cogs			
 559de3bfd9	ICE/Ui/MainUi/Settings/Settings_Misc/OverlayUi.cs	49	preserve	-	Home			
 7f410de47c	ICE/Ui/MainUi/Settings/Settings_Misc/OverlayUi.cs	49	preserve	-	Button			
 8372e68602	ICE/Ui/MainUi/Settings/Settings_Misc/OverlayUi.cs	49	preserve	-	Icon			
-4f4eb9f1c6	ICE/Ui/MainUi/Settings/Settings_Misc/OverlayUi.cs	54	translate	P1	Show Seconds		顯示秒數	
+4f4eb9f1c6	ICE/Ui/MainUi/Settings/Settings_Misc/OverlayUi.cs	54	translate	P1	Show Seconds		顯示秒數	wrapped at use: ICE/Ui/MainUi/Settings/Settings_Misc/SettingsUi.cs:233
 6c685d0900	ICE/Ui/MainUi/Settings/Settings_Misc/OverlayUi.cs	55	preserve	-	Overlay	overlay=覆蓋層#glossary		
 09409dd792	ICE/Ui/MainUi/Settings/Settings_Misc/OverlayUi.cs	55	preserve	-	Seconds			
 d96c264d11	ICE/Ui/MainUi/Settings/Settings_Misc/OverlayUi.cs	55	preserve	-	Time			
@@ -4750,17 +4750,17 @@ eda4d1d376	ICE/Ui/MainUi/Settings/Settings_Misc/OverlayUi.cs	90	preserve	-	Total
 0b91fd786b	ICE/Ui/MainUi/Settings/Settings_Misc/OverlayUi.cs	94	translate	P1	Show Current Class Score	Class=修理職業#Addon:869:0;Class=職業#Addon:1008:0;Class=種類#Addon:1882:0;Class=職業技能#Addon:8579:0	顯示目前職業分數	
 4c986bb004	ICE/Ui/MainUi/Settings/Settings_Misc/OverlayUi.cs	102	translate	P1	Show Total Score	Total Score=合計漁分#Addon:13643:0;Total Score=總得分#Addon:13942:0	顯示總得分	
 5f2f78f36d	ICE/Ui/MainUi/Settings/Settings_Misc/OverlayUi.cs	110	translate	P1	Show Mastery Score	Mastery=熟練度#Addon:10681:0	顯示熟練度分數	
-601427ee57	ICE/Ui/MainUi/Settings/Settings_Misc/OverlayUi.cs	119	translate	P1	Auto Resize Overlay	overlay=覆蓋層#glossary	自動調整覆蓋層大小	
+601427ee57	ICE/Ui/MainUi/Settings/Settings_Misc/OverlayUi.cs	119	translate	P1	Auto Resize Overlay	overlay=覆蓋層#glossary	自動調整覆蓋層大小	wrapped at use: ICE/Ui/MainUi/Settings/Settings_Misc/SettingsUi.cs:233
 d6d1d4804e	ICE/Ui/MainUi/Settings/Settings_Misc/OverlayUi.cs	120	preserve	-	Overlay	overlay=覆蓋層#glossary		
 5d87dfcffa	ICE/Ui/MainUi/Settings/Settings_Misc/OverlayUi.cs	120	preserve	-	Resize			
 4aa69fc2a4	ICE/Ui/MainUi/Settings/Settings_Misc/OverlayUi.cs	120	preserve	-	Size			
-fb4a19d023	ICE/Ui/MainUi/Settings/Settings_Misc/OverlayUi.cs	125	translate	P1	Highlight EX+ token weathers		標示 EX+ 代幣天氣	
+fb4a19d023	ICE/Ui/MainUi/Settings/Settings_Misc/OverlayUi.cs	125	translate	P1	Highlight EX+ token weathers		標示 EX+ 代幣天氣	wrapped at use: ICE/Ui/MainUi/Settings/Settings_Misc/SettingsUi.cs:233
 5ffdac93cd	ICE/Ui/MainUi/Settings/Settings_Misc/OverlayUi.cs	126	preserve	-	Overlay	overlay=覆蓋層#glossary		
 0fee1eb2a1	ICE/Ui/MainUi/Settings/Settings_Misc/OverlayUi.cs	126	preserve	-	Highlight			
 60a6211c7a	ICE/Ui/MainUi/Settings/Settings_Misc/OverlayUi.cs	126	preserve	-	Weather	Weather=天氣#Addon:8555:0		
 55c82ce9f3	ICE/Ui/MainUi/Settings/Settings_Misc/OverlayUi.cs	126	preserve	-	Token			
 cbd9f78a71	ICE/Ui/MainUi/Settings/Settings_Misc/OverlayUi.cs	126	preserve	-	EX+			
-52daa9c7ed	ICE/Ui/MainUi/Settings/Settings_Misc/OverlayUi.cs	131	translate	P1	Show enabled missions on weather hover		滑鼠移到天氣上時顯示已啟用的任務	
+52daa9c7ed	ICE/Ui/MainUi/Settings/Settings_Misc/OverlayUi.cs	131	translate	P1	Show enabled missions on weather hover		滑鼠移到天氣上時顯示已啟用的任務	wrapped at use: ICE/Ui/MainUi/Settings/Settings_Misc/SettingsUi.cs:233
 4234ad7486	ICE/Ui/MainUi/Settings/Settings_Misc/OverlayUi.cs	132	preserve	-	Overlay	overlay=覆蓋層#glossary		
 e0a06651f9	ICE/Ui/MainUi/Settings/Settings_Misc/OverlayUi.cs	132	preserve	-	Weather	Weather=天氣#Addon:8555:0		
 cb4321419c	ICE/Ui/MainUi/Settings/Settings_Misc/OverlayUi.cs	132	preserve	-	Hover			
@@ -4774,14 +4774,14 @@ b7196c3fbd	ICE/Ui/MainUi/Settings/Settings_Misc/OverlayUi.cs	140	preserve	-	Job	
 fd152db5f6	ICE/Ui/MainUi/Settings/Settings_Misc/OverlayUi.cs	140	preserve	-	Class	Class=修理職業#Addon:869:0;Class=職業#Addon:1008:0;Class=種類#Addon:1882:0;Class=職業技能#Addon:8579:0		
 dd1f243e61	ICE/Ui/MainUi/Settings/Settings_Misc/OverlayUi.cs	140	preserve	-	Current			
 1457afcf0b	ICE/Ui/MainUi/Settings/Settings_Misc/OverlayUi.cs	144	translate	P1	Filter by current job only		只篩選目前職業	
-52a8072569	ICE/Ui/MainUi/Settings/Settings_Misc/OverlayUi.cs	182	translate	P1	Disable HUD Clipping	HUD=介面#Addon:7642:0	停用介面遮擋	
+52a8072569	ICE/Ui/MainUi/Settings/Settings_Misc/OverlayUi.cs	182	translate	P1	Disable HUD Clipping	HUD=介面#Addon:7642:0	停用介面遮擋	wrapped at use: ICE/Ui/MainUi/Settings/Settings_Misc/SettingsUi.cs:233
 2f2c17fcd6	ICE/Ui/MainUi/Settings/Settings_Misc/OverlayUi.cs	183	preserve	-	Overlay	overlay=覆蓋層#glossary		
 bebf5cd361	ICE/Ui/MainUi/Settings/Settings_Misc/OverlayUi.cs	183	preserve	-	HUD	HUD=介面#Addon:7642:0		
 240f25a9b1	ICE/Ui/MainUi/Settings/Settings_Misc/OverlayUi.cs	183	preserve	-	Clipping			
 180e32dc6b	ICE/Ui/MainUi/Settings/Settings_Misc/OverlayUi.cs	183	preserve	-	Native			
 c074d27e98	ICE/Ui/MainUi/Settings/Settings_Misc/OverlayUi.cs	183	preserve	-	UI			
-03769fea05	ICE/Ui/MainUi/Settings/Settings_Misc/OverlayUi.cs	186	translate	P1	When enabled, overlays will render over the native UI elements		啟用後，覆蓋層會繪製在遊戲原生介面元素之上	
-47703aedbe	ICE/Ui/MainUi/Settings/Settings_Misc/SafetyUi.cs	9	translate	P1	Safety Settings		安全設定	
+03769fea05	ICE/Ui/MainUi/Settings/Settings_Misc/OverlayUi.cs	186	translate	P1	When enabled, overlays will render over the native UI elements		啟用後，覆蓋層會繪製在遊戲原生介面元素之上	wrapped at use: ICE/Ui/MainUi/Settings/Settings_Misc/SettingsUi.cs:236
+47703aedbe	ICE/Ui/MainUi/Settings/Settings_Misc/SafetyUi.cs	9	translate	P1	Safety Settings		安全設定	wrapped at use: ICE/Ui/MainUi/Settings/Settings_Misc/SettingsUi.cs:214
 976201e8d6	ICE/Ui/MainUi/Settings/Settings_Misc/SafetyUi.cs	13	preserve	-	Add delay to mission menu			
 52c2410665	ICE/Ui/MainUi/Settings/Settings_Misc/SafetyUi.cs	15	preserve	-	Delay			
 e565c4534a	ICE/Ui/MainUi/Settings/Settings_Misc/SafetyUi.cs	15	preserve	-	Mission			
@@ -4817,12 +4817,12 @@ d636f19006	ICE/Ui/MainUi/Settings/Settings_Misc/SafetyUi.cs	81	preserve	-	Turnin
 db68d925c1	ICE/Ui/MainUi/Settings/Settings_Misc/SafetyUi.cs	81	preserve	-	Safety			
 f7b355fbe3	ICE/Ui/MainUi/Settings/Settings_Misc/SafetyUi.cs	81	preserve	-	ms			
 104eb0b2df	ICE/Ui/MainUi/Settings/Settings_Misc/SafetyUi.cs	86	translate	P1	Delay Post Relic Turnin		遞交宇宙工具後延遲	
-c3008d1979	ICE/Ui/MainUi/Settings/Settings_Misc/SafetyUi.cs	95	translate	P1	Add delay to gather		採集加入延遲	
+c3008d1979	ICE/Ui/MainUi/Settings/Settings_Misc/SafetyUi.cs	95	translate	P1	Add delay to gather		採集加入延遲	wrapped at use: ICE/Ui/MainUi/Settings/Settings_Misc/SettingsUi.cs:233
 567ec559f0	ICE/Ui/MainUi/Settings/Settings_Misc/SafetyUi.cs	96	preserve	-	Delay			
 ac555762bd	ICE/Ui/MainUi/Settings/Settings_Misc/SafetyUi.cs	96	preserve	-	Gather			
 ffe3ed33a5	ICE/Ui/MainUi/Settings/Settings_Misc/SafetyUi.cs	96	preserve	-	Gathering	Gathering=採集特性#Addon:276:0;Gathering=獲得力#Addon:277:0;Gathering=採集資訊#Addon:1922:0;Gathering=大地使者#Addon:13234:0;Gathering=開拓採集#Addon:15391:0		
 8ac3e43352	ICE/Ui/MainUi/Settings/Settings_Misc/SafetyUi.cs	96	preserve	-	Safety			
-0f9c731e1a	ICE/Ui/MainUi/Settings/Settings_Misc/SafetyUi.cs	101	translate	P1	Auto Close Reward Popups	Reward=報酬#Addon:463:0;Reward=獎勵#Addon:1885:0;Reward=完成獎勵#Addon:1887:0;Reward=獲得道具#Addon:2347:0;Reward=選擇獎勵#Addon:6504:0;Reward=道具報酬#Addon:13777:0;Reward=酬勞#Addon:14442:0	自動關閉報酬彈出視窗	
+0f9c731e1a	ICE/Ui/MainUi/Settings/Settings_Misc/SafetyUi.cs	101	translate	P1	Auto Close Reward Popups	Reward=報酬#Addon:463:0;Reward=獎勵#Addon:1885:0;Reward=完成獎勵#Addon:1887:0;Reward=獲得道具#Addon:2347:0;Reward=選擇獎勵#Addon:6504:0;Reward=道具報酬#Addon:13777:0;Reward=酬勞#Addon:14442:0	自動關閉報酬彈出視窗	wrapped at use: ICE/Ui/MainUi/Settings/Settings_Misc/SettingsUi.cs:233
 6cf6b5eb5e	ICE/Ui/MainUi/Settings/Settings_Misc/SafetyUi.cs	102	preserve	-	Reward	Reward=報酬#Addon:463:0;Reward=獎勵#Addon:1885:0;Reward=完成獎勵#Addon:1887:0;Reward=獲得道具#Addon:2347:0;Reward=選擇獎勵#Addon:6504:0;Reward=道具報酬#Addon:13777:0;Reward=酬勞#Addon:14442:0		
 51b61c48bb	ICE/Ui/MainUi/Settings/Settings_Misc/SafetyUi.cs	102	preserve	-	Popup			
 b7d70b4c1f	ICE/Ui/MainUi/Settings/Settings_Misc/SafetyUi.cs	102	preserve	-	Close			
