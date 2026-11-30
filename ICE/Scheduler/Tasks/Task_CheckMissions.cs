@@ -312,7 +312,7 @@ namespace ICE.Scheduler.Tasks
             {
                 if (modeSelected == ModeSelect.RelicMode && C.XPRelicOnlyEnabled)
                 {
-                    IceLogging.ChatInfo("\"Only selected missions\" is enabled for Relic Grind, but no selected missions match your current job. Please select missions for this job, switch jobs, or disable the option.", "[I.C.E.]");
+                    IceLogging.ChatInfo(Loc.T("\"Only selected missions\" is enabled for Relic Grind, but no selected missions match your current job. Please select missions for this job, switch jobs, or disable the option."), "[I.C.E.]");
                     if (C.PlaySoundAlert)
                     {
                         _ = SoundPlayer.PlaySoundAsync();
@@ -569,8 +569,8 @@ namespace ICE.Scheduler.Tasks
 
                         if (levelingInfo.Attributes.HasFlag(MissionAttributes.Collectables) && !QuestCheck.CollectablesUnlocked())
                         {
-                            string warningText = "We are missing the ability to do collectables... and we can't continue on without them. \n" +
-                                "Please go to Foundation and complete: Inscrutable Tastes";
+                            string warningText = Loc.T("We are missing the ability to do collectables... and we can't continue on without them. \n") +
+                                Loc.T("Please go to Foundation and complete: Inscrutable Tastes");
 
                             IceLogging.Info(warningText, tag);
                             Svc.Chat.Print(new()
@@ -950,8 +950,8 @@ namespace ICE.Scheduler.Tasks
 
                 if (isCollectable && !QuestCheck.CollectablesUnlocked())
                 {
-                    string warningText = "We are missing the ability to do collectables... and we can't continue on without them. \n" +
-                        "Please go to Foundation and complete the quest: Inscrutable Tastes";
+                    string warningText = Loc.T("We are missing the ability to do collectables... and we can't continue on without them. \n") +
+                        Loc.T("Please go to Foundation and complete the quest: Inscrutable Tastes");
 
                     IceLogging.Info(warningText, tag);
                     Svc.Chat.Print(new()
@@ -965,8 +965,8 @@ namespace ICE.Scheduler.Tasks
 
                 if (isReducable && !QuestCheck.ReductionUnlocked())
                 {
-                    string warningText = "We are missing the ability to do Reducables... and we can't continue on without them. \n" +
-                        "Please go to Mor Dhona and complete the quest: No longer a collectable";
+                    string warningText = Loc.T("We are missing the ability to do Reducables... and we can't continue on without them. \n") +
+                        Loc.T("Please go to Mor Dhona and complete the quest: No longer a collectable");
 
                     IceLogging.Info(warningText, tag);
                     Svc.Chat.Print(new()

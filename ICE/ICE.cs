@@ -54,6 +54,7 @@ public sealed partial class ICE : IDalamudPlugin
     {
         P = this;
         ECommonsMain.Init(pi, P, Module.DalamudReflector, ECommons.Module.ObjectFunctions);
+        Loc.Init(pi);
         new ECommons.Schedulers.TickScheduler(Load);
         PictoService = PctService.Initialize(pi);
     }
@@ -81,7 +82,7 @@ public sealed partial class ICE : IDalamudPlugin
         infoWindow = new();
         externalDetails = new();
 
-        EzCmd.Add("/icecosmic", OnCommand, """
+        EzCmd.Add("/icecosmic", OnCommand, Loc.T("""
             Open plugin interface
             /ice help - shows all commands
             /ice clear - removes all missions
@@ -89,7 +90,7 @@ public sealed partial class ICE : IDalamudPlugin
             /ice start - Starts ICE
             /ice add | remove | toggle | only 
             /ice flag [id] - Opens the map and marks where the area of gathering is.
-            """);
+            """));
         EzCmd.Add("/ice", OnCommand);
         EzCmd.Add("/IceCosmic", OnCommand);
         Init();
@@ -212,6 +213,7 @@ public sealed partial class ICE : IDalamudPlugin
         GenericHelpers.Safe(TextAdvancedManager.UnlockTA);
         GenericHelpers.Safe(YesAlreadyManager.Unlock);
         GenericHelpers.Safe(PictoService.Dispose);
+        Loc.Dispose();
         ECommonsMain.Dispose();
         PictoService.Dispose();
     }
@@ -337,20 +339,20 @@ public sealed partial class ICE : IDalamudPlugin
         }
         else if (firstArg.ToLower() == "help")
         {
-            string helpMessage = $"- - ICE Commands Help - - \n" +
-                                 $"/ice help - show all available commands\n" +
-                                 $"/ice -> opens the main settings\n" +
-                                 $"/ice s -> opens the settings menu\n" +
-                                 $" - - - Mission specific - - - \n" +
-                                 $"/ice stop - Stops ICE\n" +
-                                 $"/ice start - starts ICE \n" +
-                                 $"The rest of the commands work by doing a single id/multiple in a row \n" +
-                                 $"EX. /ice add 10 155 185\n" +
-                                 $"/ice add (ids) - enables select missions\n" +
-                                 $"/ice remove (ids) - removes/disables select missions\n" +
-                                 $"/ice toggle (ids) - toggles select mission ids" +
-                                 $"/ice only (ids) - makes only select missions enabled" +
-                                 $"/ice flag (id) - opens the map and flags the mission (if it has one).\n";
+            string helpMessage = Loc.T("- - ICE Commands Help - - \n") +
+                                 Loc.T("/ice help - show all available commands\n") +
+                                 Loc.T("/ice -> opens the main settings\n") +
+                                 Loc.T("/ice s -> opens the settings menu\n") +
+                                 Loc.T(" - - - Mission specific - - - \n") +
+                                 Loc.T("/ice stop - Stops ICE\n") +
+                                 Loc.T("/ice start - starts ICE \n") +
+                                 Loc.T("The rest of the commands work by doing a single id/multiple in a row \n") +
+                                 Loc.T("EX. /ice add 10 155 185\n") +
+                                 Loc.T("/ice add (ids) - enables select missions\n") +
+                                 Loc.T("/ice remove (ids) - removes/disables select missions\n") +
+                                 Loc.T("/ice toggle (ids) - toggles select mission ids") +
+                                 Loc.T("/ice only (ids) - makes only select missions enabled") +
+                                 Loc.T("/ice flag (id) - opens the map and flags the mission (if it has one).\n");
             Svc.Chat.Print(helpMessage);
         }
         else if (firstArg.ToLower() == "overlay")

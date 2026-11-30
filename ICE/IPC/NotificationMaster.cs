@@ -67,7 +67,7 @@ namespace ICE.IPC
                 BringGameForeground();
 
             if (C.Notification_Toast)
-                DisplayToastNotification("Cosmic Exploration", "I.C.E. has stopped running");
+                DisplayToastNotification(Loc.T("Cosmic Exploration"), Loc.T("I.C.E. has stopped running"));
 
             if (C.Notification_FlashTaskbar)
                 FlashTaskbarIcon();

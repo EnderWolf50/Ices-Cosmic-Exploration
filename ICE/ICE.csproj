@@ -16,6 +16,7 @@
 
 	<ItemGroup>
 		<Content Include="ICE.json" />
+		<EmbeddedResource Include="Localization\zh-TW.json" />
 		<EmbeddedResource Include="Resources\TrophyIcons\bronze_trophy.png" />
 		<EmbeddedResource Include="Resources\TrophyIcons\gold_trophy.png" />
 		<EmbeddedResource Include="Resources\TrophyIcons\silver_trophy.png" />

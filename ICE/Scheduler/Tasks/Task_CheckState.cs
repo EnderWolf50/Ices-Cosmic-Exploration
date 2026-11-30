@@ -150,8 +150,8 @@ namespace ICE.Scheduler.Tasks
                     PlayerHelper.GetItemCount(itemId, out var credits);
                     if (credits >= C.LunarCreditsCap)
                     {
-                        string message = $"You've either hit the Lunar Credit threshold, or gone above it.\n" +
-                                         $"Stopping I.C.E.";
+                        string message = Loc.T("You've either hit the Lunar Credit threshold, or gone above it.\n") +
+                                         Loc.T("Stopping I.C.E.");
                         Notification(message);
                         SchedulerMain.State = IceState.Idle;
                         return true;
@@ -161,7 +161,7 @@ namespace ICE.Scheduler.Tasks
                 {
                     if (GenericHelpers.TryGetAddonMaster<WKSHud>("WKSHud", out var hud) && hud.IsAddonReady && (hud.CosmoCredit >= C.CosmoCreditsCap))
                     {
-                        Notification($"Stopping the plugin as you have {hud.CosmoCredit} Cosmocredits.");
+                        Notification(Loc.F("Stopping the plugin as you have {0} Cosmocredits.", hud.CosmoCredit));
                         SchedulerMain.State = IceState.Idle;
                         return true;
                     }
@@ -181,7 +181,7 @@ namespace ICE.Scheduler.Tasks
                 {
                     IceLogging.Error($"We're currently set in agenda mode, and it says we have none... if you believe this is an error, and you can prove that" +
                         $"you have setup your agenda to do as you want, please let me know <3", tag);
-                    Notification($"Agenda is currently empty. Please add items");
+                    Notification(Loc.T("Agenda is currently empty. Please add items"));
                     SchedulerMain.State = IceState.Idle;
                     P.TaskManager.Tasks.Clear();
                     return true;
@@ -203,8 +203,8 @@ namespace ICE.Scheduler.Tasks
                     var level = Player.GetLevel((Job)jobId);
                     if (level >= C.TargetLevel)
                     {
-                        string message = "Stop At Player Level is enabled. \n" +
-                                        $"Your current level is: {Player.Level} and Goal: {C.TargetLevel}";
+                        string message = Loc.T("Stop At Player Level is enabled. \n") +
+                                        Loc.F("Your current level is: {0} and Goal: {1}", Player.Level, C.TargetLevel);
                         Notification(message);
 
                         SchedulerMain.State = IceState.Idle;
@@ -216,8 +216,8 @@ namespace ICE.Scheduler.Tasks
                     var currentScore = cosmicClassInfo[jobId].Score;
                     if (currentScore >= C.CosmicScoreCap)
                     {
-                        string message = "Stop At Cosmic Score is enabled. \n" +
-                            $"Your current level is: {currentScore} and Goal: {C.CosmicScoreCap}";
+                        string message = Loc.T("Stop At Cosmic Score is enabled. \n") +
+                            Loc.F("Your current level is: {0} and Goal: {1}", currentScore, C.CosmicScoreCap);
                         Notification(message);
                         SchedulerMain.State = IceState.Idle;
                         return true;
@@ -232,7 +232,7 @@ namespace ICE.Scheduler.Tasks
                     PlayerHelper.GetItemCount(itemId, out var credits);
                     if (credits >= C.LunarCreditsCap)
                     {
-                        string message = $"You've either hit the Lunar Credit threshold, or gone above it. Stopping";
+                        string message = Loc.T("You've either hit the Lunar Credit threshold, or gone above it. Stopping");
                         Notification(message);
 
                         SchedulerMain.State = IceState.Idle;
@@ -243,7 +243,7 @@ namespace ICE.Scheduler.Tasks
                 {
                     if (PlayerHelper.GetItemCount(CosmicHelper.CosmoCreditItemId, out var amount) && amount >= C.CosmoCreditsCap)
                     {
-                        Notification($"Stopping the plugin as you have {amount} Cosmocredits.");
+                        Notification(Loc.F("Stopping the plugin as you have {0} Cosmocredits.", amount));
                         SchedulerMain.State = IceState.Idle;
                         return true;
                     }
@@ -280,7 +280,7 @@ namespace ICE.Scheduler.Tasks
                                 }
                                 else
                                 {
-                                    Notification("We're at the point we can turn in the relic! Please do so, or disable stop when at relic turnin");
+                                    Notification(Loc.T("We're at the point we can turn in the relic! Please do so, or disable stop when at relic turnin"));
                                     SchedulerMain.State = IceState.Idle;
                                     return true;
                                 }
@@ -313,7 +313,7 @@ namespace ICE.Scheduler.Tasks
 
                             if (isCapped)
                             {
-                                Notification("We've reached the completed relic level wooo! Stopping for now");
+                                Notification(Loc.T("We've reached the completed relic level wooo! Stopping for now"));
                                 SchedulerMain.State = IceState.Idle;
                                 P.TaskManager.Tasks.Clear();
                                 return true;
@@ -336,7 +336,7 @@ namespace ICE.Scheduler.Tasks
                     // if 15 <= 20
                     if (C.RelicLv <= relicInfo.Stage_Current)
                     {
-                        Notification($"Stopping the plugin as your current tool is at {relicInfo.Stage_Current} and your goal was: {C.RelicLv}");
+                        Notification(Loc.F("Stopping the plugin as your current tool is at {0} and your goal was: {1}", relicInfo.Stage_Current, C.RelicLv));
                         SchedulerMain.State = IceState.Idle;
                         return true;
                     }
@@ -346,7 +346,7 @@ namespace ICE.Scheduler.Tasks
                     var mastery = cosmicClassInfo[jobId];
                     if (C.MasteryCap <= mastery.Mastery)
                     {
-                        Notification($"Stopping the plugin as your mastery score is at {mastery.Mastery} and your goal was: {C.MasteryCap}");
+                        Notification(Loc.F("Stopping the plugin as your mastery score is at {0} and your goal was: {1}", mastery.Mastery, C.MasteryCap));
                         SchedulerMain.State = IceState.Idle;
                         return true;
                     }
@@ -374,8 +374,8 @@ namespace ICE.Scheduler.Tasks
 
             var jobName = CosmicHelper.ClassInfoDict.TryGetValue(jobId, out var jobClass) ? jobClass.JobName : jobId.ToString();
             var moonName = CosmicMoonRegistry.GetDisplayName(territory);
-            string message = $"Stop When Standard Missions Golded is enabled.\n" +
-                             $"All {total} standard missions are gold for {jobName} on {moonName} ({golded}/{total}).";
+            string message = Loc.T("Stop When Standard Missions Golded is enabled.\n") +
+                             Loc.F("All {0} standard missions are gold for {1} on {2} ({3}/{4}).", total, jobName, moonName, golded, total);
             Notification(message);
             SchedulerMain.State = IceState.Idle;
             P.TaskManager.Tasks.Clear();

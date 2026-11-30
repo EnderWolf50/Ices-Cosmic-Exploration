@@ -181,7 +181,7 @@ namespace ICE.Ui.MainUi.HelpFolder
                         clipboardText.AppendLine($"Start: X: {log.PlayerStart.X:N2}, Y: {log.PlayerStart.Y:N2}, Z: {log.PlayerStart.Z:N2}");
                         clipboardText.Append($"End: X: {log.PlayerDestination.X:N2}, Y: {log.PlayerDestination.Y:N2}, Z: {log.PlayerDestination.Z:N2}");
                         ImGui.SetClipboardText($"{clipboardText}");
-                        Notify.Success("Log copied to clipbard");
+                        Notify.Success(Loc.T("Log copied to clipbard"));
                     }
                     ImGui.PopID();
 

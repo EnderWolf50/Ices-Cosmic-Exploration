@@ -32,14 +32,14 @@ public static partial class SettingsUi
         Draw = () =>
         {
             var showOverlay = C.ShowOverlay;
-            if (ImGui.Checkbox("Auto-Open Overlay", ref showOverlay))
+            if (ImGui.Checkbox(Loc.T("Auto-Open Overlay"), ref showOverlay))
             {
                 C.ShowOverlay = showOverlay;
                 C.Save();
             }
 
             ImGui.SameLine();
-            if (ImGui.Button("Open Overlay") && !P.overlayWindow.IsOpen)
+            if (ImGui.Button(Loc.T("Open Overlay")) && !P.overlayWindow.IsOpen)
                 P.overlayWindow.IsOpen = true;
         }
     };
@@ -64,7 +64,7 @@ public static partial class SettingsUi
         Draw = () =>
         {
             var showExp = C.ShowExpBars;
-            if (ImGui.Checkbox("Show Experience Bars on Overlay", ref showExp))
+            if (ImGui.Checkbox(Loc.T("Show Experience Bars on Overlay"), ref showExp))
             {
                 C.ShowExpBars = showExp;
                 C.Save();
@@ -75,7 +75,7 @@ public static partial class SettingsUi
 
             ImGui.SameLine();
             var hideWhenMaxed = C.ShowExpBars_HideWhenMaxed;
-            if (ImGui.Checkbox("Until maxed only", ref hideWhenMaxed))
+            if (ImGui.Checkbox(Loc.T("Until maxed only"), ref hideWhenMaxed))
             {
                 C.ShowExpBars_HideWhenMaxed = hideWhenMaxed;
                 C.Save();
@@ -91,7 +91,7 @@ public static partial class SettingsUi
         Draw = () =>
         {
             var showClassScore = C.ShowCurrentScore;
-            if (ImGui.Checkbox("Show Current Class Score", ref showClassScore))
+            if (ImGui.Checkbox(Loc.T("Show Current Class Score"), ref showClassScore))
             {
                 C.ShowCurrentScore = showClassScore;
                 C.Save();
@@ -99,7 +99,7 @@ public static partial class SettingsUi
 
             ImGui.SameLine();
             var showTotalScore = C.ShowTotalScore;
-            if (ImGui.Checkbox("Show Total Score", ref showTotalScore))
+            if (ImGui.Checkbox(Loc.T("Show Total Score"), ref showTotalScore))
             {
                 C.ShowTotalScore = showTotalScore;
                 C.Save();
@@ -107,7 +107,7 @@ public static partial class SettingsUi
 
             ImGui.SameLine();
             var showMasteryScore = C.ShowMasteryScore;
-            if (ImGui.Checkbox("Show Mastery Score", ref showMasteryScore))
+            if (ImGui.Checkbox(Loc.T("Show Mastery Score"), ref showMasteryScore))
             {
                 C.ShowMasteryScore = showMasteryScore;
                 C.Save();
@@ -141,7 +141,7 @@ public static partial class SettingsUi
         Draw = () =>
         {
             var filterByCurrentJob = C.Overlay_FilterByCurrentJob;
-            if (ImGui.Checkbox("Filter by current job only", ref filterByCurrentJob))
+            if (ImGui.Checkbox(Loc.T("Filter by current job only"), ref filterByCurrentJob))
             {
                 C.Overlay_FilterByCurrentJob = filterByCurrentJob;
                 C.Save();

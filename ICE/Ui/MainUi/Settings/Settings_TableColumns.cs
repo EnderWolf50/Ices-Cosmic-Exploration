@@ -158,7 +158,7 @@ public static class Settings_TableColumns
                 }
                 C.SaveDebounced();
 
-                Notify.Success($"Applied settings to: {amountApplied} missions, just for you buddy.");
+                Notify.Success(Loc.F("Applied settings to: {0} missions, just for you buddy.", amountApplied));
                 ImGui.CloseCurrentPopup();
             }
 

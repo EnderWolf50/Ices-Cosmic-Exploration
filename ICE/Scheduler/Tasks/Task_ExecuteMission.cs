@@ -31,9 +31,9 @@ namespace ICE.Scheduler.Tasks
                 {
                     if (notUpdatedFisher && P.AutoHook.Installed)
                     {
-                        string message = $"[I.C.E.] You didn't read the little warning in the mission setup\n" +
-                            "You need to update autohook for you to be able to fish here on Auxesia.\n" +
-                            "Please swap to testing version";
+                        string message = Loc.T("[I.C.E.] You didn't read the little warning in the mission setup\n") +
+                            Loc.T("You need to update autohook for you to be able to fish here on Auxesia.\n") +
+                            Loc.T("Please swap to testing version");
                         IceLogging.Error($"{message}", "Execute Mission");
                         Svc.Chat.Print(new()
                         {

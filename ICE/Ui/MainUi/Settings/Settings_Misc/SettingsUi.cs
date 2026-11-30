@@ -133,7 +133,7 @@ public static partial class SettingsUi
 
         if (_filtered.Count == 0)
         {
-            ImGui.TextDisabled($"No settings match \"{_searchQuery}\".");
+            ImGui.TextDisabled(Loc.F("No settings match \"{0}\".", _searchQuery));
             return;
         }
 
@@ -143,14 +143,14 @@ public static partial class SettingsUi
     private static void DrawSearchBar()
     {
         ImGui.SetNextItemWidth(-1);
-        if (ImGui.InputTextWithHint("##settings-search", "Search settings...", ref _searchQuery, 128))
+        if (ImGui.InputTextWithHint("##settings-search", Loc.T("Search settings..."), ref _searchQuery, 128))
             _filterDirty = true;
 
         if (string.IsNullOrEmpty(_searchQuery))
             return;
 
         ImGui.SameLine();
-        if (ImGui.SmallButton("Clear"))
+        if (ImGui.SmallButton(Loc.T("Clear")))
         {
             _searchQuery = string.Empty;
             _filterDirty = true;
@@ -211,8 +211,8 @@ public static partial class SettingsUi
             x += iconSize.X + 4 * ImGuiHelpers.GlobalScale;
         }
 
-        var textSize = ImGui.CalcTextSize(category);
-        drawList.AddText(new Vector2(x, rectMin.Y + (rectHeight - textSize.Y) / 2f), color, category);
+        var textSize = ImGui.CalcTextSize(Loc.T(category));
+        drawList.AddText(new Vector2(x, rectMin.Y + (rectHeight - textSize.Y) / 2f), color, Loc.T(category));
 
         return open;
     }
@@ -230,10 +230,10 @@ public static partial class SettingsUi
             Draw = () =>
             {
                 var value = get();
-                var changed = ImGui.Checkbox(label, ref value);
+                var changed = ImGui.Checkbox(Loc.T(label), ref value);
 
                 if (tooltip != null && ImGui.IsItemHovered())
-                    ImGui.SetTooltip(tooltip);
+                    ImGui.SetTooltip(Loc.T(tooltip));
 
                 if (!changed)
                     return;

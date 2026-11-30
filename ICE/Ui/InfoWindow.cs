@@ -16,7 +16,7 @@ namespace ICE.Ui
 {
     internal class InfoWindow : Window
     {
-        public InfoWindow() : base($"Ice's Cosmic Exploration - Info")
+        public InfoWindow() : base(Loc.T("Ice's Cosmic Exploration - Info"))
         {
             Flags = ImGuiWindowFlags.None;
             SizeConstraints = new()

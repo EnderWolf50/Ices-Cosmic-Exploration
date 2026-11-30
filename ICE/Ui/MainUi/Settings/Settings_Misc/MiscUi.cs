@@ -24,7 +24,7 @@ public static partial class SettingsUi
         Draw = () =>
         {
             var removeStellar = C.RemoveStellarStatus;
-            if (ImGui.Checkbox("Auto-Remove Stellar Status", ref removeStellar))
+            if (ImGui.Checkbox(Loc.T("Auto-Remove Stellar Status"), ref removeStellar))
             {
                 C.RemoveStellarStatus = removeStellar;
                 C.Save();
@@ -32,8 +32,8 @@ public static partial class SettingsUi
 
             ImGui.SameLine();
             ImGuiEx.IconWithTooltip(FontAwesomeIcon.InfoCircle,
-                "Automatically removes the Star Contributor visual effect (the glow you get for being a top contributor).\n" +
-                "The buff restores itself when you re-enter the zone.");
+                Loc.T("Automatically removes the Star Contributor visual effect (the glow you get for being a top contributor).\n") +
+                Loc.T("The buff restores itself when you re-enter the zone."));
         }
     };
 
@@ -45,7 +45,7 @@ public static partial class SettingsUi
         Draw = () =>
         {
             var startOnMoon = C.StartUponEnterMoon;
-            if (ImGui.Checkbox("Auto start upon entering a Cosmic Exploration area", ref startOnMoon))
+            if (ImGui.Checkbox(Loc.T("Auto start upon entering a Cosmic Exploration area"), ref startOnMoon))
             {
                 C.StartUponEnterMoon = startOnMoon;
                 C.Save();
@@ -53,10 +53,10 @@ public static partial class SettingsUi
 
             ImGui.SameLine();
             ImGuiEx.IconWithTooltip(FontAwesomeIcon.QuestionCircle,
-                "This will check to see if you're on a gathering/crafting class upon first entering the moon.\n" +
-                "If you are, it will automatically start as if you had pressed the start button yourself\n" +
-                "Really useful if you have a tool to auto-log you in/if you just want to enter the moon and go\n" +
-                "This will ONLY run upon first entry.");
+                Loc.T("This will check to see if you're on a gathering/crafting class upon first entering the moon.\n") +
+                Loc.T("If you are, it will automatically start as if you had pressed the start button yourself\n") +
+                Loc.T("Really useful if you have a tool to auto-log you in/if you just want to enter the moon and go\n") +
+                Loc.T("This will ONLY run upon first entry."));
         }
     };
 
@@ -72,7 +72,7 @@ public static partial class SettingsUi
         Draw = () =>
         {
             var removeGold = C.RemoveAfterGold;
-            if (ImGui.Checkbox("Remove Mission Upon Gold Completion", ref removeGold))
+            if (ImGui.Checkbox(Loc.T("Remove Mission Upon Gold Completion"), ref removeGold))
             {
                 C.RemoveAfterGold = removeGold;
                 C.Save();
@@ -81,7 +81,7 @@ public static partial class SettingsUi
             using (ImRaii.Disabled(!removeGold))
             {
                 var keepARanks = C.KeepARanks;
-                if (ImGui.Checkbox("Keep \"A Rank\" missions and below", ref keepARanks))
+                if (ImGui.Checkbox(Loc.T("Keep \"A Rank\" missions and below"), ref keepARanks))
                 {
                     C.KeepARanks = keepARanks;
                     C.Save();
@@ -103,7 +103,7 @@ public static partial class SettingsUi
         {
             var timeHistory = C.TimeHistoryLimit;
             ImGui.SetNextItemWidth(100);
-            if (ImGui.InputInt("Average Time History to keep", ref timeHistory))
+            if (ImGui.InputInt(Loc.T("Average Time History to keep"), ref timeHistory))
             {
                 C.TimeHistoryLimit = timeHistory;
                 C.Save();
@@ -113,8 +113,8 @@ public static partial class SettingsUi
             ImGui.TextDisabled("?");
             if (ImGui.IsItemHovered())
             {
-                ImGui.SetTooltip("Anything below 0 to keep all logs\n" +
-                                 "Above 0 to keep a set limit");
+                ImGui.SetTooltip(Loc.T("Anything below 0 to keep all logs\n") +
+                                 Loc.T("Above 0 to keep a set limit"));
             }
         }
     };
@@ -133,11 +133,11 @@ public static partial class SettingsUi
 
     private static void DrawPostMissionCommands()
     {
-        ImGui.TextWrapped("Input below a list of commands that you would like to run after a run has been completed. \n" +
-                          "This is kind of my way of letting you somewhat script/set up a sequence of other things that you would like to do that might not be included in the plugin itself. \n" +
-                          "If you want something more complex, just make an SND script at that point. And have this run that script post lol.");
+        ImGui.TextWrapped(Loc.T("Input below a list of commands that you would like to run after a run has been completed. \n") +
+                          Loc.T("This is kind of my way of letting you somewhat script/set up a sequence of other things that you would like to do that might not be included in the plugin itself. \n") +
+                          Loc.T("If you want something more complex, just make an SND script at that point. And have this run that script post lol."));
 
-        if (ImGui.Button("Add New Command"))
+        if (ImGui.Button(Loc.T("Add New Command")))
         {
             C.PostMissionCommands.Add(new MissionCommand
             {
@@ -150,9 +150,9 @@ public static partial class SettingsUi
         if (!ImGui.BeginTable("Mission Commands", 3, ImGuiTableFlags.SizingFixedFit | ImGuiTableFlags.Borders))
             return;
 
-        ImGui.TableSetupColumn("Command");
-        ImGui.TableSetupColumn("Delay");
-        ImGui.TableSetupColumn("Remove");
+        ImGui.TableSetupColumn(Loc.T("Command"));
+        ImGui.TableSetupColumn(Loc.T("Delay"));
+        ImGui.TableSetupColumn(Loc.T("Remove"));
         ImGui.TableHeadersRow();
 
         MissionCommand? toRemove = null;
@@ -217,7 +217,7 @@ public static partial class SettingsUi
         Draw = () =>
         {
             var placebo = C.PlaceboCheckbox;
-            if (ImGui.Checkbox("Increase Gathering & Crafting Speed", ref placebo))
+            if (ImGui.Checkbox(Loc.T("Increase Gathering & Crafting Speed"), ref placebo))
             {
                 C.PlaceboCheckbox = placebo;
                 C.Save();
@@ -225,9 +225,9 @@ public static partial class SettingsUi
 
             ImGui.SameLine();
             ImGui_Ice.IconWithTooltip(FontAwesomeIcon.QuestionCircle,
-                "This does abosolutely nothing\n" +
-                "But I know there's going to be people who enable this and don't read, so it's a tehe.\n" +
-                "Thanks for using my plugin though, it means a lot <3", false);
+                Loc.T("This does abosolutely nothing\n") +
+                Loc.T("But I know there's going to be people who enable this and don't read, so it's a tehe.\n") +
+                Loc.T("Thanks for using my plugin though, it means a lot <3"), false);
         }
     };
 
@@ -239,7 +239,7 @@ public static partial class SettingsUi
         Draw = () =>
         {
             var fakeFishing = C.FakeIncreaseFisher;
-            if (ImGui.Checkbox("Increase Fishing Speed", ref fakeFishing))
+            if (ImGui.Checkbox(Loc.T("Increase Fishing Speed"), ref fakeFishing))
             {
                 C.FakeIncreaseFisher = fakeFishing;
                 C.SaveDebounced();
@@ -247,8 +247,8 @@ public static partial class SettingsUi
 
             ImGui.SameLine();
             ImGui_Ice.IconWithTooltip(FontAwesomeIcon.QuestionCircle,
-                "This is your warning, this will just apply a clown head to you every minute or so from glamourer.\n" +
-                "100% a joke setting, don't take it seriously. I don't have the technology for this", false);
+                Loc.T("This is your warning, this will just apply a clown head to you every minute or so from glamourer.\n") +
+                Loc.T("100% a joke setting, don't take it seriously. I don't have the technology for this"), false);
         }
     };
 
@@ -264,7 +264,7 @@ public static partial class SettingsUi
         Draw = () =>
         {
             var v = C.Notification_Foreground;
-            if (ImGui.Checkbox("Bring game to foreground", ref v))
+            if (ImGui.Checkbox(Loc.T("Bring game to foreground"), ref v))
             {
                 C.Notification_Foreground = v;
                 C.Save();
@@ -272,7 +272,7 @@ public static partial class SettingsUi
             if (!P.NotificationIPC.Installed)
             {
                 ImGui.SameLine();
-                ImGui_Ice.IconWithTooltip(FontAwesomeIcon.ExclamationTriangle, "Need to install Notification Master", false);
+                ImGui_Ice.IconWithTooltip(FontAwesomeIcon.ExclamationTriangle, Loc.T("Need to install Notification Master"), false);
             }
         }
     };
@@ -285,7 +285,7 @@ public static partial class SettingsUi
         Draw = () =>
         {
             var v = C.Notification_Toast;
-            if (ImGui.Checkbox("Send a toast message when stopped", ref v))
+            if (ImGui.Checkbox(Loc.T("Send a toast message when stopped"), ref v))
             {
                 C.Notification_Toast = v;
                 C.Save();
@@ -293,7 +293,7 @@ public static partial class SettingsUi
             if (!P.NotificationIPC.Installed)
             {
                 ImGui.SameLine();
-                ImGui_Ice.IconWithTooltip(FontAwesomeIcon.ExclamationTriangle, "Need to install Notification Master", false);
+                ImGui_Ice.IconWithTooltip(FontAwesomeIcon.ExclamationTriangle, Loc.T("Need to install Notification Master"), false);
             }
         }
     };
@@ -306,7 +306,7 @@ public static partial class SettingsUi
         Draw = () =>
         {
             var v = C.Notification_FlashTaskbar;
-            if (ImGui.Checkbox("Flash the icon on your bar", ref v))
+            if (ImGui.Checkbox(Loc.T("Flash the icon on your bar"), ref v))
             {
                 C.Notification_FlashTaskbar = v;
                 C.Save();
@@ -314,7 +314,7 @@ public static partial class SettingsUi
             if (!P.NotificationIPC.Installed)
             {
                 ImGui.SameLine();
-                ImGui_Ice.IconWithTooltip(FontAwesomeIcon.ExclamationTriangle, "Need to install Notification Master", false);
+                ImGui_Ice.IconWithTooltip(FontAwesomeIcon.ExclamationTriangle, Loc.T("Need to install Notification Master"), false);
             }
         }
     };

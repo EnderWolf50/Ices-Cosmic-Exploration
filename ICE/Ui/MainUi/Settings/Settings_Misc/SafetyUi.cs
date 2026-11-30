@@ -16,16 +16,16 @@ public static partial class SettingsUi
         Draw = () =>
         {
             var enabled = C.DelayGrabMission;
-            if (ImGui.Checkbox("Add delay to mission menu", ref enabled))
+            if (ImGui.Checkbox(Loc.T("Add delay to mission menu"), ref enabled))
             {
                 C.DelayGrabMission = enabled;
                 C.Save();
             }
 
             ImGuiEx.HelpMarker(
-                "This is here for safety! If you want to decrease the delay between missions be my guest.\n" +
-                "Safety is around... 250? If you're having animation locks you can absolutely increase it higher\n" +
-                "Or if you're feeling daredevil. Lower it. I'm not your dad (will tell dad jokes though.");
+                Loc.T("This is here for safety! If you want to decrease the delay between missions be my guest.\n") +
+                Loc.T("Safety is around... 250? If you're having animation locks you can absolutely increase it higher\n") +
+                Loc.T("Or if you're feeling daredevil. Lower it. I'm not your dad (will tell dad jokes though."));
 
             if (!enabled)
                 return;
@@ -33,7 +33,7 @@ public static partial class SettingsUi
             ImGui.SameLine();
             ImGui.SetNextItemWidth(150);
             var amount = C.DelayIncrease;
-            if (ImGui.SliderInt("ms###Mission", ref amount, 0, 1000))
+            if (ImGui.SliderInt(Loc.T("ms###Mission"), ref amount, 0, 1000))
             {
                 C.DelayIncrease = amount;
                 C.SaveDebounced();
@@ -49,16 +49,16 @@ public static partial class SettingsUi
         Draw = () =>
         {
             var enabled = C.DelayCraft;
-            if (ImGui.Checkbox("Add delay to crafting menu", ref enabled))
+            if (ImGui.Checkbox(Loc.T("Add delay to crafting menu"), ref enabled))
             {
                 C.DelayCraft = enabled;
                 C.Save();
             }
 
             ImGuiEx.HelpMarker(
-                "This is here for safety! If you want to decrease the delay before turnin be my guest.\n" +
-                "Safety is around... 2500? If you're having animation locks you can absolutely increase it higher\n" +
-                "Or if you're feeling daredevil. Lower it. I'm not your dad (will tell dad jokes though.");
+                Loc.T("This is here for safety! If you want to decrease the delay before turnin be my guest.\n") +
+                Loc.T("Safety is around... 2500? If you're having animation locks you can absolutely increase it higher\n") +
+                Loc.T("Or if you're feeling daredevil. Lower it. I'm not your dad (will tell dad jokes though."));
 
             if (!enabled)
                 return;
@@ -66,7 +66,7 @@ public static partial class SettingsUi
             ImGui.SameLine();
             ImGui.SetNextItemWidth(150);
             var amount = C.DelayCraftIncrease;
-            if (ImGui.SliderInt("ms###Crafting", ref amount, 500, 5000))
+            if (ImGui.SliderInt(Loc.T("ms###Crafting"), ref amount, 500, 5000))
             {
                 C.DelayCraftIncrease = amount;
                 C.SaveDebounced();
@@ -83,7 +83,7 @@ public static partial class SettingsUi
         {
             var delay = C.DelayPostRelic;
             ImGui.SetNextItemWidth(150);
-            if (ImGui.SliderInt("Delay Post Relic Turnin", ref delay, 0, 5000))
+            if (ImGui.SliderInt(Loc.T("Delay Post Relic Turnin"), ref delay, 0, 5000))
             {
                 C.DelayPostRelic = delay;
                 C.SaveDebounced();

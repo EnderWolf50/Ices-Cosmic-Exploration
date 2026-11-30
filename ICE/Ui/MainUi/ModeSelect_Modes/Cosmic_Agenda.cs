@@ -282,7 +282,7 @@ namespace ICE.Ui.MainUi.ModeSelect_Modes
                         else
                         {
                             // Optional: show an error notification
-                            Notify.Error("Invalid import string.");
+                            Notify.Error(Loc.T("Invalid import string."));
                         }
                     }
 
