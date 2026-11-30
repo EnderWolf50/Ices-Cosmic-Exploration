@@ -19,7 +19,13 @@ namespace ICE.Utilities
         public static bool SelfRepairCrafter => Ov?.SelfRepairCrafter ?? G.SelfRepairCrafter;
         public static bool RepairAtVendor => Ov?.RepairAtVendor ?? G.RepairAtVendor;
         public static int RepairPercent => Ov?.RepairPercent ?? G.RepairPercent;
+#if API13
+        // 7.3's Repair window repairs only the category its dropdown shows, Equipped by default, and
+        // callback 1, upstream's request to repair every item on later clients, does nothing there.
+        public static bool RepairAllGear => false;
+#else
         public static bool RepairAllGear => Ov?.RepairAllGear ?? G.RepairAllGear;
+#endif
         public static bool Stop_DarkMatter => G.Stop_DarkMatter;
         public static int Minimum_DarkMatter => Ov?.Minimum_DarkMatter ?? G.Minimum_DarkMatter;
 

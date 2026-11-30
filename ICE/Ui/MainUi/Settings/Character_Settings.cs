@@ -181,6 +181,9 @@ namespace ICE.Ui.MainUi.Settings
                 bool repairAll = C.RepairAllGear;
                 if (ImGui.Checkbox("Repair all gear in bag", ref repairAll))
                 { C.RepairAllGear = repairAll; C.Save(); }
+#if API13
+                ImGui.TextDisabled("API 13: the 7.3 client repairs equipped gear only, so this setting has no effect.");
+#endif
 
                 bool stopDarkMatter = C.Stop_DarkMatter;
                 if (ImGui.Checkbox("Stop when below x dark matter", ref stopDarkMatter))

@@ -154,7 +154,7 @@ namespace ICE.Scheduler.Tasks
                     }
                     else if (EzThrottler.Throttle("Sending Repair Request", 2000))
                     {
-                        if (C.RepairAllGear)
+                        if (Char_Info.RepairAllGear)
                         {
                             IceLogging.Debug("Firing off callbacl to repair all", "Self Repair Task: All");
                             GenericHandlers.FireCallback("Repair", true, 1);
@@ -239,7 +239,12 @@ namespace ICE.Scheduler.Tasks
                 {
                     selfRepairRequests++;
                     IceLogging.Debug($"Repair Callback ({selfRepairRequests}/{MaxSelfRepairRequests})", "[Self Repair Task]");
+#if API13
+                    // Click Repair All the way Artisan's self repair does on the 7.3 client.
+                    new Repair((nint)addon2).RepairAll();
+#else
                     ECommons.Automation.Callback.Fire(addon2, true, 0);
+#endif
                 }
             }
             return false;
