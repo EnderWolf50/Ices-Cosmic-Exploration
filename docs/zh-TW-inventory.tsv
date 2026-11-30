@@ -2738,7 +2738,7 @@ f33a93c126	ICE/Ui/Debug_Tabs/Debug_Ui/Ui_IPCTesting.cs	214	translate	P2	You need
 f0ef16ea95	ICE/Ui/Debug_Tabs/Debug_Ui/Ui_IPCTesting.cs	220	preserve	-	{0}			
 6a2e6566b9	ICE/Ui/Debug_Tabs/Debug_Ui/Ui_IPCTesting.cs	222	translate	P2	Test Glamour			
 a10a0d8f94	ICE/Ui/Debug_Tabs/Debug_Ui/Ui_IPCTesting.cs	226	translate	P2	Test Hat			
-8140d2b509	ICE/Ui/Debug_Tabs/Debug_Ui/Ui_IPCTesting.cs	230	translate	P2	Test Visor			
+8140d2b509	ICE/Ui/Debug_Tabs/Debug_Ui/Ui_IPCTesting.cs	230	translate	P2	Test Visor	visor=面罩#glossary		
 0f04e4db38	ICE/Ui/Debug_Tabs/Debug_Ui/Ui_MapTesting.cs	17	preserve	-	TableId			
 414c77ca58	ICE/Ui/Debug_Tabs/Debug_Ui/Ui_MapTesting.cs	21	translate	P2	Test Radius	Radius=範圍#Addon:710:0		
 575faa24b0	ICE/Ui/Debug_Tabs/Debug_Ui/Ui_MapTesting.cs	28	log	-	X: {0} Y: {1} Radius: {2}	Radius=範圍#Addon:710:0		
@@ -3853,7 +3853,7 @@ a1f5928314	ICE/Ui/MainUi/ModeSelect_Modes/Cosmic_Agenda.cs	382	preserve	-	{0}
 7190df10ed	ICE/Ui/MainUi/ModeSelect_Modes/Cosmic_Agenda.cs	384	preserve	-	{0}			
 2a2f8289e9	ICE/Ui/MainUi/ModeSelect_Modes/Cosmic_Agenda.cs	385	preserve	-				
 73a00b5df3	ICE/Ui/MainUi/ModeSelect_Modes/Cosmic_Agenda.cs	390	preserve	-	{0}			
-3244d2abdc	ICE/Ui/MainUi/ModeSelect_Modes/Cosmic_Agenda.cs	407	translate	P1	You currently don't have any profiles saved! Please either make one and save, or import if you would like to populate this listing	listing=上架商品#glossary		
+3244d2abdc	ICE/Ui/MainUi/ModeSelect_Modes/Cosmic_Agenda.cs	407	translate	P1	You currently don't have any profiles saved! Please either make one and save, or import if you would like to populate this listing			
 ed59f2c7f9	ICE/Ui/MainUi/ModeSelect_Modes/Cosmic_Agenda.cs	421	translate	P1	Standard			
 3c65b5e50b	ICE/Ui/MainUi/ModeSelect_Modes/Cosmic_Agenda.cs	422	translate	P1	Relic Grind Mode			
 c5741e08f4	ICE/Ui/MainUi/ModeSelect_Modes/Cosmic_Agenda.cs	423	translate	P1	Leveling Mode			
@@ -4338,7 +4338,7 @@ a63d06bea0	ICE/Ui/MainUi/Settings/GatherSettings.cs	271	internal-id	-	Food Selec
 b49ff6effe	ICE/Ui/MainUi/Settings/GatherSettings.cs	304	preserve	-	x {0}			
 f40507d12e	ICE/Ui/MainUi/Settings/GatherSettings.cs	321	translate	P1	Disable Pathfinding Between Gathering Nodes	Gathering=採集特性#Addon:276:0;Gathering=獲得力#Addon:277:0;Gathering=採集資訊#Addon:1922:0;Gathering=大地使者#Addon:13234:0;Gathering=開拓採集#Addon:15391:0		
 619414f8e8	ICE/Ui/MainUi/Settings/GatherSettings.cs	328	translate	P1	This will disable the pathfinding between the nodes WHILE in the mission\n			
-19b044e4a2	ICE/Ui/MainUi/Settings/GatherSettings.cs	329	translate	P1	But still allow the automation of skills/gathering actions/desynth between missions\n			
+19b044e4a2	ICE/Ui/MainUi/Settings/GatherSettings.cs	329	translate	P1	But still allow the automation of skills/gathering actions/desynth between missions\n	automation=自動化#glossary		
 8b9bce1382	ICE/Ui/MainUi/Settings/GatherSettings.cs	330	translate	P1	This is VERY testing beta, so there might be issues\n			
 034a726f6f	ICE/Ui/MainUi/Settings/GatherSettings.cs	331	translate	P1	"I swear on cuthulu's name if you enable this then ask ""Why it don't work"""			
 6690a481a9	ICE/Ui/MainUi/Settings/GatherSettings.cs	332	translate	P1	You'll be banned by the shadow realm	The Shadow=影忍#Title:182:0		
@@ -5006,7 +5006,7 @@ c5f453de37	ICE/Ui/MainUi/Settings/TravelSettings.cs	102	translate	P1	360 = the w
 22a718565a	ICE/Ui/MainUi/Settings/TravelSettings.cs	103	translate	P1	Anything besides that will chose within that fan (if it's available)		其他數值則在該扇形內選擇（若可用）	
 5961fe7634	ICE/Ui/MainUi/Settings/TravelSettings.cs	106	translate	P1	Disable Pathfinding Between Gathering Nodes	!Gathering=採集特性#Addon:276:0;!Gathering=獲得力#Addon:277:0;!Gathering=採集資訊#Addon:1922:0;!Gathering=大地使者#Addon:13234:0;!Gathering=開拓採集#Addon:15391:0	停用採集點之間的尋路	
 8ed6c15569	ICE/Ui/MainUi/Settings/TravelSettings.cs	113	translate	P1	This will disable the pathfinding between the nodes WHILE in the mission\n		這會在任務「進行中」停用採集點之間的尋路\n	
-6f99fac879	ICE/Ui/MainUi/Settings/TravelSettings.cs	114	translate	P1	But still allow the automation of skills/gathering actions/desynth between missions\n		但仍會在任務之間自動使用技能、採集動作與分解\n	
+6f99fac879	ICE/Ui/MainUi/Settings/TravelSettings.cs	114	translate	P1	But still allow the automation of skills/gathering actions/desynth between missions\n	!automation=自動化#glossary	但仍會在任務之間自動使用技能、採集動作與分解\n	
 19d9ebf471	ICE/Ui/MainUi/Settings/TravelSettings.cs	115	translate	P1	This is VERY testing beta, so there might be issues\n		這是「非常」早期的測試版，可能會有問題\n	
 8ad84997a2	ICE/Ui/MainUi/Settings/TravelSettings.cs	116	translate	P1	"I swear on cuthulu's name if you enable this then ask ""Why it don't work"""		我以克蘇魯之名發誓，若你啟用後還來問「為什麼不能用」	
 3e2d25bd1a	ICE/Ui/MainUi/Settings/TravelSettings.cs	117	translate	P1	You'll be banned by the shadow realm	!The Shadow=影忍#Title:182:0	你會被暗影界放逐	
