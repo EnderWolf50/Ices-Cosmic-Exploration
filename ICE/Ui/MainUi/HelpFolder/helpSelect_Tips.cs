@@ -22,8 +22,8 @@ namespace ICE.Ui.MainUi.HelpFolder
         {
             return tipSelected switch
             {
-                Help_Selection.Welcome => "Welcome",
-                Help_Selection.ModeSelection => "Mode Selection",
+                Help_Selection.Welcome => Loc.T("Welcome"),
+                Help_Selection.ModeSelection => Loc.T("Mode Selection"),
                 Help_Selection.AgendaMode => "Cosmic Agenda",
                 _ => tipSelected.ToString()
             };
@@ -64,7 +64,7 @@ namespace ICE.Ui.MainUi.HelpFolder
                 }
                 else
                 {
-                    ImGui.Text("Unknown Tip View");
+                    ImGui.Text(Loc.T("Unknown Tip View"));
                 }
             }
             ImGui.EndChild();
@@ -72,8 +72,8 @@ namespace ICE.Ui.MainUi.HelpFolder
 
         private static void ScoreMax()
         {
-            ImGui.TextWrapped("Each planet has a dedicated set of missions are deemed the most \"Optimal\" when it comes to farming score." +
-                "\nThere's certain missions that are worth grinding more than others. Weather/time also plays a part of it all. Below is what I would recommend on a per class basis.");
+            ImGui.TextWrapped(Loc.T("Each planet has a dedicated set of missions are deemed the most \"Optimal\" when it comes to farming score.") +
+                Loc.T("\nThere's certain missions that are worth grinding more than others. Weather/time also plays a part of it all. Below is what I would recommend on a per class basis."));
             ImGui.TextWrapped("");
         }
     }

@@ -9,20 +9,20 @@ public static unsafe partial class CosmicHelper
     public static string PlaylistOptionString(PlaylistOptions option)
     {
         if (CosmicMoonRegistry.TryGetMoonForMaxRelicOption(option, out var moon))
-            return $"Max {moon.DisplayName} Relic [Lv. {moon.MaxRelicStage}]";
+            return Loc.F("Max {0} Relic [Lv. {1}]", moon.DisplayName, moon.MaxRelicStage);
 
         return option switch
         {
-            PlaylistOptions.None => "None",
-            PlaylistOptions.SelectedRelicLv => "Selected Relic Level",
-            PlaylistOptions.CreditAmount => "Credit Amount",
-            PlaylistOptions.PlanetAmount => "Planetary Credit Amount",
-            PlaylistOptions.DronebitAmount => "Planetary Dronebit Amount",
-            PlaylistOptions.ClassLevel => "Class Level",
-            PlaylistOptions.ClassScore => "Class Score",
-            PlaylistOptions.GoldClassMissions => "All Missions Golded",
-            PlaylistOptions.ToolMaxExp => "Max Tool Exp",
-            PlaylistOptions.MasteryScore => "Mastery Score",
+            PlaylistOptions.None => Loc.T("None"),
+            PlaylistOptions.SelectedRelicLv => Loc.T("Selected Relic Level"),
+            PlaylistOptions.CreditAmount => Loc.T("Credit Amount"),
+            PlaylistOptions.PlanetAmount => Loc.T("Planetary Credit Amount"),
+            PlaylistOptions.DronebitAmount => Loc.T("Planetary Dronebit Amount"),
+            PlaylistOptions.ClassLevel => Loc.T("Class Level"),
+            PlaylistOptions.ClassScore => Loc.T("Class Score"),
+            PlaylistOptions.GoldClassMissions => Loc.T("All Missions Golded"),
+            PlaylistOptions.ToolMaxExp => Loc.T("Max Tool Exp"),
+            PlaylistOptions.MasteryScore => Loc.T("Mastery Score"),
             _ => "???"
         };
     }

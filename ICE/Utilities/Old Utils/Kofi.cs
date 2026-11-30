@@ -49,11 +49,7 @@ internal class Kofi // Heavily borrowed from the Ecommons version.
 
     private static readonly uint ColorText = 0xFFFFFFFF;
 
-    private static string PatreonButtonTooltip => $"""
-				If you like {Svc.PluginInterface.Manifest.Name}, please consider supporting it's developer via Ko-Fi! 
-				Help prevent against global warning by telling good dad jokes and keeping me warm.
-				Left click - to go to Ko-Fi;
-				""";
+    private static string PatreonButtonTooltip => Loc.F("If you like {0}, please consider supporting it's developer via Ko-Fi! \nHelp prevent against global warning by telling good dad jokes and keeping me warm.\nLeft click - to go to Ko-Fi;", Svc.PluginInterface.Manifest.Name);
 
     public static void DrawButton()
     {

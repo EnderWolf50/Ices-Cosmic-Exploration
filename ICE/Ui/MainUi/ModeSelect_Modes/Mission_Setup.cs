@@ -98,7 +98,7 @@ namespace ICE.Ui.MainUi.ModeSelect_Modes
                     modeIcon = FontAwesomeIcon.ClipboardList;
                 }
 
-                ImGuiEx.IconWithText(modeIcon, $"{modeType} Mode");
+                ImGuiEx.IconWithText(modeIcon, Loc.F("{0} Mode", modeType));
 
                 ImGui.SameLine(0, 10 * scale);
 
@@ -108,7 +108,7 @@ namespace ICE.Ui.MainUi.ModeSelect_Modes
                 float yOffset = (textHeight - buttonHeight) / 2f;
                 ImGui.SetCursorPosY(ImGui.GetCursorPosY() + yOffset);
 
-                if (ImGuiEx.IconButtonWithText(FontAwesomeIcon.Play, "Mode Selection"))
+                if (ImGuiEx.IconButtonWithText(FontAwesomeIcon.Play, Loc.T("Mode Selection")))
                 {
                     ImGui.OpenPopup("Mode Select | Select Mode Window");
                 }
@@ -137,21 +137,21 @@ namespace ICE.Ui.MainUi.ModeSelect_Modes
                     {
                         ImGui.BeginTooltip();
 
-                        ImGui.Text("It appears that you have on of the following enabled");
+                        ImGui.Text(Loc.T("It appears that you have on of the following enabled"));
                         if (C.StopOnceHitCosmicScore)
-                            ImGui.BulletText($"Stop at Cosmic Score [{C.CosmicScoreCap:N0}]");
+                            ImGui.BulletText(Loc.F("Stop at Cosmic Score [{0:N0}]", C.CosmicScoreCap));
                         if (C.StopWhenLevel)
-                            ImGui.BulletText($"Stop When Level [{C.TargetLevel:N0}]");
+                            ImGui.BulletText(Loc.F("Stop When Level [{0:N0}]", C.TargetLevel));
                         if (C.StopOnceHitCosmoCredits)
-                            ImGui.BulletText($"Stop once cosmo credit hit [{C.CosmoCreditsCap:N0}]");
+                            ImGui.BulletText(Loc.F("Stop once cosmo credit hit [{0:N0}]", C.CosmoCreditsCap));
                         if (C.StopOnceHitLunarCredits)
-                            ImGui.BulletText($"Stop once planetary credit hit [{C.LunarCreditsCap:N0}]");
+                            ImGui.BulletText(Loc.F("Stop once planetary credit hit [{0:N0}]", C.LunarCreditsCap));
                         if (C.StopOnceRelicFinished)
-                            ImGui.BulletText($"Stop once relic completed");
+                            ImGui.BulletText(Loc.T("Stop once relic completed"));
                         if (C.StopOnceStandardMissionsGolded)
-                            ImGui.BulletText("Stop when all standard missions are golded");
+                            ImGui.BulletText(Loc.T("Stop when all standard missions are golded"));
 
-                        ImGui.Text("So if you stop and you're unsure why... this might be why");
+                        ImGui.Text(Loc.T("So if you stop and you're unsure why... this might be why"));
 
                         ImGui.EndTooltip();
                     }
@@ -168,7 +168,7 @@ namespace ICE.Ui.MainUi.ModeSelect_Modes
                 // Leveling on a hub requires QuickLevelList entries; gathering still needs route YAML per territory
                 using (ImRaii.Disabled(SchedulerMain.State != IceState.Idle || !usingSupportedJob || unsupportedMoon))
                 {
-                    if (ImGui.Button("Start", new Vector2(150 * scale, 0)))
+                    if (ImGui.Button(Loc.T("Start"), new Vector2(150 * scale, 0)))
                     {
                         SchedulerMain.EnablePlugin();
                     }
@@ -182,7 +182,7 @@ namespace ICE.Ui.MainUi.ModeSelect_Modes
                     if (ImGui.IsItemHovered())
                     {
                         ImGui.BeginTooltip();
-                        ImGui.Text("Hey! You need to update artisan to use this mode, please update to at minimum:");
+                        ImGui.Text(Loc.T("Hey! You need to update artisan to use this mode, please update to at minimum:"));
                         ImGui.Text("4.0.4.29");
                         ImGui.EndTooltip();
                     }
@@ -195,14 +195,14 @@ namespace ICE.Ui.MainUi.ModeSelect_Modes
                     if (ImGui.IsItemHovered())
                     {
                         ImGui.BeginTooltip();
-                        ImGui.Text($"Hey! {unsupportedHub.DisplayName} is not supported for leveling yet.");
+                        ImGui.Text(Loc.F("Hey! {0} is not supported for leveling yet.", unsupportedHub.DisplayName));
                         var missing = new List<string>();
                         if (!CosmicMoonRegistry.HasLevelingContent(unsupportedHub))
                             missing.Add("QuickLevelList missions");
                         if (!CosmicMoonContent.HasGatheringRoutes(unsupportedHub.TerritoryId))
                             missing.Add("gathering routes");
                         if (missing.Count > 0)
-                            ImGui.Text($"Still needed: {string.Join(", ", missing)}.");
+                            ImGui.Text(Loc.F("Still needed: {0}.", string.Join(", ", missing)));
                         ImGui.EndTooltip();
                     }
                 }
@@ -214,9 +214,9 @@ namespace ICE.Ui.MainUi.ModeSelect_Modes
                     if (ImGui.IsItemHovered())
                     {
                         ImGui.BeginTooltip();
-                        ImGui.Text($"Hey! Your version of autohook is not currently supported on this planet");
-                        ImGui.Text($"You need to (currently) be on the testing version to be able fish automated here");
-                        ImGui.Text($"There will be another warning to pop up if you try and run this still and it selects a fishing mission...");
+                        ImGui.Text(Loc.T("Hey! Your version of autohook is not currently supported on this planet"));
+                        ImGui.Text(Loc.T("You need to (currently) be on the testing version to be able fish automated here"));
+                        ImGui.Text(Loc.T("There will be another warning to pop up if you try and run this still and it selects a fishing mission..."));
                         ImGui.EndTooltip();
                     }
                 }
@@ -230,7 +230,7 @@ namespace ICE.Ui.MainUi.ModeSelect_Modes
                     using (ImRaii.PushColor(ImGuiCol.ButtonHovered, new Vector4(0.9f, 0.3f, 0.3f, 1.0f)))
                     using (ImRaii.PushColor(ImGuiCol.ButtonActive, new Vector4(0.7f, 0.1f, 0.1f, 1.0f)))
                     {
-                        if (ImGui.Button("Stop", new Vector2(150 * scale, 0)))
+                        if (ImGui.Button(Loc.T("Stop"), new Vector2(150 * scale, 0)))
                         {
                             SchedulerMain.DisablePlugin();
                         }
@@ -240,7 +240,7 @@ namespace ICE.Ui.MainUi.ModeSelect_Modes
                 ImGui.SameLine(0, 10 * scale);
                 ImGui.SetCursorPosY(ImGui.GetCursorPosY() + yOffset);
 
-                if (ImGui.Button("Mission Settings"))
+                if (ImGui.Button(Loc.T("Mission Settings")))
                 {
                     ImGui.OpenPopup("Mission Settings: Popup");
                 }
@@ -248,26 +248,26 @@ namespace ICE.Ui.MainUi.ModeSelect_Modes
                 {
                     // TODO: Mission Settings
                     bool grindAllProvisionals = C.GrindAllProvisionals;
-                    if (ImGui.Checkbox("Provisional: Allow All Classes", ref grindAllProvisionals))
+                    if (ImGui.Checkbox(Loc.T("Provisional: Allow All Classes"), ref grindAllProvisionals))
                     {
                         C.GrindAllProvisionals = grindAllProvisionals;
                         C.Save();
                     }
-                    ImGuiEx.HelpMarker("Enabling this will show you all weather/timed/sequence missions that you can grind,\n" +
-                                       "ON TOP OF doing the normal missions for whichever class you start on.\n" +
-                                       "If you just want to focus one specific class, set this to false");
+                    ImGuiEx.HelpMarker(Loc.T("Enabling this will show you all weather/timed/sequence missions that you can grind,\n") +
+                                       Loc.T("ON TOP OF doing the normal missions for whichever class you start on.\n") +
+                                       Loc.T("If you just want to focus one specific class, set this to false"));
 
                     bool allowCriticalsAllClass = C.GrindOffClassRedAlert;
-                    if (ImGui.Checkbox("Critical: Allow All Classes", ref allowCriticalsAllClass))
+                    if (ImGui.Checkbox(Loc.T("Critical: Allow All Classes"), ref allowCriticalsAllClass))
                     {
                         C.GrindOffClassRedAlert = allowCriticalsAllClass;
                         C.Save();
                     }
-                    ImGuiEx.HelpMarker($"This will allow you to grind other classes for criticals/red alerts. " +
-                        $"(So if you're on crp, but a bsm red alert pops up)");
+                    ImGuiEx.HelpMarker(Loc.T("This will allow you to grind other classes for criticals/red alerts. ") +
+                        Loc.T("(So if you're on crp, but a bsm red alert pops up)"));
 
                     bool removeGold = C.RemoveAfterGold;
-                    if (ImGui.Checkbox("Remove Mission Upon Gold Completion", ref removeGold))
+                    if (ImGui.Checkbox(Loc.T("Remove Mission Upon Gold Completion"), ref removeGold))
                     {
                         C.RemoveAfterGold = removeGold;
                         C.Save();
@@ -275,16 +275,16 @@ namespace ICE.Ui.MainUi.ModeSelect_Modes
                     using (ImRaii.Disabled(!removeGold))
                     {
                         bool keepARanks = C.KeepARanks;
-                        if (ImGui.Checkbox("Keep \"A Rank\" missions and below", ref keepARanks))
+                        if (ImGui.Checkbox(Loc.T("Keep \"A Rank\" missions and below"), ref keepARanks))
                         {
                             C.KeepARanks = keepARanks;
                             C.Save();
                         }
                     }
 
-                    ImGui.Checkbox("Stop after current mission", ref Mission_Settings.StopAfterCurrent);
+                    ImGui.Checkbox(Loc.T("Stop after current mission"), ref Mission_Settings.StopAfterCurrent);
                     bool relicTurnin = C.TurninRelic;
-                    if (ImGui.Checkbox($"Turnin if relic is complete##RelicTurnin_GeneralSetting", ref relicTurnin))
+                    if (ImGui.Checkbox(Loc.T("Turnin if relic is complete##RelicTurnin_GeneralSetting"), ref relicTurnin))
                     {
                         C.TurninRelic = relicTurnin;
                         C.Save();
@@ -293,45 +293,45 @@ namespace ICE.Ui.MainUi.ModeSelect_Modes
                     ImGui.TextDisabled("?");
                     if (ImGui.IsItemHovered())
                     {
-                        ImGui.SetTooltip("THIS IS YOUR HEADS UP ON HOW THIS WORKS. If I change this in the future, this tooltip will also change.\n" +
-                                         "1: This will check for your current CLASS [not menu class, actual current class] for relic turnin.\n" +
-                                         "2: You must not have the tool eqipped for this to run full auto. \n" +
-                                         "\t- This is due to the fact that I cba coding this in at this time. (might change my mind in the future *shrugs*)\n" +
-                                         "3: This will take prio over \"Stop @ Relic Turnin\", in the sense that if you have both enabled, it will turnin vs stop. And continue about it's day\n" +
-                                         "4: If you're on a crafting class, it will return you back to the stop you were crafting post turnin. \n" +
-                                         "\t- This is optional, you can disable it at your own free will, I just like this so I can just go back to an isolated area of my choosing");
+                        ImGui.SetTooltip(Loc.T("THIS IS YOUR HEADS UP ON HOW THIS WORKS. If I change this in the future, this tooltip will also change.\n") +
+                                         Loc.T("1: This will check for your current CLASS [not menu class, actual current class] for relic turnin.\n") +
+                                         Loc.T("2: You must not have the tool eqipped for this to run full auto. \n") +
+                                         Loc.T("\t- This is due to the fact that I cba coding this in at this time. (might change my mind in the future *shrugs*)\n") +
+                                         Loc.T("3: This will take prio over \"Stop @ Relic Turnin\", in the sense that if you have both enabled, it will turnin vs stop. And continue about it's day\n") +
+                                         Loc.T("4: If you're on a crafting class, it will return you back to the stop you were crafting post turnin. \n") +
+                                         Loc.T("\t- This is optional, you can disable it at your own free will, I just like this so I can just go back to an isolated area of my choosing"));
                     }
 
                     ImGui.Separator();
                     bool relic_AllowRedAlert = C.Relic_IncludeCriticals;
-                    if (ImGui.Checkbox("Relic Mode: Allow Red Alerts", ref relic_AllowRedAlert))
+                    if (ImGui.Checkbox(Loc.T("Relic Mode: Allow Red Alerts"), ref relic_AllowRedAlert))
                     {
                         C.Relic_IncludeCriticals = relic_AllowRedAlert;
                         C.Save();
                     }
 
                     bool OnlySelected = C.XPRelicOnlyEnabled;
-                    if (ImGui.Checkbox("Relic Mode: Only Enabled", ref OnlySelected))
+                    if (ImGui.Checkbox(Loc.T("Relic Mode: Only Enabled"), ref OnlySelected))
                     {
                         C.XPRelicOnlyEnabled = OnlySelected;
                         C.Save();
                     }
-                    if (ImGui.Button("Open Job Swap Settings"))
+                    if (ImGui.Button(Loc.T("Open Job Swap Settings")))
                     {
                         C.SelectedTab = WindowSelection.CharacterSettings;
                     }
 
-                    if (ImGui.Button("Save Current Mission Preset"))
+                    if (ImGui.Button(Loc.T("Save Current Mission Preset")))
                     {
                         ImGui.OpenPopup("Preset Save Editor");
                     }
 
                     if (ImGui.BeginPopup("Preset Save Editor"))
                     {
-                        ImGui.InputText($"Playlist Name", ref newListName);
+                        ImGui.InputText(Loc.T("Playlist Name"), ref newListName);
                         using (ImRaii.Disabled(string.IsNullOrEmpty(newListName)))
                         {
-                            if (ImGui.Button("Save New List"))
+                            if (ImGui.Button(Loc.T("Save New List")))
                             {
                                 List<uint> new_Playlist = new();
                                 foreach (var mission in C.MissionConfig.Where(x => x.Value.Enabled))
@@ -356,26 +356,26 @@ namespace ICE.Ui.MainUi.ModeSelect_Modes
 
                     if (C.Mission_Playlist.Count > 0)
                     {
-                        if (ImGui.Button("View All Presets"))
+                        if (ImGui.Button(Loc.T("View All Presets")))
                         {
                             ImGui.OpenPopup("Preset: List Viewer");
                         }
 
                         if (ImGui.BeginPopup("Preset: List Viewer"))
                         {
-                            ImGui.Text($"Load Mission Preset");
+                            ImGui.Text(Loc.T("Load Mission Preset"));
 
                             if (ImGui.BeginTable($"Preset: TableViewer", 3, ImGuiTableFlags.SizingFixedFit | ImGuiTableFlags.RowBg | ImGuiTableFlags.Borders))
                             {
-                                ImGui.TableSetupColumn("Name");
-                                ImGui.TableSetupColumn("Amount Enabled");
+                                ImGui.TableSetupColumn(Loc.T("Name"));
+                                ImGui.TableSetupColumn(Loc.T("Amount Enabled"));
 
                                 ImGui.TableHeadersRow();
 
                                 ImGui.TableNextRow();
                                 ImGui.TableSetColumnIndex(0);
                                 ImGui.AlignTextToFramePadding();
-                                ImGui.Text($"Clear All");
+                                ImGui.Text(Loc.T("Clear All"));
                                 ImGui.SameLine();
                                 if (ImGuiEx.IconButton(FontAwesomeIcon.ArrowUpRightFromSquare, $"FreshPreset_Button"))
                                 {
@@ -408,7 +408,7 @@ namespace ICE.Ui.MainUi.ModeSelect_Modes
                                     }
                                     if (ImGui.IsItemHovered())
                                     {
-                                        ImGui.SetTooltip("Import Missions");
+                                        ImGui.SetTooltip(Loc.T("Import Missions"));
                                     }
 
                                     ImGui.TableNextColumn();
@@ -423,7 +423,7 @@ namespace ICE.Ui.MainUi.ModeSelect_Modes
                                     }
                                     if (ImGui.IsItemHovered())
                                     {
-                                        ImGui.SetTooltip("Remove from list");
+                                        ImGui.SetTooltip(Loc.T("Remove from list"));
                                     }
                                 }
 
@@ -451,15 +451,15 @@ namespace ICE.Ui.MainUi.ModeSelect_Modes
                     if (!missionButtons.Success)
                         return;
 
-                    ImGui_Ice.DrawRankButton("Red Alert", MissionFilter.RedAlert, MissionTable);
-                    ImGui_Ice.DrawRankButton("Sequence", MissionFilter.Sequence, MissionTable);
-                    ImGui_Ice.DrawRankButton("Weather", MissionFilter.Weather, MissionTable);
-                    ImGui_Ice.DrawRankButton("Timed", MissionFilter.Timed, MissionTable);
-                    ImGui_Ice.DrawRankButton("Master", MissionFilter.Master, MissionTable);
-                    ImGui_Ice.DrawRankButton("A Rank", MissionFilter.ARank, MissionTable);
-                    ImGui_Ice.DrawRankButton("B Rank", MissionFilter.BRank, MissionTable);
-                    ImGui_Ice.DrawRankButton("C Rank", MissionFilter.CRank, MissionTable);
-                    ImGui_Ice.DrawRankButton("D Rank", MissionFilter.DRank, MissionTable);
+                    ImGui_Ice.DrawRankButton(Loc.T("Red Alert"), MissionFilter.RedAlert, MissionTable);
+                    ImGui_Ice.DrawRankButton(Loc.T("Sequence"), MissionFilter.Sequence, MissionTable);
+                    ImGui_Ice.DrawRankButton(Loc.T("Weather"), MissionFilter.Weather, MissionTable);
+                    ImGui_Ice.DrawRankButton(Loc.T("Timed"), MissionFilter.Timed, MissionTable);
+                    ImGui_Ice.DrawRankButton(Loc.T("Master"), MissionFilter.Master, MissionTable);
+                    ImGui_Ice.DrawRankButton(Loc.T("A Rank"), MissionFilter.ARank, MissionTable);
+                    ImGui_Ice.DrawRankButton(Loc.T("B Rank"), MissionFilter.BRank, MissionTable);
+                    ImGui_Ice.DrawRankButton(Loc.T("C Rank"), MissionFilter.CRank, MissionTable);
+                    ImGui_Ice.DrawRankButton(Loc.T("D Rank"), MissionFilter.DRank, MissionTable);
 
                     ImGui_Ice.EndCategoryButtonRow();
                 }
@@ -483,7 +483,7 @@ namespace ICE.Ui.MainUi.ModeSelect_Modes
                             MissionTable = new(TableItems);
                         }
                         var filterActive = MissionTable.FilteredItems.Count != 0 && MissionTable.FilteredItems.Count != ItemCount;
-                        var filterCount = filterActive ? $" (of {ItemCount})" : "";
+                        var filterCount = filterActive ? Loc.F(" (of {0})", ItemCount) : "";
                         var height = ImGui.GetFrameHeight();
                         MissionTable.Draw(height + 4f);
                     }

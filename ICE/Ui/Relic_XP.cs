@@ -49,11 +49,11 @@ using System.Collections.Generic;namespace ICE.Ui
 
             var maxRelicStage = CosmicMoonRegistry.GetMaxRelicStage((uint)Svc.ClientState.TerritoryType);
 
-            ImGui.Text($"Stage: {stage}");
+            ImGui.Text(Loc.F("Stage: {0}", stage));
             if (MaxStage)
             {
                 ImGui.SameLine();
-                ImGui.Text("[MAX]");
+                ImGui.Text(Loc.T("[MAX]"));
             }
             foreach (var type in XPTable)
             {
@@ -63,7 +63,7 @@ using System.Collections.Generic;namespace ICE.Ui
                 float windowSize = ImGui.GetWindowSize().X - 20;
                 Vector2 size = new Vector2(windowSize, 10);
 
-                string overlay = $"ID: {current} / {max}";
+                string overlay = Loc.F("ID: {0} / {1}", current, max);
                 string xpType = "";
                 if (type.Key == 1)
                     xpType = "I";
@@ -82,11 +82,11 @@ using System.Collections.Generic;namespace ICE.Ui
 
                 if (stage != maxRelicStage)
                 {
-                    DrawXPBar($"Type: {xpType}", current, needed, size, max);
+                    DrawXPBar(Loc.F("Type: {0}", xpType), current, needed, size, max);
                 }
                 else
                 {
-                    DrawXPBar($"Type: {xpType}", current, max, size, max);
+                    DrawXPBar(Loc.F("Type: {0}", xpType), current, max, size, max);
                 }
             }
         }
