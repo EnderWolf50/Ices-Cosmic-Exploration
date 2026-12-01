@@ -396,7 +396,7 @@ fff64a1344	ICE/Scheduler/Tasks/Task_AbandonMission.cs	12	internal-id	-	Abandonin
 971713f03f	ICE/Scheduler/Tasks/Task_AbandonMission.cs	24	log	-	Abandon Mission	Abandon=放棄#Addon:469:0;Abandon=中止#Addon:526:0		
 29de650d8e	ICE/Scheduler/Tasks/Task_AbandonMission.cs	46	log	-	Current mission is 0, checking to see where we need to be now			
 9e865394e7	ICE/Scheduler/Tasks/Task_AbandonMission.cs	52	internal-id	-	Score Check Update			
-e9d1e73592	ICE/Scheduler/Tasks/Task_AbandonMission.cs	57	internal-id	-	Stop fishing so we can turn in this mission!	turn in=遞交#glossary		
+e9d1e73592	ICE/Scheduler/Tasks/Task_AbandonMission.cs	57	internal-id	-	Stop fishing so we can turn in this mission!	turn in=繳交#glossary		
 ec54efbbc6	ICE/Scheduler/Tasks/Task_AbandonMission.cs	78	log	-	Reporting the mission			
 5532a21149	ICE/Scheduler/Tasks/Task_AbandonMission.cs	86	log	-	Abandoning the mission			
 71afbc176b	ICE/Scheduler/Tasks/Task_ArtifactSearch.cs	21	log	-	Drone NPC: Path to	NPC=NPC#glossary		
@@ -903,9 +903,9 @@ e98587b2d6	ICE/Scheduler/Tasks/Task_CheckState.cs	258	log	-	Current Lv: {0} | Ne
 78959b4fb0	ICE/Scheduler/Tasks/Task_CheckState.cs	262	log	-	We have a relic that we can potentionally turnin. These are the current Exp Stats			
 975adea3cf	ICE/Scheduler/Tasks/Task_CheckState.cs	267	log	-	Total Exp Types: {0}			
 8f7770cb9f	ICE/Scheduler/Tasks/Task_CheckState.cs	270	log	-	Kind [{0}] | Current: [{1}] / Needed: [{2}] | Max: [{3}]			
-d9173c88f8	ICE/Scheduler/Tasks/Task_CheckState.cs	276	log	-	We can turn in the relic! (Allegedly) So going to check to see if we need to do so	turn in=遞交#glossary		
+d9173c88f8	ICE/Scheduler/Tasks/Task_CheckState.cs	276	log	-	We can turn in the relic! (Allegedly) So going to check to see if we need to do so	turn in=繳交#glossary		
 dfbd5501d8	ICE/Scheduler/Tasks/Task_CheckState.cs	279	log	-	We have turnin set to true, going to queue up later turning the relic into researchingWay			
-0ac7dd2107	ICE/Scheduler/Tasks/Task_CheckState.cs	283	translate	P0	We're at the point we can turn in the relic! Please do so, or disable stop when at relic turnin	turn in=遞交#glossary	已經可以遞交宇宙工具了！請遞交，或停用「可遞交宇宙工具時停止」	
+0ac7dd2107	ICE/Scheduler/Tasks/Task_CheckState.cs	283	translate	P0	We're at the point we can turn in the relic! Please do so, or disable stop when at relic turnin	turn in=繳交#glossary	已經可以繳交宇宙工具了！請繳交，或停用「可繳交宇宙工具時停止」	
 d4680ea492	ICE/Scheduler/Tasks/Task_CheckState.cs	291	internal-id	-	Force update exp			
 13bf6227c5	ICE/Scheduler/Tasks/Task_CheckState.cs	293	log	-	We seem... to be missing the exp? Which is odd. So going to force an update?			
 1c542ce829	ICE/Scheduler/Tasks/Task_CheckState.cs	303	log	-	Checking Max Relic Exp			
@@ -1589,7 +1589,7 @@ aa3441f2aa	ICE/Scheduler/Tasks/Task_RelicTurnin.cs	22	log	-	Heading to the relic
 fa4c248672	ICE/Scheduler/Tasks/Task_RelicTurnin.cs	23	log	-	Talk to researchway			
 c19265d369	ICE/Scheduler/Tasks/Task_RelicTurnin.cs	24	log	-	Selecting Report			
 04a4f3b229	ICE/Scheduler/Tasks/Task_RelicTurnin.cs	25	log	-	Selecting the class to turnin on			
-85f6ae8f70	ICE/Scheduler/Tasks/Task_RelicTurnin.cs	30	log	-	Registering what job to turn in on	turn in=遞交#glossary		
+85f6ae8f70	ICE/Scheduler/Tasks/Task_RelicTurnin.cs	30	log	-	Registering what job to turn in on	turn in=繳交#glossary		
 d3590df753	ICE/Scheduler/Tasks/Task_RelicTurnin.cs	42	internal-id	-	Swapping jobs			
 073f6fe99c	ICE/Scheduler/Tasks/Task_RelicTurnin.cs	44	log	-	Telling the game to swap you to jobID: {0}			
 28ac5441cc	ICE/Scheduler/Tasks/Task_RelicTurnin.cs	52	log	-	Job swap is complete! Turning in the relic now	Job=特職技能#Addon:684:0;Job=特職#Addon:804:0		
@@ -1774,7 +1774,7 @@ a661ee481f	ICE/Scheduler/Tasks/Task_TurninMission.cs	174	log	-	Attempting to tur
 b722513fd8	ICE/Scheduler/Tasks/Task_TurninMission.cs	179	internal-id	-	Telling navmesh to stop			
 343984643d	ICE/Scheduler/Tasks/Task_TurninMission.cs	193	internal-id	-	Interacting with thing			
 e2894fd32c	ICE/Scheduler/Tasks/Task_TurninMission.cs	202	internal-id	-	Telling it to wait this much before turning it off			
-bebc81ed05	ICE/Scheduler/Tasks/Task_TurninMission.cs	217	internal-id	-	Stop fishing so we can turn in this mission!	turn in=遞交#glossary		
+bebc81ed05	ICE/Scheduler/Tasks/Task_TurninMission.cs	217	internal-id	-	Stop fishing so we can turn in this mission!	turn in=繳交#glossary		
 8062f95df7	ICE/Scheduler/Tasks/Task_TurninMission.cs	222	internal-id	-	Gathering	Gathering=採集特性#Addon:276:0;Gathering=獲得力#Addon:277:0;Gathering=採集資訊#Addon:1922:0;Gathering=大地使者#Addon:13234:0;Gathering=開拓採集#Addon:15391:0		
 4f799a0cd1	ICE/Scheduler/Tasks/Task_TurninMission.cs	224	internal-id	-	Closing the gathering window	The Gathering=群狼大廳#PlaceName:1357:0		
 b9a75372e3	ICE/Scheduler/Tasks/Task_TurninMission.cs	225	internal-id	-	Gathering	Gathering=採集特性#Addon:276:0;Gathering=獲得力#Addon:277:0;Gathering=採集資訊#Addon:1922:0;Gathering=大地使者#Addon:13234:0;Gathering=開拓採集#Addon:15391:0		
@@ -2345,7 +2345,7 @@ ee0f7b827d	ICE/Ui/Debug_Tabs/Debug_Tables/Table_MissionInfo.cs	373	translate	P2	
 16a2c7171c	ICE/Ui/Debug_Tabs/Debug_Tables/Table_MissionInfo.cs	391	preserve	-	{0}			
 978a49f3b8	ICE/Ui/Debug_Tabs/Debug_Tables/Table_MissionInfo.cs	395	translate	P2	Id: {0}			
 79500a2ee7	ICE/Ui/Debug_Tabs/Debug_Tables/Table_MissionInfo.cs	400	preserve	-	{0}			
-a2a237422f	ICE/Ui/Debug_Tabs/Debug_Tables/Table_MissionInfo.cs	412	translate	P2	Turn in	turn in=遞交#glossary		
+a2a237422f	ICE/Ui/Debug_Tabs/Debug_Tables/Table_MissionInfo.cs	412	translate	P2	Turn in	turn in=繳交#glossary		
 5dc27c7583	ICE/Ui/Debug_Tabs/Debug_Tables/Table_MissionInfo.cs	417	translate	P2	Abandon	Abandon=放棄#Addon:469:0;Abandon=中止#Addon:526:0		
 daed0780ae	ICE/Ui/Debug_Tabs/Debug_Tables/Table_MissionInfo.cs	424	translate	P2	Initiate	Initiate=開始#Addon:470:0		
 5a1c1bf262	ICE/Ui/Debug_Tabs/Debug_Tables/Table_MissionInfo.cs	443	log	-	public static Dictionary<uint, uint> MissionScoreDict = new Dictionary<uint, uint>	Dictionary=辭典#Addon:403:0		
@@ -3358,7 +3358,7 @@ ebb085735d	ICE/Ui/MainUi/HelpFolder/Tips_Folder/ModeSelection.cs	100	translate	P
 fe392f0270	ICE/Ui/MainUi/HelpFolder/Tips_Folder/ModeSelection.cs	107	preserve	-	Leveling Mode			
 0aff799f98	ICE/Ui/MainUi/HelpFolder/Tips_Folder/ModeSelection.cs	109	translate	P1	A mode designed around selecting the best missions that give both the most experience, while also		此模式會挑選經驗值最多、同時	
 a6c9dddc68	ICE/Ui/MainUi/HelpFolder/Tips_Folder/ModeSelection.cs	110	translate	P1	choosing the missions that can be done the quickest. These are all completed on bronze completion (aka the fastest you can complete a mission)		又能最快完成的任務。這些任務都以銅星完成（也就是完成任務最快的方式）	
-96239c34ab	ICE/Ui/MainUi/HelpFolder/Tips_Folder/ModeSelection.cs	111	translate	P1	because experience doesn't scale off of the level of turnin. Meaning if a mission gives 125% exp, it'll alwayws give that		因為經驗值不會隨遞交的評價而變化。也就是說，若任務給 125% 經驗值，就一定是這麼多	
+96239c34ab	ICE/Ui/MainUi/HelpFolder/Tips_Folder/ModeSelection.cs	111	translate	P1	because experience doesn't scale off of the level of turnin. Meaning if a mission gives 125% exp, it'll alwayws give that		因為經驗值不會隨繳交的評價而變化。也就是說，若任務給 125% 經驗值，就一定是這麼多	
 661da8f85e	ICE/Ui/MainUi/HelpFolder/Tips_Folder/ModeSelection.cs	114	translate	P1	Crafters		製作職業	
 b32397d704	ICE/Ui/MainUi/HelpFolder/Tips_Folder/ModeSelection.cs	115	translate	P1	Missions are selected with the lowest progress		選擇所需進展最低的任務	
 2db7d581f3	ICE/Ui/MainUi/HelpFolder/Tips_Folder/ModeSelection.cs	116	translate	P1	Quality DOES NOT MATTER for these	Quality=品質#Addon:216:0;Quality=初期品質#Addon:1432:0;Quality=加工技能#Addon:13419:0	這些任務的品質「完全不重要」	
@@ -3368,7 +3368,7 @@ b32397d704	ICE/Ui/MainUi/HelpFolder/Tips_Folder/ModeSelection.cs	115	translate	P
 5dbce515ea	ICE/Ui/MainUi/HelpFolder/Tips_Folder/ModeSelection.cs	120	translate	P1	These are the points where I found i could just get away with, if you want to make it go faster absolutely can grab gear more often between but.		這些是我覺得勉強過得去的時間點，如果想更快，當然可以在中間更常換裝備。	
 c5e85b999a	ICE/Ui/MainUi/HelpFolder/Tips_Folder/ModeSelection.cs	123	translate	P1	Gathering	!Gathering=採集特性#Addon:276:0;!Gathering=獲得力#Addon:277:0;!Gathering=採集資訊#Addon:1922:0;!Gathering=大地使者#Addon:13234:0;!Gathering=開拓採集#Addon:15391:0	採集	
 dc0fc947df	ICE/Ui/MainUi/HelpFolder/Tips_Folder/ModeSelection.cs	124	translate	P1	A bit more tedious, and defitenly not the fastest, but it's the safest so far.		比較繁瑣，也絕對不是最快的，但目前是最安全的。	
-ac306d1eb4	ICE/Ui/MainUi/HelpFolder/Tips_Folder/ModeSelection.cs	125	translate	P1	Fisher has profiles already built into the plugin, and Btn/Min will auto set profiles to be able to turnin missions ASAP	Fisher=漁師#Addon:823:0;plugin=插件#glossary	漁師已有插件內建的設定檔，園藝師／採掘師會自動設定設定檔，以便盡快遞交任務	
+ac306d1eb4	ICE/Ui/MainUi/HelpFolder/Tips_Folder/ModeSelection.cs	125	translate	P1	Fisher has profiles already built into the plugin, and Btn/Min will auto set profiles to be able to turnin missions ASAP	Fisher=漁師#Addon:823:0;plugin=插件#glossary	漁師已有插件內建的設定檔，園藝師／採掘師會自動設定設定檔，以便盡快繳交任務	
 7eb0adaa85	ICE/Ui/MainUi/HelpFolder/Tips_Folder/ModeSelection.cs	126	translate	P1	You NEED to get gear more often here than crafters, about every 5-7 levels below lv 50, then about every 3 levels after		這裡「必須」比製作職業更常換裝備，50 級以下大約每 5～7 級一次，之後大約每 3 級一次	
 6f733bf029	ICE/Ui/MainUi/HelpFolder/Tips_Folder/ModeSelection.cs	132	preserve	-	Cosmic Agenda | Agenda Mode			
 2d5dffcf47	ICE/Ui/MainUi/HelpFolder/Tips_Folder/ModeSelection.cs	134	translate	P1	The mode to help combine (most) of the other modes into one little playlist so you can set and forget.		此模式能把（大部分）其他模式組合成一個小清單，設定好就不用管。	
@@ -3628,24 +3628,24 @@ cc59d385a3	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1038	inte
 55229bb11d	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1040	internal-id	-	Mission_{0}			
 cb4dbcdcc3	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1041	translate	P1	Master Settings	!Master=公會長#Addon:2622:0;!Master=管理員#Addon:2811:0;!Master=會長#Addon:12952:0	大師設定	
 f24e3fddbb	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1047	preserve	-	[{0}] - {1}			
-00b374d997	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1058	translate	P1	Timed Turnin		時間到遞交	
-bdc5aeeae5	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1065	translate	P1	Will turnin once the timer runs out\n		會在計時器歸零時遞交\n	
+00b374d997	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1058	translate	P1	Timed Turnin		時間到繳交	
+bdc5aeeae5	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1065	translate	P1	Will turnin once the timer runs out\n		會在計時器歸零時繳交\n	
 4340926c3f	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1066	translate	P1	Currently there isn't a way to stop artisan from crafting, it's been requested\n		目前還沒辦法讓 Artisan 停止製作，已經提出需求了\n	
 2de1204b17	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1067	translate	P1	Please give it time		請給它一點時間	
 4d7047d226	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1071	translate	P1	Score Goal		評價目標	
-1da0a26292	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1078	translate	P1	Will turnin when 1 of the 2 things are met:\n		會在以下 2 個條件達成其一時遞交：\n	
+1da0a26292	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1078	translate	P1	Will turnin when 1 of the 2 things are met:\n		會在以下 2 個條件達成其一時繳交：\n	
 021a8e6b85	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1079	translate	P1	1: Score that you personally have set has been met\n		1：達到你自己設定的評價\n	
 63d1d1c6be	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1080	translate	P1	2: Timer has ran out\n		2：計時器已歸零\n	
 b1cbc01d86	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1081	translate	P1	You can set your score with this mode yourself, due to not knowing the scoring break points\n		由於還不知道評價的門檻，你可以自行在此模式設定評價\n	
 4c757a3707	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1082	translate	P1	Yet		目前是這樣	
 0d3159b4cd	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1087	translate	P1	Score Goal		評價目標	
 8ed87a16b1	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1096	translate	P1	After X Crafts		製作 X 次後	
-3945b7b2c9	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1103	translate	P1	Will turn in after X amount of crafts have been completed\n	turn in=遞交#glossary	會在完成 X 次製作後遞交\n	
+3945b7b2c9	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1103	translate	P1	Will turn in after X amount of crafts have been completed\n	turn in=繳交#glossary	會在完成 X 次製作後繳交\n	
 ca50d37186	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1104	translate	P1	Good if you're goal is to just craft a certain amount and not worry bout score\n	!Good=高品質#Addon:227:0;!Good=不錯#Addon:11251:0	適合只想製作一定數量、不在意評價的情況\n	
 a8da2de462	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1105	translate	P1	DO NOT. SET THIS TO SOME REDICULOUS AMOUNT AND ASK WHY IT DOESN'T WORK		不要。把這個設成誇張的數量，然後再來問為什麼不能用	
 4e7db8ac58	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1110	internal-id	-				
-015db0ab2f	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1118	translate	P1	Quick Turnin		快速遞交	
-beed1f506c	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1125	translate	P1	Will turnin the mission as soon as it can\n		會盡快遞交任務\n	
+015db0ab2f	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1118	translate	P1	Quick Turnin		快速繳交	
+beed1f506c	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1125	translate	P1	Will turnin the mission as soon as it can\n		會盡快繳交任務\n	
 0ad510a797	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1126	translate	P1	Very useful for quick score farming, mount tokens.\n		非常適合快速刷分數、坐騎代幣。\n	
 aa7bac8312	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1127	translate	P1	For BTN/MIN, this will gather the non-collectable item		對園藝師／採掘師而言，這會採集非收藏品的物品	
 3fce684ae5	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1143	internal-id	-	Mission_{0}			
@@ -3728,24 +3728,24 @@ b7f3c88c6b	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1866	inte
 71222f76a5	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1868	internal-id	-	Mission_{0}			
 7c3ee1ccf8	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1869	translate	P1	Master Settings	!Master=公會長#Addon:2622:0;!Master=管理員#Addon:2811:0;!Master=會長#Addon:12952:0	大師設定	
 ba0139a9fd	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1875	preserve	-	[{0}] - {1}			
-36e83e3a3a	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1886	translate	P1	Timed Turnin		時間到遞交	
-158d50da5c	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1893	translate	P1	Will turnin once the timer runs out\n		會在計時器歸零時遞交\n	
+36e83e3a3a	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1886	translate	P1	Timed Turnin		時間到繳交	
+158d50da5c	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1893	translate	P1	Will turnin once the timer runs out\n		會在計時器歸零時繳交\n	
 b5a243515a	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1894	translate	P1	Currently there isn't a way to stop artisan from crafting, it's been requested\n		目前還沒辦法讓 Artisan 停止製作，已經提出需求了\n	
 8da9a205e8	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1895	translate	P1	Please give it time		請給它一點時間	
 a7260798d7	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1899	translate	P1	Score Goal		評價目標	
-ace318f797	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1906	translate	P1	Will turnin when 1 of the 2 things are met:\n		會在以下 2 個條件達成其一時遞交：\n	
+ace318f797	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1906	translate	P1	Will turnin when 1 of the 2 things are met:\n		會在以下 2 個條件達成其一時繳交：\n	
 4102b4d759	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1907	translate	P1	1: Score that you personally have set has been met\n		1：達到你自己設定的評價\n	
 13cd66391a	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1908	translate	P1	2: Timer has ran out\n		2：計時器已歸零\n	
 d20fd6c056	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1909	translate	P1	You can set your score with this mode yourself, due to not knowing the scoring break points\n		由於還不知道評價的門檻，你可以自行在此模式設定評價\n	
 577678c4eb	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1910	translate	P1	Yet		目前是這樣	
 9083e45c6d	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1915	translate	P1	Score Goal		評價目標	
 814c11c818	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1924	translate	P1	After X Crafts		製作 X 次後	
-fa7b04f9be	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1931	translate	P1	Will turn in after X amount of crafts have been completed\n	turn in=遞交#glossary	會在完成 X 次製作後遞交\n	
+fa7b04f9be	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1931	translate	P1	Will turn in after X amount of crafts have been completed\n	turn in=繳交#glossary	會在完成 X 次製作後繳交\n	
 5f96946c58	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1932	translate	P1	Good if you're goal is to just craft a certain amount and not worry bout score\n	!Good=高品質#Addon:227:0;!Good=不錯#Addon:11251:0	適合只想製作一定數量、不在意評價的情況\n	
 ab48d8471d	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1933	translate	P1	DO NOT. SET THIS TO SOME REDICULOUS AMOUNT AND ASK WHY IT DOESN'T WORK		不要。把這個設成誇張的數量，然後再來問為什麼不能用	
 65c20a4beb	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1938	internal-id	-				
-37b460d5e7	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1946	translate	P1	Quick Turnin		快速遞交	
-7c3be88ea2	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1953	translate	P1	Will turnin the mission as soon as it can\n		會盡快遞交任務\n	
+37b460d5e7	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1946	translate	P1	Quick Turnin		快速繳交	
+7c3be88ea2	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1953	translate	P1	Will turnin the mission as soon as it can\n		會盡快繳交任務\n	
 d60dd459bd	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1954	translate	P1	Very useful for quick score farming, mount tokens.\n		非常適合快速刷分數、坐騎代幣。\n	
 54df9b80e0	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1955	translate	P1	For BTN/MIN, this will gather the non-collectable item		對園藝師／採掘師而言，這會採集非收藏品的物品	
 6d378ab17b	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1971	internal-id	-	Mission_{0}			
@@ -4004,14 +4004,14 @@ cb7d5a18ee	ICE/Ui/MainUi/ModeSelect_Modes/Mission_Setup.cs	267	translate	P1	(So 
 5e5d6f8eea	ICE/Ui/MainUi/ModeSelect_Modes/Mission_Setup.cs	270	translate	P1	Remove Mission Upon Gold Completion		達成金星後移除任務	
 72263c01cd	ICE/Ui/MainUi/ModeSelect_Modes/Mission_Setup.cs	278	translate	P1	"Keep ""A Rank"" missions and below"		保留「A階」及以下的任務	
 314733e367	ICE/Ui/MainUi/ModeSelect_Modes/Mission_Setup.cs	285	translate	P1	Stop after current mission		目前任務結束後停止	
-de318fc08c	ICE/Ui/MainUi/ModeSelect_Modes/Mission_Setup.cs	287	translate	P1	Turnin if relic is complete		宇宙工具完成時遞交	
+de318fc08c	ICE/Ui/MainUi/ModeSelect_Modes/Mission_Setup.cs	287	translate	P1	Turnin if relic is complete		宇宙工具完成時繳交	
 62bf2773c4	ICE/Ui/MainUi/ModeSelect_Modes/Mission_Setup.cs	293	preserve	-	?			
 a671596a0b	ICE/Ui/MainUi/ModeSelect_Modes/Mission_Setup.cs	296	translate	P1	THIS IS YOUR HEADS UP ON HOW THIS WORKS. If I change this in the future, this tooltip will also change.\n	!Heads Up=製作委託：提供給園藝師的皮帽#Leve:100:0	這是關於運作方式的事先說明。如果我日後修改，這個提示也會一起改。\n	
-26ea995a3c	ICE/Ui/MainUi/ModeSelect_Modes/Mission_Setup.cs	297	translate	P1	1: This will check for your current CLASS [not menu class, actual current class] for relic turnin.\n		1：這會檢查你目前的「職業」[不是選單上的職業，而是實際的目前職業] 來遞交宇宙工具。\n	
+26ea995a3c	ICE/Ui/MainUi/ModeSelect_Modes/Mission_Setup.cs	297	translate	P1	1: This will check for your current CLASS [not menu class, actual current class] for relic turnin.\n		1：這會檢查你目前的「職業」[不是選單上的職業，而是實際的目前職業] 來繳交宇宙工具。\n	
 578d5bdd15	ICE/Ui/MainUi/ModeSelect_Modes/Mission_Setup.cs	298	translate	P1	2: You must not have the tool eqipped for this to run full auto. \n		2：必須沒有裝備該工具，才能全自動執行。\n	
 b3d7f6ff7d	ICE/Ui/MainUi/ModeSelect_Modes/Mission_Setup.cs	299	translate	P1	\t- This is due to the fact that I cba coding this in at this time. (might change my mind in the future *shrugs*)\n		\t- 這是因為我現在懶得寫這部分。（未來可能會改變主意 *聳肩*）\n	
-ff2dd39439	ICE/Ui/MainUi/ModeSelect_Modes/Mission_Setup.cs	300	translate	P1	"3: This will take prio over ""Stop @ Relic Turnin"", in the sense that if you have both enabled, it will turnin vs stop. And continue about it's day\n"		3：這會優先於「可遞交宇宙工具時停止」，也就是兩者都啟用時，會遞交而不是停止，然後繼續做事\n	
-f084ef8766	ICE/Ui/MainUi/ModeSelect_Modes/Mission_Setup.cs	301	translate	P1	4: If you're on a crafting class, it will return you back to the stop you were crafting post turnin. \n		4：若你是製作職業，遞交後會帶你回到原本製作的地點。\n	
+ff2dd39439	ICE/Ui/MainUi/ModeSelect_Modes/Mission_Setup.cs	300	translate	P1	"3: This will take prio over ""Stop @ Relic Turnin"", in the sense that if you have both enabled, it will turnin vs stop. And continue about it's day\n"		3：這會優先於「可繳交宇宙工具時停止」，也就是兩者都啟用時，會繳交而不是停止，然後繼續做事\n	
+f084ef8766	ICE/Ui/MainUi/ModeSelect_Modes/Mission_Setup.cs	301	translate	P1	4: If you're on a crafting class, it will return you back to the stop you were crafting post turnin. \n		4：若你是製作職業，繳交後會帶你回到原本製作的地點。\n	
 f075643b31	ICE/Ui/MainUi/ModeSelect_Modes/Mission_Setup.cs	302	translate	P1	\t- This is optional, you can disable it at your own free will, I just like this so I can just go back to an isolated area of my choosing		\t- 這是可選的，你可以隨意停用，我只是喜歡這樣可以回到我自己選的偏僻地點	
 80927bc00c	ICE/Ui/MainUi/ModeSelect_Modes/Mission_Setup.cs	307	translate	P1	Relic Mode: Allow Red Alerts		Relic Mode：允許緊急任務	
 cc3ce27b17	ICE/Ui/MainUi/ModeSelect_Modes/Mission_Setup.cs	314	translate	P1	Relic Mode: Only Enabled		Relic Mode：只做已啟用的	
@@ -4207,12 +4207,12 @@ b9cad99c4d	ICE/Ui/MainUi/Settings/Character_Settings.cs	942	internal-id	-	Mount 
 981a2afdd1	ICE/Ui/MainUi/Settings/Character_Settings.cs	951	preserve	-				
 3f78d08fa2	ICE/Ui/MainUi/Settings/Character_Settings.cs	953	internal-id	-	Mount Options			
 b649702744	ICE/Ui/MainUi/Settings/Character_Settings.cs	961	translate	P1	Class Swap	Class=修理職業#Addon:869:0;Class=職業#Addon:1008:0;Class=種類#Addon:1882:0;Class=職業技能#Addon:8579:0	職業切換	
-a726f43937	ICE/Ui/MainUi/Settings/Character_Settings.cs	966	translate	P1	Swap jobs when turning in relic		遞交宇宙工具時切換職業	
+a726f43937	ICE/Ui/MainUi/Settings/Character_Settings.cs	966	translate	P1	Swap jobs when turning in relic		繳交宇宙工具時切換職業	
 19892ecb75	ICE/Ui/MainUi/Settings/Character_Settings.cs	972	translate	P1	None		無	
 9b56ba2652	ICE/Ui/MainUi/Settings/Character_Settings.cs	974	translate	P1	Battle Job	Battle=戰鬥#Addon:663:0;!Job=特職技能#Addon:684:0;!Job=特職#Addon:804:0	戰鬥職業	
 a55b586114	ICE/Ui/MainUi/Settings/Character_Settings.cs	991	translate	P1	Use Stylist to re-equip tools		使用 Stylist 重新裝備工具	
 53597fb51d	ICE/Ui/MainUi/Settings/Character_Settings.cs	999	preserve	-	Relic_SwapJob			
-afbc005100	ICE/Ui/MainUi/Settings/Character_Settings.cs	1003	translate	P1	Swap jobs when turning in relic		遞交宇宙工具時切換職業	
+afbc005100	ICE/Ui/MainUi/Settings/Character_Settings.cs	1003	translate	P1	Swap jobs when turning in relic		繳交宇宙工具時切換職業	
 2e7addaa23	ICE/Ui/MainUi/Settings/Character_Settings.cs	1010	preserve	-	Relic_BattleJob			
 10d9c5d35b	ICE/Ui/MainUi/Settings/Character_Settings.cs	1013	translate	P1	None		無	
 4f1afce681	ICE/Ui/MainUi/Settings/Character_Settings.cs	1015	translate	P1	Battle Job	Battle=戰鬥#Addon:663:0;!Job=特職技能#Addon:684:0;!Job=特職#Addon:804:0	戰鬥職業	
@@ -4365,7 +4365,7 @@ d0fa50847d	ICE/Ui/MainUi/Settings/GatherSettings.cs	474	translate	P1	Long answer
 07e3e69d3b	ICE/Ui/MainUi/Settings/GatherSettings.cs	476	translate	P1	Silver: 2 Items\n	Items=道具訊息#Addon:1926:0;Items=其他#Addon:1966:0;Items=物品#Addon:3650:0;Items=特殊道具#Addon:10409:0	銀星：2 個物品\n	
 7091d857f2	ICE/Ui/MainUi/Settings/GatherSettings.cs	477	translate	P1	Bronze: 1 Item\n	!Bronze=青銅#Addon:14894:0;Item=道具#Addon:355:0;Item=裝備#Addon:856:0;Item=道具名#Addon:2163:0;Item=物品#Addon:2167:0;Item=物品名#Addon:3403:0;Item=所需道具#Addon:4376:0;Item=籌備委託品#Addon:4576:0;Item=接受道具#Addon:4930:0;Item=搜尋範圍#Addon:12206:0	銅星：1 個物品\n	
 df1ec228f0	ICE/Ui/MainUi/Settings/GatherSettings.cs	478	translate	P1	to be able to hit the threshold. And even then, if you manage to not hit it on the first attempt, it'll just keep gathering. Plus. This makes it to where I can not have to worry about profile managing on fishing for... 4 missions? Seemed minorly reduntant in my eyes.\n	profile=設定檔#glossary	就能達到門檻。就算第一次沒達到，它也會繼續採集。而且這樣我就不用為了……4 個任務去管理釣魚設定檔？在我看來有點多餘。\n	
-69ddc42712	ICE/Ui/MainUi/Settings/GatherSettings.cs	479	translate	P1	So now how it'll work. Select the turnin option (Gold/Any both work the same) and it will now gather up to the necessary amount -> turnin when it's ready.\n		所以現在的運作方式：選擇遞交選項（金星／任意 兩者相同），它會採集到需要的數量 -> 準備好就遞交。\n	
+69ddc42712	ICE/Ui/MainUi/Settings/GatherSettings.cs	479	translate	P1	So now how it'll work. Select the turnin option (Gold/Any both work the same) and it will now gather up to the necessary amount -> turnin when it's ready.\n		所以現在的運作方式：選擇繳交選項（金星／任意 兩者相同），它會採集到需要的數量 -> 準備好就繳交。\n	
 744d658668	ICE/Ui/MainUi/Settings/GatherSettings.cs	480	translate	P1	NOW NONE OF YOU CAN TELL IT TO CRAFT 27 ITEMS. STOP IT. IT SAID CRAFT (╯°Д°)╯︵/(.□ . \\)		現在你們誰都不能叫它製作 27 個物品了。住手。它寫的是製作 (╯°Д°)╯︵/(.□ . \\)	
 6487f40d62	ICE/Ui/MainUi/Settings/GatherSettings.cs	488	translate	P1	Pioneer's | Mountaineer's Gift II	Mountaineer's Gift II=富礦的饋贈II#Action:25589:0	沃土的饋贈II | 富礦的饋贈II	
 4836128cf4	ICE/Ui/MainUi/Settings/GatherSettings.cs	490	preserve	-	BoonIncrease2			
@@ -4789,7 +4789,7 @@ e565c4534a	ICE/Ui/MainUi/Settings/Settings_Misc/SafetyUi.cs	15	preserve	-	Missio
 129a2116b0	ICE/Ui/MainUi/Settings/Settings_Misc/SafetyUi.cs	15	preserve	-	Menu			
 0205deffbe	ICE/Ui/MainUi/Settings/Settings_Misc/SafetyUi.cs	15	preserve	-	Grab			
 2a16495b37	ICE/Ui/MainUi/Settings/Settings_Misc/SafetyUi.cs	15	preserve	-	Safety			
-bb7ec0025b	ICE/Ui/MainUi/Settings/Settings_Misc/SafetyUi.cs	15	preserve	-	Animation Lock	animation lock=動作僵直#glossary		
+bb7ec0025b	ICE/Ui/MainUi/Settings/Settings_Misc/SafetyUi.cs	15	preserve	-	Animation Lock	animation lock=硬直#glossary		
 e3a5a83d7f	ICE/Ui/MainUi/Settings/Settings_Misc/SafetyUi.cs	15	preserve	-	ms			
 46691a81ac	ICE/Ui/MainUi/Settings/Settings_Misc/SafetyUi.cs	19	translate	P1	Add delay to mission menu		任務選單加入延遲	
 620986b28e	ICE/Ui/MainUi/Settings/Settings_Misc/SafetyUi.cs	26	translate	P1	This is here for safety! If you want to decrease the delay between missions be my guest.\n		這是為了安全！想縮短任務之間的延遲請自便。\n	
@@ -4803,10 +4803,10 @@ d2c656d63c	ICE/Ui/MainUi/Settings/Settings_Misc/SafetyUi.cs	28	translate	P1	Or i
 f49131f6dd	ICE/Ui/MainUi/Settings/Settings_Misc/SafetyUi.cs	48	preserve	-	Menu			
 638b8b48e3	ICE/Ui/MainUi/Settings/Settings_Misc/SafetyUi.cs	48	preserve	-	Turnin			
 a504c7b706	ICE/Ui/MainUi/Settings/Settings_Misc/SafetyUi.cs	48	preserve	-	Safety			
-1196af536e	ICE/Ui/MainUi/Settings/Settings_Misc/SafetyUi.cs	48	preserve	-	Animation Lock	animation lock=動作僵直#glossary		
+1196af536e	ICE/Ui/MainUi/Settings/Settings_Misc/SafetyUi.cs	48	preserve	-	Animation Lock	animation lock=硬直#glossary		
 9b870d20be	ICE/Ui/MainUi/Settings/Settings_Misc/SafetyUi.cs	48	preserve	-	ms			
 52cde32343	ICE/Ui/MainUi/Settings/Settings_Misc/SafetyUi.cs	52	translate	P1	Add delay to crafting menu		製作選單加入延遲	
-ad4a50a918	ICE/Ui/MainUi/Settings/Settings_Misc/SafetyUi.cs	59	translate	P1	This is here for safety! If you want to decrease the delay before turnin be my guest.\n		這是為了安全！想縮短遞交前的延遲請自便。\n	
+ad4a50a918	ICE/Ui/MainUi/Settings/Settings_Misc/SafetyUi.cs	59	translate	P1	This is here for safety! If you want to decrease the delay before turnin be my guest.\n		這是為了安全！想縮短繳交前的延遲請自便。\n	
 45cb5f877c	ICE/Ui/MainUi/Settings/Settings_Misc/SafetyUi.cs	60	translate	P1	Safety is around... 2500? If you're having animation locks you can absolutely increase it higher\n		安全值大約是……2500？若遇到動作僵直，當然可以調得更高\n	
 fa50683ddc	ICE/Ui/MainUi/Settings/Settings_Misc/SafetyUi.cs	61	translate	P1	Or if you're feeling daredevil. Lower it. I'm not your dad (will tell dad jokes though.		或者你想冒險，就調低吧。我不是你爸（不過會講冷笑話。	
 424bc85462	ICE/Ui/MainUi/Settings/Settings_Misc/SafetyUi.cs	69	translate	P1	ms		毫秒	
@@ -4817,7 +4817,7 @@ d636f19006	ICE/Ui/MainUi/Settings/Settings_Misc/SafetyUi.cs	81	preserve	-	Turnin
 77995cd8e1	ICE/Ui/MainUi/Settings/Settings_Misc/SafetyUi.cs	81	preserve	-	Post			
 db68d925c1	ICE/Ui/MainUi/Settings/Settings_Misc/SafetyUi.cs	81	preserve	-	Safety			
 f7b355fbe3	ICE/Ui/MainUi/Settings/Settings_Misc/SafetyUi.cs	81	preserve	-	ms			
-104eb0b2df	ICE/Ui/MainUi/Settings/Settings_Misc/SafetyUi.cs	86	translate	P1	Delay Post Relic Turnin		遞交宇宙工具後延遲	
+104eb0b2df	ICE/Ui/MainUi/Settings/Settings_Misc/SafetyUi.cs	86	translate	P1	Delay Post Relic Turnin		繳交宇宙工具後延遲	
 c3008d1979	ICE/Ui/MainUi/Settings/Settings_Misc/SafetyUi.cs	95	translate	P1	Add delay to gather		採集加入延遲	wrapped at use: ICE/Ui/MainUi/Settings/Settings_Misc/SettingsUi.cs:233
 567ec559f0	ICE/Ui/MainUi/Settings/Settings_Misc/SafetyUi.cs	96	preserve	-	Delay			
 ac555762bd	ICE/Ui/MainUi/Settings/Settings_Misc/SafetyUi.cs	96	preserve	-	Gather			
@@ -4852,7 +4852,7 @@ f7291b6d4d	ICE/Ui/MainUi/Settings/Settings_TableColumns.cs	17	translate	P1	Sort 
 37fa790ec1	ICE/Ui/MainUi/Settings/Settings_TableColumns.cs	40	translate	P1	Hide Unsupported Missions		隱藏不支援的任務	
 d404d0a80a	ICE/Ui/MainUi/Settings/Settings_TableColumns.cs	47	translate	P1	Auto Hide/Show Planet Tokens		自動隱藏／顯示星球代幣	
 1005dd0595	ICE/Ui/MainUi/Settings/Settings_TableColumns.cs	53	translate	P1	Only enable this if you want plan on doing missions YOURSELF. AND NOT AUTOMATING IT. 		只有在你打算「自己」做任務、而「不是」自動化時才啟用。	
-637414cd93	ICE/Ui/MainUi/Settings/Settings_TableColumns.cs	54	translate	P1	Or if you're letting a different plugin do all the automating of turning in, craftings, gathering... and not letting I.C.E. handle interacting with those plugins	plugin=插件#glossary	或是你讓其他插件負責遞交、製作、採集等所有自動化，而不讓 I.C.E. 與那些插件互動	
+637414cd93	ICE/Ui/MainUi/Settings/Settings_TableColumns.cs	54	translate	P1	Or if you're letting a different plugin do all the automating of turning in, craftings, gathering... and not letting I.C.E. handle interacting with those plugins	plugin=插件#glossary	或是你讓其他插件負責繳交、製作、採集等所有自動化，而不讓 I.C.E. 與那些插件互動	
 f8b7d3e4d8	ICE/Ui/MainUi/Settings/Settings_TableColumns.cs	64	game-data	-	Carpenter (CRP)	Carpenter=木工師#Addon:813:0		
 f9ddb93dac	ICE/Ui/MainUi/Settings/Settings_TableColumns.cs	65	game-data	-	Blacksmith (BSM)	Blacksmith=鍛造師#Addon:814:0		
 6876a76e4e	ICE/Ui/MainUi/Settings/Settings_TableColumns.cs	66	game-data	-	Armorer (ARM)	Armorer=甲冑師#Addon:815:0		
@@ -4864,14 +4864,14 @@ f454a7403f	ICE/Ui/MainUi/Settings/Settings_TableColumns.cs	71	game-data	-	Culina
 9e7ff6420b	ICE/Ui/MainUi/Settings/Settings_TableColumns.cs	72	game-data	-	Miner (MIN)	Miner=採掘師#Addon:821:0		
 94e7613722	ICE/Ui/MainUi/Settings/Settings_TableColumns.cs	73	game-data	-	Botanist (BTN)	Botanist=園藝師#Addon:822:0		
 eb943e5ed6	ICE/Ui/MainUi/Settings/Settings_TableColumns.cs	74	game-data	-	Fisher (FSH)	Fisher=漁師#Addon:823:0		
-eb1b83b5dc	ICE/Ui/MainUi/Settings/Settings_TableColumns.cs	96	translate	P1	Quick Apply Turnins		快速套用遞交設定	
+eb1b83b5dc	ICE/Ui/MainUi/Settings/Settings_TableColumns.cs	96	translate	P1	Quick Apply Turnins		快速套用繳交設定	
 680264eae5	ICE/Ui/MainUi/Settings/Settings_TableColumns.cs	98	internal-id	-	Quick Apply_Mission Turnins			
 5e6d8c0eab	ICE/Ui/MainUi/Settings/Settings_TableColumns.cs	101	internal-id	-	Quick Apply_Mission Turnins			
 1446393314	ICE/Ui/MainUi/Settings/Settings_TableColumns.cs	103	translate	P1	Apply to all classes	All Classes=所有職業#ClassJobCategory:1:0	套用至所有職業	
 6ad62074cd	ICE/Ui/MainUi/Settings/Settings_TableColumns.cs	109	translate	P1	Apply to specific class		套用至特定職業	
 21e44e30c7	ICE/Ui/MainUi/Settings/Settings_TableColumns.cs	114	internal-id	-				
 c1dc1d2cb3	ICE/Ui/MainUi/Settings/Settings_TableColumns.cs	118	log	-	Selected class: {0}, ID: {1}	ID=編號#Addon:1897:0		
-18cde0b8f5	ICE/Ui/MainUi/Settings/Settings_TableColumns.cs	121	translate	P1	Select Turnin Options		選擇遞交選項	
+18cde0b8f5	ICE/Ui/MainUi/Settings/Settings_TableColumns.cs	121	translate	P1	Select Turnin Options		選擇繳交選項	
 e75c9da7a1	ICE/Ui/MainUi/Settings/Settings_TableColumns.cs	124	translate	P1	Gold		金星	
 f2e7133947	ICE/Ui/MainUi/Settings/Settings_TableColumns.cs	128	translate	P1	Silver		銀星	
 51e3fd05aa	ICE/Ui/MainUi/Settings/Settings_TableColumns.cs	132	translate	P1	Bronze	!Bronze=青銅#Addon:14894:0	銅星	
@@ -5469,11 +5469,11 @@ cba78c0517	ICE/Utilities/Cosmic_Helper/CosmicTerritoryResolver.cs	168	log	-	[Cos
 1d8dac328a	ICE/Utilities/Cosmic_Helper/CustomNotes.cs	14	preserve	-				
 7f0dad2441	ICE/Utilities/Cosmic_Helper/CustomNotes.cs	26	translate	P1	I would HIGHLY recommend doing these as you first start out.\n		剛開始時我「非常」推薦做這些。\n	
 4dd92322bd	ICE/Utilities/Cosmic_Helper/CustomNotes.cs	27	translate	P1	Knocks out 2 classes at once, allowing you to double dip and get done quicker.\n		一次搞定 2 個職業，一魚兩吃，更快完成。\n	
-c03b1ca442	ICE/Utilities/Cosmic_Helper/CustomNotes.cs	28	translate	P1	Make sure the turnin is on silver, gold isn't worth the extra time		請確認遞交設定為銀星，金星不值得多花時間	
+c03b1ca442	ICE/Utilities/Cosmic_Helper/CustomNotes.cs	28	translate	P1	Make sure the turnin is on silver, gold isn't worth the extra time		請確認繳交設定為銀星，金星不值得多花時間	
 bf801f4256	ICE/Utilities/Cosmic_Helper/CustomNotes.cs	29	translate	P1	Also, best for A Rank level on Sinus		另外，這是渴望灣上 A 階等級最好的	
 985ba4b8a5	ICE/Utilities/Cosmic_Helper/CustomNotes.cs	32	preserve	-				
 8e3b5ee3ea	ICE/Utilities/Cosmic_Helper/CustomNotes.cs	33	translate	P1	Best fishing mission.... period. Which sucks.\n		最好的釣魚任務……就這樣。很爛。\n	
-1259cfa102	ICE/Utilities/Cosmic_Helper/CustomNotes.cs	34	translate	P1	Turnin on silver for best results. Don't do the other dual class, it's not worth\n		以銀星遞交效果最好。別做另一個雙職業任務，不值得\n	
+1259cfa102	ICE/Utilities/Cosmic_Helper/CustomNotes.cs	34	translate	P1	Turnin on silver for best results. Don't do the other dual class, it's not worth\n		以銀星繳交效果最好。別做另一個雙職業任務，不值得\n	
 212795402d	ICE/Utilities/Cosmic_Helper/CustomNotes.cs	35	translate	P1	Recommend Raphael Solver	solver=求解器#glossary	推薦 Raphael 求解器	
 e3816f5bf0	ICE/Utilities/Cosmic_Helper/CustomNotes.cs	40	translate	P1	Best Score Per Minute outside of weather missions		天氣限定任務以外每分鐘分數最高	
 e14a79058b	ICE/Utilities/Cosmic_Helper/CustomNotes.cs	45	translate	P1	Best Score Per Minute on Sinus. Ideally you would want to focus these as much as possible.\n		渴望灣上每分鐘分數最高。理想上應該盡量專注做這些。\n	
@@ -5499,20 +5499,20 @@ d30129564b	ICE/Utilities/Cosmic_Helper/CustomNotes.cs	102	translate	P1	Solver: M
 0b65bd00aa	ICE/Utilities/Cosmic_Helper/CustomNotes.cs	108	translate	P1	2nd best / contention for best overall. Only reason why it's not the best is because it's not up all the time\n	2nd=第2名#Addon:4583:0	整體第2名／爭奪第一。不是第一的唯一原因是它不會一直出現\n	
 4f520addab	ICE/Utilities/Cosmic_Helper/CustomNotes.cs	109	translate	P1	Still great SPM and great for dronebits		SPM 仍然很好，也很適合刷 Dronebit	
 0ea86c09e2	ICE/Utilities/Cosmic_Helper/CustomNotes.cs	113	translate	P1	THE BEST one to do period. Like absolutely insane how much they buffed this (it was originally at 1k originally\n	!Like=點讚#Addon:6925:0	最值得做的就是這個。他們加強的幅度簡直瘋狂（原本只有 1k\n	
-25bae015dc	ICE/Utilities/Cosmic_Helper/CustomNotes.cs	114	translate	P1	Now it's just really dumb MAKE SURE TO SET TO QUICK TURNIN for class score.\n		現在真的扯到不行。要刷職業分數，務必設定為快速遞交。\n	
+25bae015dc	ICE/Utilities/Cosmic_Helper/CustomNotes.cs	114	translate	P1	Now it's just really dumb MAKE SURE TO SET TO QUICK TURNIN for class score.\n		現在真的扯到不行。要刷職業分數，務必設定為快速繳交。\n	
 38915ae9e6	ICE/Utilities/Cosmic_Helper/CustomNotes.cs	115	translate	P1	MASTERY\n		熟練度\n	
-8581e15338	ICE/Utilities/Cosmic_Helper/CustomNotes.cs	116	translate	P1	Set goal to 6,250 in the turnin section for ~19,800 mastery points every 1 minute		在遞交區塊將目標設為 6,250，每 1 分鐘約可得 19,800 熟練度點數	
-569f760d1b	ICE/Utilities/Cosmic_Helper/CustomNotes.cs	120	translate	P1	Class score: Set to Quick Turnin\n	Class=修理職業#Addon:869:0;Class=職業#Addon:1008:0;Class=種類#Addon:1882:0;Class=職業技能#Addon:8579:0	職業分數：設定為快速遞交\n	
+8581e15338	ICE/Utilities/Cosmic_Helper/CustomNotes.cs	116	translate	P1	Set goal to 6,250 in the turnin section for ~19,800 mastery points every 1 minute		在繳交區塊將目標設為 6,250，每 1 分鐘約可得 19,800 熟練度點數	
+569f760d1b	ICE/Utilities/Cosmic_Helper/CustomNotes.cs	120	translate	P1	Class score: Set to Quick Turnin\n	Class=修理職業#Addon:869:0;Class=職業#Addon:1008:0;Class=種類#Addon:1882:0;Class=職業技能#Addon:8579:0	職業分數：設定為快速繳交\n	
 ada54924b2	ICE/Utilities/Cosmic_Helper/CustomNotes.cs	121	translate	P1	Mastery\n	Mastery=熟練度#Addon:10681:0	熟練度\n	
-65d60e7963	ICE/Utilities/Cosmic_Helper/CustomNotes.cs	122	translate	P1	Set the score turnin at 50k, or set to quick turnin. You'll probably hit it for both reguardless.\n		將評價遞交設為 50k，或設為快速遞交。無論哪種大概都能達到。\n	
-66ec522862	ICE/Utilities/Cosmic_Helper/CustomNotes.cs	123	translate	P1	You'll get ~19-20k mastery points per turnin every 3ish minutes		每次遞交約可得 19～20k 熟練度點數，大約每 3 分鐘一次	
+65d60e7963	ICE/Utilities/Cosmic_Helper/CustomNotes.cs	122	translate	P1	Set the score turnin at 50k, or set to quick turnin. You'll probably hit it for both reguardless.\n		將評價繳交設為 50k，或設為快速繳交。無論哪種大概都能達到。\n	
+66ec522862	ICE/Utilities/Cosmic_Helper/CustomNotes.cs	123	translate	P1	You'll get ~19-20k mastery points per turnin every 3ish minutes		每次繳交約可得 19～20k 熟練度點數，大約每 3 分鐘一次	
 eb6aa28592	ICE/Utilities/Cosmic_Helper/CustomNotes.cs	127	translate	P1	Food: All I Pebre HQ\n	!Food=飽腹度#Addon:15209:0;All i Pebre=椒麻鰻魚#Item:46253:9;HQ=優質率#Addon:217:0;HQ=優質#Addon:493:0	食物：椒麻鰻魚 優質\n	
 ef9a31e460	ICE/Utilities/Cosmic_Helper/CustomNotes.cs	128	translate	P1	Pots: Cunning Craftsman's Tisane\n	Cunning Craftsman's Tisane=魔匠藥液#Item:44169:9	藥品：魔匠藥液\n	
 58e6ae832b	ICE/Utilities/Cosmic_Helper/CustomNotes.cs	129	translate	P1	Solver: Macro / Raphael\n	solver=求解器#glossary;macro=巨集#glossary	求解器：巨集／Raphael\n	
 aa475b6d5c	ICE/Utilities/Cosmic_Helper/CustomNotes.cs	130	translate	P1	Probably the best for always being up all the time once you unlock it.\n		解鎖後隨時都能做，大概是最好的。\n	
 100bd2792d	ICE/Utilities/Cosmic_Helper/CustomNotes.cs	131	translate	P1	Set the Stellar Hand usages for x2\n		將 Stellar Hand 的使用次數設為 x2\n	
 f9f335e5ad	ICE/Utilities/Cosmic_Helper/CustomNotes.cs	132	translate	P1	MASTERY\n		熟練度\n	
-a2e411a770	ICE/Utilities/Cosmic_Helper/CustomNotes.cs	133	translate	P1	Set to turnin after x6 crafts, will net you ~30k mastery points every 6 minutes		設定為製作 6 次後遞交，每 6 分鐘約可得 30k 熟練度點數	
+a2e411a770	ICE/Utilities/Cosmic_Helper/CustomNotes.cs	133	translate	P1	Set to turnin after x6 crafts, will net you ~30k mastery points every 6 minutes		設定為製作 6 次後繳交，每 6 分鐘約可得 30k 熟練度點數	
 6f0cf1e770	ICE/Utilities/Cosmic_Helper/EnumDecoder.cs	12	translate	P1	Max {0} Relic [Lv. {1}]		{0} 宇宙工具最高 [Lv. {1}]	
 524a94dcfc	ICE/Utilities/Cosmic_Helper/EnumDecoder.cs	16	translate	P1	None		無	
 7bd04e0b23	ICE/Utilities/Cosmic_Helper/EnumDecoder.cs	17	translate	P1	Selected Relic Level		選擇的宇宙工具等級	
