@@ -28,7 +28,8 @@ namespace ICE.Ui.MainUi.ModeSelect_Modes
             order.Add(PlaylistOptions.SelectedRelicLv);
             order.Add(PlaylistOptions.CreditAmount);
             order.Add(PlaylistOptions.PlanetAmount);
-            order.Add(PlaylistOptions.DronebitAmount);
+            if (CosmicMoonRegistry.HasCosmodrome)
+                order.Add(PlaylistOptions.DronebitAmount);
             order.Add(PlaylistOptions.ClassLevel);
             return order;
         }
@@ -358,6 +359,8 @@ namespace ICE.Ui.MainUi.ModeSelect_Modes
                                 {
                                     var agendaInfo = agenda.MissionList[i];
                                     var selectedOption = agendaInfo.SelectedOption;
+                                    if (selectedOption == PlaylistOptions.DronebitAmount && !CosmicMoonRegistry.HasCosmodrome)
+                                        continue;
 
                                     ImGui.TableNextRow();
 
@@ -456,11 +459,12 @@ namespace ICE.Ui.MainUi.ModeSelect_Modes
 
                     for (int i = 0; i < C.Cosmic_Agenda.Count; i++)
                     {
-                        ImGui.PushID(i);
-
                         var agendaInfo = C.Cosmic_Agenda[i];
                         var selectedOption = agendaInfo.SelectedOption;
+                        if (selectedOption == PlaylistOptions.DronebitAmount && !CosmicMoonRegistry.HasCosmodrome)
+                            continue;
 
+                        ImGui.PushID(i);
                         ImGui.TableNextRow();
                         _dragDrop.NextRow(); // Step 2: Mark new row
                         _dragDrop.SetRowColor(agendaInfo); // Optional: Highlight dragged row
@@ -522,6 +526,9 @@ namespace ICE.Ui.MainUi.ModeSelect_Modes
                         {
                             foreach (PlaylistOptions option in Enum.GetValues<PlaylistOptions>())
                             {
+                                if (option == PlaylistOptions.DronebitAmount && !CosmicMoonRegistry.HasCosmodrome)
+                                    continue;
+
                                 var displayName = CosmicHelper.PlaylistOptionString(option);
                                 bool isSelected = agendaInfo.SelectedOption == option;
 

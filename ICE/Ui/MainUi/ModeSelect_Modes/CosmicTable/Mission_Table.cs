@@ -170,9 +170,11 @@ public static class CosmicTables
             List<Column<MissionInfo>> headers = [
                 _enabledColumn, _completionColumn, _idColumn, _planetColumn,
             _jobColumn, _missionColumn, _nameColumn, _classScoreColumn,
-            _cosmoColumn, _lunarColumn, _droneColumn, _planetTokenColumn,
-            _spmColumn,  _turninColumn, _allExpColumn];
+            _cosmoColumn, _lunarColumn];
 
+            if (CosmicMoonRegistry.HasCosmodrome)
+                headers.Add(_droneColumn);
+            headers.Add(_planetTokenColumn, _spmColumn, _turninColumn, _allExpColumn);
 
             var tierFlags = new (int tier, ItemFilter flag)[]
             {

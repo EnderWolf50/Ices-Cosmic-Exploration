@@ -9,6 +9,7 @@ using ICE.Ui.MainUi.ModeSelect_Modes;
 using ICE.Ui.MainUi.Settings;
 using ICE.Ui.MainUi.Settings.Settings_Misc;
 using ICE.Ui.MainUi.Settings.Settings_Table;
+using ICE.Utilities.Cosmic_Helper;
 using System.Collections.Generic;
 using System.Reflection;
 using static System.Windows.Forms.VisualStyles.VisualStyleElement.ToolTip;
@@ -89,6 +90,8 @@ namespace ICE.Ui
         private static void MainBody()
         {
             var selectedWindow = C.SelectedTab;
+            if (selectedWindow == WindowSelection.DroneShopping && !CosmicMoonRegistry.HasCosmodrome)
+                selectedWindow = WindowSelection.MissionSetup;
 
             if (SelectedView.TryGetValue(selectedWindow, out var drawAction))
             {

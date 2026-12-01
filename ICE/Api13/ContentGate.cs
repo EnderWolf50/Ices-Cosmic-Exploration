@@ -15,6 +15,13 @@ namespace ICE.Api13;
 /// </remarks>
 public static class ContentGate
 {
+    public static bool HasDronebitItems(uint creditId, uint boxId)
+    {
+        var items = Svc.Data.GetExcelSheet<Item>();
+        return items.TryGetRow(creditId, out var credit) && credit.Name.ByteLength > 0
+            && items.TryGetRow(boxId, out var box) && box.Name.ByteLength > 0;
+    }
+
     public static CosmicMoonDefinition[] ReleasedMoons(CosmicMoonDefinition[] moons)
     {
         try

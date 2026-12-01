@@ -244,7 +244,7 @@ namespace ICE.Ui.Debug_Tabs.Debug_Ui
 
             ImGui.Text($"{WKSManager.Instance()->State.CurrentMission.MissionUnitRowId}");
 
-            if (ImGui.Button("Test Drone Buy"))
+            if (CosmicMoonRegistry.HasCosmodrome && ImGui.Button("Test Drone Buy"))
             {
                 Task_ArtifactSearch.EnqueueBuy();
             }

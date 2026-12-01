@@ -186,10 +186,9 @@ namespace ICE.Ui.MainUi
         private static bool ShowDronebitSettings()
         {
             if (!PlayerHelper.IsInCosmicZone())
-                return true;
+                return CosmicMoonRegistry.HasCosmodrome;
 
-            return CosmicMoonRegistry.TryGetMoon((uint)Svc.ClientState.TerritoryType, out var moon)
-                && moon.HasCosmodrome;
+            return CosmicMoonRegistry.TryGetDronebit(Svc.ClientState.TerritoryType, out _);
         }
 
         private static void PluginIcon()

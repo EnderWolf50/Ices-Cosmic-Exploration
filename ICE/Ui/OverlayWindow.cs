@@ -128,7 +128,7 @@ namespace ICE.Ui
             }
             DrawModeSelectPopup("Overlay Mode Select");
             // Cosmodrome drone search — any hub with HasCosmodrome (Oizys, Auxesia); same button logic for all
-            if (CosmicMoonRegistry.TryGetMoon(Player.Territory.RowId, out var hubMoon) && hubMoon.HasCosmodrome)
+            if (CosmicMoonRegistry.TryGetDronebit(Player.Territory.RowId, out _))
             {
                 ImGui.SameLine();
                 bool droneActive = SchedulerMain.State == IceState.ArtifactSearch;

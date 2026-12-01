@@ -74,11 +74,11 @@ namespace ICE.Ui.Debug_Tabs.Debug_Ui
                 Task_BuyCosmoItems.Enqueue();
             }
 
-            if (ImGui.Button("Test Drone Buy Item"))
+            if (CosmicMoonRegistry.HasCosmodrome && ImGui.Button("Test Drone Buy Item"))
             {
                 Task_ArtifactSearch.EnqueueBuy();
             }
-            if (ImGui.Button("Test Drone Pathing"))
+            if (CosmicMoonRegistry.HasCosmodrome && ImGui.Button("Test Drone Pathing"))
             {
                 P.TaskManager.Enqueue(() => Task_ArtifactSearch.CheckBoxStatus());
             }

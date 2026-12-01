@@ -38,7 +38,7 @@ namespace ICE.Ui.MainUi.HelpFolder
 
         public static void Draw_Debug()
         {
-            if (ImGui.Button("Copy logs to clipboard"))
+            if (ImGui.Button(Loc.T("Copy logs to clipboard") + "###Copy logs to clipboard"))
             {
                 LogSystem.CopyToClipboard();
             }

@@ -242,24 +242,20 @@ public static partial class ImGui_Ice
             );
         }
 
-        // Get the position of that selectable we just drew
-        float itemY = ImGui.GetItemRectMin().Y;
-
-        // Set cursor back to draw image and text on top (scaled offsets)
-        // Match the Icon version's offset pattern
-        ImGui.SetCursorScreenPos(new Vector2(ImGui.GetItemRectMin().X + 8 * scale, itemY + 4 * scale));
-
-        Svc.Texture.TryGetFromGameIcon(iconId, out var iconImage);
-        if (iconImage != null)
+        var textPosition = ImGui.GetItemRectMin() + new Vector2(8 * scale, 4 * scale);
+        if (Svc.Texture.TryGetFromGameIcon(iconId, out var iconImage)
+            && iconImage.TryGetWrap(out var image, out _))
         {
-            var image = iconImage.GetWrapOrEmpty();
+            ImGui.SetCursorScreenPos(textPosition);
             Vector2 imageSize = new Vector2(25 * scale, 25 * scale);
-            // Remove the vertical centering - just draw at current position
             ImGui.Image(image.Handle, imageSize);
+            ImGui.SameLine();
+            ImGui.TextUnformatted(label);
         }
-
-        ImGui.SameLine();
-        ImGui.Text(label);
+        else
+        {
+            ImGui.GetWindowDrawList().AddText(textPosition, ImGui.GetColorU32(ImGuiCol.Text), label);
+        }
     }
     public static bool DrawStyledImageButton(IDalamudTextureWrap? icon, Vector2 size, bool enabled = true)
     {

@@ -49,7 +49,7 @@ namespace ICE.Ui.MainUi.Settings
 
             if (ImGui.BeginTable("Type Priority Table", 3, ImGuiTableFlags.SizingFixedFit | ImGuiTableFlags.RowBg | ImGuiTableFlags.Borders))
             {
-                ImGui.TableSetupColumn("ReOrder");
+                ImGui.TableSetupColumn(Loc.T("ReOrder"));
                 ImGui.TableSetupColumn(Loc.T("Icon"));
                 ImGui.TableSetupColumn(Loc.T("Type"));
 
@@ -107,7 +107,9 @@ namespace ICE.Ui.MainUi.Settings
             ImGui_Ice.IconWithTooltip(
                 FontAwesomeIcon.InfoCircle, 
                 Loc.T("Order you would like to do the actions. It will work from the top down.\n") +
-                Loc.T("So if you Have Red Arert -> Drone Search, if a red alert isn't available, it will proceed to use a drone box if it can"));
+                (CosmicMoonRegistry.HasCosmodrome
+                    ? Loc.T("So if you Have Red Arert -> Drone Search, if a red alert isn't available, it will proceed to use a drone box if it can")
+                    : string.Empty));
 
             _dragDrop_MissionType ??= new ImGuiEx.RealtimeDragDrop<MissionTypes>(
                 "MissionTypeDragDrop",
@@ -119,7 +121,7 @@ namespace ICE.Ui.MainUi.Settings
 
             if (ImGui.BeginTable("Mission Type Table", 3, ImGuiTableFlags.SizingFixedFit | ImGuiTableFlags.RowBg | ImGuiTableFlags.Borders))
             {
-                ImGui.TableSetupColumn("ReOrder");
+                ImGui.TableSetupColumn(Loc.T("ReOrder"));
                 ImGui.TableSetupColumn(Loc.T("Icon"));
                 ImGui.TableSetupColumn(Loc.T("Type"));
 
@@ -127,9 +129,11 @@ namespace ICE.Ui.MainUi.Settings
 
                 for (int i = 0; i < C.MissionTypePrio.Count; i++)
                 {
-                    ImGui.PushID(i);
                     var entry = C.MissionTypePrio[i];
+                    if (entry == MissionTypes.DroneSearch && !CosmicMoonRegistry.HasCosmodrome)
+                        continue;
 
+                    ImGui.PushID(i);
                     ImGui.TableNextRow();
                     _dragDrop_MissionType.NextRow();
                     _dragDrop_MissionType.SetRowColor(entry);
@@ -202,7 +206,7 @@ namespace ICE.Ui.MainUi.Settings
 
             if (ImGui.BeginTable("Job Priority Order", 3, ImGuiTableFlags.SizingFixedFit | ImGuiTableFlags.RowBg | ImGuiTableFlags.Borders))
             {
-                ImGui.TableSetupColumn("ReOrder");
+                ImGui.TableSetupColumn(Loc.T("ReOrder"));
                 ImGui.TableSetupColumn(Loc.T("Icon"));
                 ImGui.TableSetupColumn(Loc.T("Type"));
 

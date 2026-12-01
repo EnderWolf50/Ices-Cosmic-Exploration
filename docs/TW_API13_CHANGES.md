@@ -9,6 +9,10 @@
 
 ## Changes
 
+- Hide Cosmodrome controls when the loaded game data lacks Dronebits. The API 13 registry checks for released `TerritoryType` rows and both named Dronebit `Item` rows for that moon. The sidebar, restored shop tab, live overlay, mission priority and table, agenda selectors and saved rows, and debug buttons use that availability. The image row draws its label on the left if the icon is missing or still loading. Localize the copy-logs button and the mission-priority reorder headers with the existing `tw` catalog.
+
+  The last upstream API 13 build (`9c95ac3`) had no Dronebit row. Upstream added it in `4f27d25` and added the outside-hub bypass and registry-based per-hub check in `a567f15`. The API 13 registry already filters unfinished moons, but the bypass did not consult it. The localization commit `8a67942` wrapped the existing label. A Lumina read of the installed Taiwan sqpack found empty names on `Item` 49170/49171, absent rows 50414/50415, zero `PlaceName` on `TerritoryType` 1310/1319, and both resolution variants of icon 65138 absent. The deployed `ICE.dll` (SHA-256 `f4c7b48160e3ef64e09e97bdcb4747ca850384d85a651e3d88adfeab5b186300`) already embeds `Dronebit Settings` → `Dronebit 設定`. On a missing icon, the old renderer called `SameLine()` after the full-width selectable, moving the label beyond the sidebar's clip rect.
+
 Committed on `api13-latest`: `7dcdf25` is the port and `ba1232f` the AutoHook preset change.
 
 - `.gitmodules`, `ECommons`, `ffxiv_pictomancy`: add NightmareXIV/ECommons and sourpuh/ffxiv_pictomancy as submodules, so both build from source for .NET 9. The ECommons 3.2.1.15 NuGet package is net10, and its source needs API 15. ECommons is checked out at `b606bd0` on NightmareXIV's `tw13` branch, its API 13 branch for Taiwan, which also carries the 7.3 addon `AtkValues` indices. Pictomancy is at `c5fb722` (1.0.9), the version upstream ICE references for `PctDxParams` and `PctContext`.
@@ -73,6 +77,8 @@ Last verified build: 2026-11-27, commit `7dcdf25fe`:
 `DALAMUD_HOME` points at the API 13 Dalamud (`Dalamud.dll` 13.0.0.16 was used). The .NET 10 SDK compiles the C# 14 sources, and every project still targets .NET 9.
 
 ## Runtime verification
+
+Pending (Dronebit UI): with Dalamud set to `tw` and to English, check Hub Activities both outside a cosmic hub and on Sinus Ardorum or Phaenna, then check Mission Priority, the mission table and Cosmic Agenda. Dronebit controls should be absent while the game data lacks the item rows. On a client with the content, verify the Settings row shows its label in both languages while the icon loads or is unavailable. Check the copy-logs button and mission-priority reorder headers in both languages.
 
 Confirmed in game on the Taiwan client:
 

@@ -167,7 +167,10 @@ public static class CosmicMoonRegistry
 
     // Only moons with a cosmodrome populate this — do not index blindly on Sinus/Phaenna
     public static readonly Dictionary<uint, CosmicHelper.Dronebit> Dronebits = All
-        .Where(m => m.DronebitCreditId is uint creditId && m.DronebitBoxId is uint boxId)
+        .Where(m => m.HasCosmodrome && m.DronebitCreditId.HasValue && m.DronebitBoxId.HasValue)
+#if API13
+        .Where(m => ContentGate.HasDronebitItems(m.DronebitCreditId!.Value, m.DronebitBoxId!.Value))
+#endif
         .ToDictionary(
             m => m.TerritoryId,
             m => new CosmicHelper.Dronebit 
@@ -199,7 +202,9 @@ public static class CosmicMoonRegistry
 
     /// <summary>Moons that have the cosmodrome / drone vendor (Oizys, Auxesia).</summary>
     public static IEnumerable<CosmicMoonDefinition> WithCosmodrome =>
-        All.Where(m => m.HasCosmodrome);
+        All.Where(m => Dronebits.ContainsKey(m.TerritoryId));
+
+    public static bool HasCosmodrome => Dronebits.Count > 0;
 
     public static string GetIconResource(uint territoryId) =>
         TryGetMoon(territoryId, out var moon) ? moon.IconResource : Sinus.IconResource;

@@ -7,10 +7,10 @@ d6102a4cd1	ICE/Api13/AddonDump.cs	24	log	-	# {0} AtkValuesCount={1} game={2} tim
 eb808b980c	ICE/Api13/AddonDump.cs	41	preserve	-	{0}\t{1}\t{2}			
 eb1b101eb9	ICE/Api13/AddonDump.cs	44	internal-id	-	api13-{0}-{1:yyyyMMdd-HHmmss}.txt			
 e3ac14da10	ICE/Api13/AddonDump.cs	46	log	-	[ICE API13] Dumped {0} AtkValues of {1} to {2}			
-03a43d8aa6	ICE/Api13/ContentGate.cs	27	preserve	-	{0} ({1})			
-161760323b	ICE/Api13/ContentGate.cs	29	log	-	[ICE API13] Hiding moons this client has not released: {0}			
-afe704770a	ICE/Api13/ContentGate.cs	29	preserve	-	, 			
-02bdc51efa	ICE/Api13/ContentGate.cs	35	log	-	[ICE API13] Could not read TerritoryType; showing every moon.			
+03a43d8aa6	ICE/Api13/ContentGate.cs	34	preserve	-	{0} ({1})			
+161760323b	ICE/Api13/ContentGate.cs	36	log	-	[ICE API13] Hiding moons this client has not released: {0}			
+afe704770a	ICE/Api13/ContentGate.cs	36	preserve	-	, 			
+02bdc51efa	ICE/Api13/ContentGate.cs	42	log	-	[ICE API13] Could not read TerritoryType; showing every moon.			
 0fcb00d557	ICE/Api13/IpcProbe.cs	37	internal-id	-	Name			
 2019baf8b1	ICE/Api13/IpcProbe.cs	45	parser	-	%m			
 d82b6512bc	ICE/Api13/IpcProbe.cs	45	parser	-	%p			
@@ -3387,7 +3387,8 @@ ae9215f6d0	ICE/Ui/MainUi/HelpFolder/Tips_Folder/Welcome.cs	18	translate	P1	Or ju
 7a04b08e2a	ICE/Ui/MainUi/HelpFolder/helpSelect_Logs.cs	21	internal-id	-	Ice Log Tabs			
 664debeacb	ICE/Ui/MainUi/HelpFolder/helpSelect_Logs.cs	23	translate	P1	Main Logs		主要記錄	
 33e9a7309e	ICE/Ui/MainUi/HelpFolder/helpSelect_Logs.cs	28	translate	P1	Destination Logs	Destination=目的地#Addon:6605:0;Destination=航線#Addon:13606:0;Destination=貼上至#Addon:15497:0	目的地記錄	
-97b734b3a9	ICE/Ui/MainUi/HelpFolder/helpSelect_Logs.cs	41	translate	P2	Copy logs to clipboard			
+97b734b3a9	ICE/Ui/MainUi/HelpFolder/helpSelect_Logs.cs	41	translate	P1	Copy logs to clipboard		將日誌複製到剪貼簿	
+0bfc271441	ICE/Ui/MainUi/HelpFolder/helpSelect_Logs.cs	41	internal-id	-				
 74cc57bfb6	ICE/Ui/MainUi/HelpFolder/helpSelect_Logs.cs	52	internal-id	-				
 2cd3eb6111	ICE/Ui/MainUi/HelpFolder/helpSelect_Logs.cs	52	translate	P1	Search logs...		搜尋記錄…	
 404a3ba4c2	ICE/Ui/MainUi/HelpFolder/helpSelect_Logs.cs	55	translate	P1	Copy Logs		複製記錄	
@@ -3475,427 +3476,427 @@ b8676959ef	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	161	trans
 f339058db1	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	164	translate	P1	Exp		經驗值	
 5b8e15ff6c	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	166	preserve	-	Item_Table_V2			
 419189cd37	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	168	translate	P1	Enabled		已啟用	
-03daeea648	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	186	preserve	-	I			
-a9f358b106	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	186	preserve	-	II	II=貳型#Addon:4373:0;II=II#Addon:13035:0		
-faecfa5363	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	186	preserve	-	III	III=參型#Addon:4374:0;III=III#Addon:13036:0		
-e0ef72efb6	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	186	preserve	-	IV	IV=肆型#Addon:4375:0		
-08c970c438	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	186	preserve	-	V			
-3783439e71	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	186	preserve	-	VI			
-43f295ca74	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	186	preserve	-	VII			
-58ed102631	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	186	preserve	-	?			
-e1cd0dc128	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	187	translate	P1	Exp {0}		經驗值 {0}	
-7556c4f490	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	204	translate	P1	Enabled		已啟用	
-083d12900a	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	205	translate	P1	Name		名稱	
-98ede18fd7	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	206	translate	P1	ID	ID=編號#Addon:1897:0	編號	
-42bcf5863f	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	207	translate	P1	Jobs		職業	
-c7fee205b7	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	208	translate	P1	Rank		階級	
-f1308b0b68	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	209	translate	P1	Status		狀態	
-0dce94ff38	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	210	translate	P1	Goal		目標	
-2fd6d1693c	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	211	translate	P1	Profile	profile=設定檔#glossary	設定檔	
-d65128ec84	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	212	translate	P1	Notes		備註	
-3402886826	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	214	preserve	-	CompletionTable			
-5136670e1e	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	238	internal-id	-	xxx			
-d9c1ee8653	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	247	translate	P1	Enabled		已啟用	
-11488c517a	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	247	translate	P1	Disabled		已停用	
-f236becac7	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	276	internal-id	-	##EnableMission			
-c28ac655f2	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	318	translate	P1	This mission is currently missing stuff to allow it to work. It might be planet locked, or could be just needs mapped out\n		此任務目前缺少能讓它運作的內容。可能是星球限定，或只是還需要標記路線\n	
-a35eaf09ed	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	319	translate	P1	I'll get to it when my world gets to it o/	!World=全 World#Addon:1292:0;!World=world#Addon:1570:0;!World=全世界#Addon:1571:0;!World=界內招募#Addon:10891:0;!World=World內招募#Addon:10917:0;!World=World#Addon:13634:0;!World=World名#Addon:15833:0	等我的世界輪到它的時候我就會處理 o/	
-063ede3128	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	332	translate	P1	This mission doesn't have a fishing preset yet, this is your warning for this.		此任務還沒有釣魚預設，這是給你的警告。	
-50f2148717	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	338	preserve	-	Warning_Collectable			
-58f6eb54d1	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	345	translate	P1	HEY! YOU DON'T HAVE COLLECTABLES UNLOCKED. YOU CAN'T DO THESE MISSIONS		嘿！你還沒解鎖收藏品。你無法進行這些任務	
-1e917e6c8c	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	346	translate	P1	"Go to Idyllshire and accept the quest ""Inscrutable Taste"""		請前往田園郡接取任務「一流工匠的新工作」	
-173e3174a0	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	354	preserve	-	Warning_Reduction			
-589ab8f542	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	361	translate	P1	HEY! YOU DON'T HAVE REDUCABLES UNLOCKED. YOU CAN'T DO THESE MISSIONS		嘿！你還沒解鎖精選。你無法進行這些任務	
-36f845a26b	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	362	translate	P1	"Go to Mor Dhona and accept the quest ""No Longer a Collectable"""	Mor Dhona=Mor Dhona#Addon:1588:0;Mor Dhona=摩杜納#PlaceName:26:0;No Longer a Collectable=生命、精選，另一個答案#Quest:67633:0	請前往摩杜納接取任務「生命、精選，另一個答案」	
-41e10da0be	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	371	log	-	Testing... if this fires off multiple times			
-8c07f8a83a	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	371	log	-	DEBUG TEST			
-880b799a5a	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	374	log	-	Collasped condition: {0}	Condition=狀態#Addon:215:0;Condition=耐久度#Addon:498:0;Condition=條件#Addon:3625:0		
-a18e2732bd	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	379	internal-id	-	Flag_{0}			
-09c7d92337	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	387	translate	P1	X: {0:N0}, Z: {1:N0}		X: {0:N0}, Z: {1:N0}	
-4cbcebf295	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	394	internal-id	-	CriticalFlag_{0}			
-16f6b7348a	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	396	translate	P1	Red Alert: {0}	RED ALERT=EMERGENCY#Addon:16799:0;RED ALERT=緊急任務#Addon:16815:0	緊急任務：{0}	
-bf8a6fea42	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	402	translate	P1	Critical Route: {0}	!CRITICAL=完美#Addon:11249:0	緊急任務路線：{0}	
-f5abce12cd	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	404	translate	P1	Map Cordinates: {0} | {1}	Map=地圖#Addon:467:0;Map=伽馬修正#Addon:4039:0;Map=航海圖#Addon:7018:0;Map=打開地圖#Addon:16932:0	地圖座標：{0} | {1}	
-60d3c33271	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	406	translate	P1	World Position: {0:N2} | {1:N2} | {2:N2}	!World=全 World#Addon:1292:0;!World=world#Addon:1570:0;!World=全世界#Addon:1571:0;!World=界內招募#Addon:10891:0;!World=World內招募#Addon:10917:0;!World=World#Addon:13634:0;!World=World名#Addon:15833:0	世界座標：{0:N2} | {1:N2} | {2:N2}	
-cf61704870	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	416	internal-id	-	xxx			
-03518624f4	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	428	preserve	-	{0}			
-cad200a74e	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	436	translate	P1	Not Completed		未完成	
-9035213fa7	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	436	translate	P1	Completed		已完成	
-4ff3d57161	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	436	translate	P1	Gold		金星	
-26c9a42832	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	439	internal-id	-	xxx			
-b1ec2e2b5f	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	454	internal-id	-	ui/uld/WKSMission_hr1.tex			
-0f954ee49a	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	491	internal-id	-	xxx			
-4aef8c9a51	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	498	preserve	-	{0}			
-7eacb4fed9	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	508	internal-id	-	xxx			
-5f6b6cafd1	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	515	preserve	-	{0}			
-dba1bdda44	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	525	internal-id	-	xxx			
-95e685ed25	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	532	preserve	-	{0}			
-9715dba5fe	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	542	internal-id	-	xxx			
-05ad8d6f5e	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	549	preserve	-	{0}			
-5983ffdf8b	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	558	translate	P1	Has Tokens		有代幣	
-c3dfc54c9c	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	558	translate	P1	No Tokens		無代幣	
-73b204c629	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	561	internal-id	-	xxx			
-5b5d860f1d	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	567	preserve	-	{0}			
-5127152a85	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	581	preserve	-	I			
-4e532da416	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	581	preserve	-	II	II=貳型#Addon:4373:0;II=II#Addon:13035:0		
-2f12b8ee5e	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	581	preserve	-	III	III=參型#Addon:4374:0;III=III#Addon:13036:0		
-6ae562e895	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	581	preserve	-	IV	IV=肆型#Addon:4375:0		
-53c27529a6	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	581	preserve	-	V			
-29289bade3	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	581	preserve	-	VI			
-67e0923e41	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	581	preserve	-	VII			
-4d116fc189	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	597	preserve	-	I			
-87155157d5	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	598	preserve	-	II	II=貳型#Addon:4373:0;II=II#Addon:13035:0		
-546c62bb1a	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	599	preserve	-	III	III=參型#Addon:4374:0;III=III#Addon:13036:0		
-b45ac597d6	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	600	preserve	-	IV	IV=肆型#Addon:4375:0		
-b0f396e123	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	601	preserve	-	V			
-e2239f819e	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	602	preserve	-	VI			
-ba594864c9	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	603	preserve	-	VII			
-c17f1dcf3b	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	604	preserve	-	?			
-840d296bae	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	616	preserve	-	-			
-99930f0a76	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	624	preserve	-	{0}:{1}			
-913232ec79	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	648	preserve	-	I			
-ef5c395060	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	649	preserve	-	II	II=貳型#Addon:4373:0;II=II#Addon:13035:0		
-0607596c09	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	650	preserve	-	III	III=參型#Addon:4374:0;III=III#Addon:13036:0		
-cdb4c6c67b	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	651	preserve	-	IV	IV=肆型#Addon:4375:0		
-3ec8cd094f	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	652	preserve	-	V			
-f43447a80c	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	653	preserve	-	VI			
-247d5b9d40	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	654	preserve	-	VII			
-f66e53cf82	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	655	preserve	-	?			
-6f7175e6e7	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	663	preserve	-	{0}:{1}			
-4a959784e1	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	691	preserve	-	I			
-99783245d5	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	691	preserve	-	II	II=貳型#Addon:4373:0;II=II#Addon:13035:0		
-9fcbad2bcc	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	691	preserve	-	III	III=參型#Addon:4374:0;III=III#Addon:13036:0		
-2a728629af	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	691	preserve	-	IV	IV=肆型#Addon:4375:0		
-3961172dfb	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	691	preserve	-	V			
-9bbcdf505b	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	691	preserve	-	VI			
-0233e5346c	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	691	preserve	-	VII			
-2218cefb65	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	694	internal-id	-	xxx			
-edcc26af23	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	708	preserve	-	-			
-2d02cacd84	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	724	preserve	-	{0}			
-99e369c77d	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	732	preserve	-	{0}			
-0056174b29	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	751	translate	P1	Red Alert	RED ALERT=EMERGENCY#Addon:16799:0;RED ALERT=緊急任務#Addon:16815:0	緊急任務	
-425a467b3f	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	751	translate	P1	Sequence		連續任務	
-87c4c42bbf	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	751	translate	P1	Weather	Weather=天氣#Addon:8555:0	天氣限定	
-004fe5f705	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	751	translate	P1	Timed		時間限定	
-4e611c2d6e	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	751	translate	P1	A Rank		A階	
-1a12304c11	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	751	translate	P1	B Rank		B階	
-88a09b8029	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	751	translate	P1	C Rank		C階	
-d78043d9ac	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	751	translate	P1	D Rank		D階	
-e5a795fd3b	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	751	translate	P1	Master	!Master=公會長#Addon:2622:0;!Master=管理員#Addon:2811:0;!Master=會長#Addon:12952:0	大師	
-81d54ef6a2	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	753	internal-id	-	XX			
-b767086933	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	780	preserve	-	ICE.Resources.Red_Alert.png			
-da289dbcc5	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	797	translate	P1	Time Slot		時段	
-97a44a55a6	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	798	preserve	-	{0:D2}:00 - {1:D2}:00			
-9891ccb911	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	807	translate	P1	Sequence Missions		連續任務	
-c97d9470d3	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	811	translate	P1	Previous Missions		前置任務	
-f8dbaf81d9	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	814	preserve	-	[{0}] {1}			
-75bcee35b3	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	820	translate	P1	Next Missions		後續任務	
-cb9ea39a52	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	823	preserve	-	[{0}] {1}			
-dd6a37bfff	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	834	preserve	-	M			
-09accfb3dc	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	835	preserve	-	A			
-af39f15c4c	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	836	preserve	-	B			
-0db071c522	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	837	preserve	-	C			
-21c56e7a11	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	838	preserve	-	D			
-336ee92b33	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	839	preserve	-	???			
-59be1813b7	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	870	internal-id	-	xxx			
-777bcf3863	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	888	translate	P1	Gold Sequence		金星連續任務	
-0c9d375496	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	889	translate	P1	Master	!Master=公會長#Addon:2622:0;!Master=管理員#Addon:2811:0;!Master=會長#Addon:12952:0	大師	
-35491c6171	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	894	preserve	-	{0:N2}			
-74c7fa47d2	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	905	preserve	-	{0:N2}			
-5268f1cc53	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	930	preserve	-	{0}			
-9b396aeb8b	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	938	translate	P1	Click button to view external details		點擊按鈕檢視外部詳情	
-850b36208d	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	940	translate	P1	[Average] Rewards per minute	Rewards=報酬#Addon:11429:0;Rewards=獎勵#Addon:15887:0	[平均] 每分鐘報酬	
-0393b35f21	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	943	translate	P1	Total Completions: {0:N0}/{1:N0}		總完成次數：{0:N0}/{1:N0}	
-268d49b127	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	945	internal-id	-	Score Info Table_{0}			
-38ab56b296	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	947	translate	P1	Kind		種類	
-4c0451a50e	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	948	translate	P1	Score		分數	
-39aa8dbd21	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	949	translate	P1	Credits	!Credits=戰績#Addon:3465:0	信用點數	
-91bb1e3117	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	950	translate	P1	Planetary		星球	
-0bcdb9f4f3	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	951	translate	P1	Tokens		代幣	
-1314a2572b	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	964	preserve	-	{0} [{1:N0}]			
-c567dc333e	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	967	preserve	-	{0:N2}			
-510ad8d976	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	970	preserve	-	{0:N2}			
-c963140725	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	973	preserve	-	{0:N2}			
-164c581184	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	976	preserve	-	{0:N2}			
-0002d9a803	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	976	preserve	-	-			
-5662a3f95e	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	987	preserve	-	-			
-48bfaab1f2	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	998	translate	P1	Gold		金星	
-2bdcbad4c6	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	998	translate	P1	Silver		銀星	
-78ad9f8330	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	998	translate	P1	Bronze	!Bronze=青銅#Addon:14894:0	銅星	
-e8c3850036	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1032	translate	P1	Auto		自動	
-cc59d385a3	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1036	internal-id	-	Master Settings: Popup	!Master=公會長#Addon:2622:0;!Master=管理員#Addon:2811:0;!Master=會長#Addon:12952:0		
-55229bb11d	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1038	internal-id	-	Mission_{0}			
-cb4dbcdcc3	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1039	translate	P1	Master Settings	!Master=公會長#Addon:2622:0;!Master=管理員#Addon:2811:0;!Master=會長#Addon:12952:0	大師設定	
-f24e3fddbb	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1045	preserve	-	[{0}] - {1}			
-00b374d997	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1056	translate	P1	Timed Turnin		時間到遞交	
-bdc5aeeae5	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1063	translate	P1	Will turnin once the timer runs out\n		會在計時器歸零時遞交\n	
-4340926c3f	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1064	translate	P1	Currently there isn't a way to stop artisan from crafting, it's been requested\n		目前還沒辦法讓 Artisan 停止製作，已經提出需求了\n	
-2de1204b17	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1065	translate	P1	Please give it time		請給它一點時間	
-4d7047d226	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1069	translate	P1	Score Goal		評價目標	
-1da0a26292	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1076	translate	P1	Will turnin when 1 of the 2 things are met:\n		會在以下 2 個條件達成其一時遞交：\n	
-021a8e6b85	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1077	translate	P1	1: Score that you personally have set has been met\n		1：達到你自己設定的評價\n	
-63d1d1c6be	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1078	translate	P1	2: Timer has ran out\n		2：計時器已歸零\n	
-b1cbc01d86	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1079	translate	P1	You can set your score with this mode yourself, due to not knowing the scoring break points\n		由於還不知道評價的門檻，你可以自行在此模式設定評價\n	
-4c757a3707	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1080	translate	P1	Yet		目前是這樣	
-0d3159b4cd	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1085	translate	P1	Score Goal		評價目標	
-8ed87a16b1	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1094	translate	P1	After X Crafts		製作 X 次後	
-3945b7b2c9	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1101	translate	P1	Will turn in after X amount of crafts have been completed\n	turn in=遞交#glossary	會在完成 X 次製作後遞交\n	
-ca50d37186	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1102	translate	P1	Good if you're goal is to just craft a certain amount and not worry bout score\n	!Good=高品質#Addon:227:0;!Good=不錯#Addon:11251:0	適合只想製作一定數量、不在意評價的情況\n	
-a8da2de462	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1103	translate	P1	DO NOT. SET THIS TO SOME REDICULOUS AMOUNT AND ASK WHY IT DOESN'T WORK		不要。把這個設成誇張的數量，然後再來問為什麼不能用	
-4e7db8ac58	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1108	internal-id	-				
-015db0ab2f	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1116	translate	P1	Quick Turnin		快速遞交	
-beed1f506c	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1123	translate	P1	Will turnin the mission as soon as it can\n		會盡快遞交任務\n	
-0ad510a797	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1124	translate	P1	Very useful for quick score farming, mount tokens.\n		非常適合快速刷分數、坐騎代幣。\n	
-aa7bac8312	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1125	translate	P1	For BTN/MIN, this will gather the non-collectable item		對園藝師／採掘師而言，這會採集非收藏品的物品	
-3fce684ae5	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1141	internal-id	-	Mission_{0}			
-57e8b33c80	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1152	internal-id	-				
-9d1e8089ff	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1161	internal-id	-				
-d5f88954c4	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1171	internal-id	-				
-b88aea9d66	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1193	preserve	-	X			
-8a082ae0fa	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1224	internal-id	-	XX			
-16a31f8700	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1240	internal-id	-				
-1adeddd449	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1310	internal-id	-	Mission: {0}			
-af259d03f4	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1322	translate	P1	Crafter Recipies	!Crafter=能工巧匠#Addon:1294:0	製作配方	
-aa092da94a	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1322	internal-id	-	{0}_{1}_Craft			
-5e9812e526	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1324	internal-id	-	Craft Settings: Recipies			
-0ce5306b61	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1327	internal-id	-	Craft Settings: Recipies			
-ba1b35d78e	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1329	preserve	-	{0}			
-c6fc24791e	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1331	translate	P1	Mission: {0}		任務：{0}	
-296c3e4848	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1351	preserve	-	???			
-42b898fc80	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1359	translate	P1	Gather Profile	profile=設定檔#glossary	採集設定檔	
-a75669da7c	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1359	internal-id	-	{0}_{1}_BTN/MIN			
-49e34cae7a	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1361	internal-id	-	Select Gather Profile			
-bace1b230a	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1365	translate	P1	Select gathering profile	profile=設定檔#glossary	選擇採集設定檔	
-90f4f4c609	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1367	internal-id	-	Select Gather Profile			
-108b0adfa3	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1369	translate	P1	Mission: [{0}] {1}		任務：[{0}] {1}	
-89274ceba2	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1370	translate	P1	Currently Selected: {0}		目前選擇：{0}	
-0830246b68	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1377	internal-id	-	{0}_{1}			
-382014e73e	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1392	translate	P1	Collectable / Auto	Collectable=收藏品#Addon:1055:0;Collectable=可採集為收藏品#Addon:3827:0	收藏品／自動	
-239320864e	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1392	preserve	-	{0}_{1}			
-5178eae050	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1402	translate	P1	Fishing Profile	Fishing=釣魚考察#Addon:2342:0;Fishing=釣魚#ContentType:34:0;profile=設定檔#glossary	釣魚設定檔	
-894209b761	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1402	internal-id	-	{0}_{1}_FSH			
-3c33ee6d26	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1404	internal-id	-	Select Fishing Profile			
-86759c7178	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1406	internal-id	-	Select Fishing Profile			
-670dc5eb4a	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1408	translate	P1	Fishing profile: {0}	Fishing=釣魚考察#Addon:2342:0;Fishing=釣魚#ContentType:34:0;profile=設定檔#glossary	釣魚設定檔：{0}	
-e488828883	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1411	translate	P1	Use Built In Preset	Preset=預設#Addon:14686:0;Preset=預設樣式#Addon:15020:0	使用內建預設	
-bfad74f3b0	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1416	translate	P1	Having this enabled means it will use the default preset that is included with the plugin for autohook. \n	plugin=插件#glossary	啟用後會使用插件為 AutoHook 內建的預設。\n	
-306c925d5c	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1417	translate	P1	If you would like to use one that you already have in autohook, you can un-checkmark this and type the name of it below		如果想用你在 AutoHook 裡已有的預設，可以取消勾選，並在下方輸入它的名稱	
-91906abade	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1422	translate	P1	Preset Name	Preset=預設#Addon:14686:0;Preset=預設樣式#Addon:15020:0	預設名稱	
-392627f010	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1427	translate	P1	Try and apply above profile	profile=設定檔#glossary	嘗試套用上方設定檔	
-2df406cf93	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1433	translate	P1	Allows testing to make sure that you have the preset name\n		用來測試你的預設名稱\n	
-39acbaa02f	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1434	translate	P1	typed in correctly. This is *case* specific so		是否輸入正確。這會區分*大小寫*，所以	
-a8e2006afc	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1437	translate	P1	Clear Profile	profile=設定檔#glossary	清除設定檔	
-adb7c4fddf	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1456	translate	P1	Best Score Per Minute		每分鐘最高分數	
-5712eb6b6f	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1456	translate	P1	Sequence		連續任務	
-03fa9dbaed	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1456	translate	P1	Needs Unlocked		需要解鎖	
-f08854d274	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1456	translate	P1	No Notes		無備註	
-648441e760	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1459	internal-id	-	xxx			
-da0e5b68f9	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1475	translate	P1	Average SPM: {0:N2}		平均 SPM：{0:N2}	
-ea8dd504fa	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1476	preserve	-	{0}			
-634fdf0cbc	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1491	translate	P1	Next Sequence:		下一個連續任務：	
-2d23a5657c	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1495	preserve	-	[{0}] {1}			
-e66895cb68	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1500	translate	P1	Previous Sequence:		上一個連續任務：	
-6fcacafa32	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1504	preserve	-	[{0}] {1}			
-9f8b8ec399	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1516	internal-id	-	ui/uld/WKSMission_hr1.tex			
-c32146955d	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1528	translate	P1	The following missions are required to have gold before you can do this one		必須先以金星完成下列任務才能進行此任務	
-e2b85f2aa3	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1533	preserve	-	[{0}] - {1}			
-46192cf742	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1570	internal-id	-	xxx			
-dcb1d7a6c9	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1605	internal-id	-	##EnableMission			
-914f3616e8	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1635	translate	P1	Jobs		職業	
-7d6a3d19f2	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1677	translate	P1	Type		類型	
-7b43895054	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1693	preserve	-	ICE.Resources.Red_Alert.png			
-5e58531c56	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1710	translate	P1	Time Slot		時段	
-06ed115388	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1711	preserve	-	{0:D2}:00 - {1:D2}:00			
-34bbf2ccc5	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1720	translate	P1	Sequence Missions		連續任務	
-04b86ef505	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1724	translate	P1	Previous Missions		前置任務	
-79b4b7d151	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1727	preserve	-	[{0}] {1}			
-2be5c27bff	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1733	translate	P1	Next Missions		後續任務	
-c5eab067e8	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1736	preserve	-	[{0}] {1}			
-fc8ff9645e	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1747	preserve	-	M			
-9fc2f2d3ea	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1748	preserve	-	A			
-c0b7288dbe	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1749	preserve	-	B			
-19aa52c463	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1750	preserve	-	C			
-ffe2b1509e	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1751	preserve	-	D			
-44c884de09	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1752	preserve	-	???			
-cd4ae9c42b	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1768	translate	P1	ID	ID=編號#Addon:1897:0	編號	
-c2dd289b6e	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1769	preserve	-	9999			
-755e3f2e78	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1776	preserve	-	{0}			
-c395293e0d	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1787	translate	P1	Completed		已完成	
-f7089e5b3a	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1802	internal-id	-	ui/uld/WKSMission_hr1.tex			
-4952e4dde7	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1860	translate	P1	Auto		自動	
-b7f3c88c6b	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1864	internal-id	-	Master Settings: Popup	!Master=公會長#Addon:2622:0;!Master=管理員#Addon:2811:0;!Master=會長#Addon:12952:0		
-71222f76a5	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1866	internal-id	-	Mission_{0}			
-7c3ee1ccf8	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1867	translate	P1	Master Settings	!Master=公會長#Addon:2622:0;!Master=管理員#Addon:2811:0;!Master=會長#Addon:12952:0	大師設定	
-ba0139a9fd	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1873	preserve	-	[{0}] - {1}			
-36e83e3a3a	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1884	translate	P1	Timed Turnin		時間到遞交	
-158d50da5c	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1891	translate	P1	Will turnin once the timer runs out\n		會在計時器歸零時遞交\n	
-b5a243515a	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1892	translate	P1	Currently there isn't a way to stop artisan from crafting, it's been requested\n		目前還沒辦法讓 Artisan 停止製作，已經提出需求了\n	
-8da9a205e8	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1893	translate	P1	Please give it time		請給它一點時間	
-a7260798d7	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1897	translate	P1	Score Goal		評價目標	
-ace318f797	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1904	translate	P1	Will turnin when 1 of the 2 things are met:\n		會在以下 2 個條件達成其一時遞交：\n	
-4102b4d759	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1905	translate	P1	1: Score that you personally have set has been met\n		1：達到你自己設定的評價\n	
-13cd66391a	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1906	translate	P1	2: Timer has ran out\n		2：計時器已歸零\n	
-d20fd6c056	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1907	translate	P1	You can set your score with this mode yourself, due to not knowing the scoring break points\n		由於還不知道評價的門檻，你可以自行在此模式設定評價\n	
-577678c4eb	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1908	translate	P1	Yet		目前是這樣	
-9083e45c6d	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1913	translate	P1	Score Goal		評價目標	
-814c11c818	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1922	translate	P1	After X Crafts		製作 X 次後	
-fa7b04f9be	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1929	translate	P1	Will turn in after X amount of crafts have been completed\n	turn in=遞交#glossary	會在完成 X 次製作後遞交\n	
-5f96946c58	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1930	translate	P1	Good if you're goal is to just craft a certain amount and not worry bout score\n	!Good=高品質#Addon:227:0;!Good=不錯#Addon:11251:0	適合只想製作一定數量、不在意評價的情況\n	
-ab48d8471d	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1931	translate	P1	DO NOT. SET THIS TO SOME REDICULOUS AMOUNT AND ASK WHY IT DOESN'T WORK		不要。把這個設成誇張的數量，然後再來問為什麼不能用	
-65c20a4beb	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1936	internal-id	-				
-37b460d5e7	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1944	translate	P1	Quick Turnin		快速遞交	
-7c3be88ea2	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1951	translate	P1	Will turnin the mission as soon as it can\n		會盡快遞交任務\n	
-d60dd459bd	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1952	translate	P1	Very useful for quick score farming, mount tokens.\n		非常適合快速刷分數、坐騎代幣。\n	
-54df9b80e0	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1953	translate	P1	For BTN/MIN, this will gather the non-collectable item		對園藝師／採掘師而言，這會採集非收藏品的物品	
-6d378ab17b	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1969	internal-id	-	Mission_{0}			
-ed8e096c8b	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1980	internal-id	-				
-99724b5495	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1989	internal-id	-				
-281796d8b6	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1999	internal-id	-				
-cac3b5177c	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	2027	internal-id	-	Mission: {0}			
-404d210261	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	2039	translate	P1	Crafter Recipies	!Crafter=能工巧匠#Addon:1294:0	製作配方	
-d41865d510	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	2039	preserve	-	{0}_{1}			
-9cd8b5bda3	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	2041	internal-id	-	Craft Settings: Recipies			
-991dc9503b	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	2044	internal-id	-	Craft Settings: Recipies			
-eb02e217e0	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	2046	preserve	-	{0}			
-ccd04959a8	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	2048	translate	P1	Mission: {0}		任務：{0}	
-a6c2882d09	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	2068	preserve	-	???			
-67975f2b27	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	2076	translate	P1	Gather Profile	profile=設定檔#glossary	採集設定檔	
-3c32d6e061	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	2076	preserve	-	{0}_{1}			
-e6999bdd65	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	2078	internal-id	-	Select Gather Profile			
-4e039290a5	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	2082	translate	P1	Select gathering profile	profile=設定檔#glossary	選擇採集設定檔	
-5c370872da	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	2084	internal-id	-	Select Gather Profile			
-d637742539	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	2086	translate	P1	Mission: [{0}] {1}		任務：[{0}] {1}	
-066ab113df	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	2087	translate	P1	Currently Selected: {0}		目前選擇：{0}	
-6033f655ac	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	2094	internal-id	-	{0}_{1}			
-32a06a8bfe	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	2109	translate	P1	Collectable / Auto	Collectable=收藏品#Addon:1055:0;Collectable=可採集為收藏品#Addon:3827:0	收藏品／自動	
-ec123ec293	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	2109	preserve	-	{0}_{1}			
-449a5818f0	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	2119	translate	P1	Fishing Profile	Fishing=釣魚考察#Addon:2342:0;Fishing=釣魚#ContentType:34:0;profile=設定檔#glossary	釣魚設定檔	
-7856cc76dc	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	2119	preserve	-	{0}_{1}			
-8d636c0b30	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	2121	internal-id	-	Select Fishing Profile			
-07d3854b18	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	2123	internal-id	-	Select Fishing Profile			
-a2e753700b	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	2125	translate	P1	Fishing profile: {0}	Fishing=釣魚考察#Addon:2342:0;Fishing=釣魚#ContentType:34:0;profile=設定檔#glossary	釣魚設定檔：{0}	
-9f6305f17f	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	2128	translate	P1	Use Built In Preset	Preset=預設#Addon:14686:0;Preset=預設樣式#Addon:15020:0	使用內建預設	
-807b30bc26	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	2133	translate	P1	Having this enabled means it will use the default preset that is included with the plugin for autohook. \n	plugin=插件#glossary	啟用後會使用插件為 AutoHook 內建的預設。\n	
-f652de0226	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	2134	translate	P1	If you would like to use one that you already have in autohook, you can un-checkmark this and type the name of it below		如果想用你在 AutoHook 裡已有的預設，可以取消勾選，並在下方輸入它的名稱	
-11fb2f8358	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	2139	translate	P1	Preset Name	Preset=預設#Addon:14686:0;Preset=預設樣式#Addon:15020:0	預設名稱	
-6eb37b29b6	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	2144	translate	P1	Try and apply above profile	profile=設定檔#glossary	嘗試套用上方設定檔	
-05dcf0fb9d	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	2150	translate	P1	Allows testing to make sure that you have the preset name\n		用來測試你的預設名稱\n	
-d2f8b81802	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	2151	translate	P1	typed in correctly. This is *case* specific so		是否輸入正確。這會區分*大小寫*，所以	
-b83d7e32a0	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	2154	translate	P1	Clear Profile	profile=設定檔#glossary	清除設定檔	
-6c4f194d27	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	2174	internal-id	-	xxx			
-a9bed18d0e	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	2190	translate	P1	Average SPM: {0:N2}		平均 SPM：{0:N2}	
-c524d50683	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	2191	preserve	-	{0}			
-08c49904af	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	2206	translate	P1	Next Sequence:		下一個連續任務：	
-82228be003	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	2210	preserve	-	[{0}] {1}			
-410d6a7a2c	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	2215	translate	P1	Previous Sequence:		上一個連續任務：	
-8c44518ecb	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	2219	preserve	-	[{0}] {1}			
-cf43f91d57	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	2231	internal-id	-	ui/uld/WKSMission_hr1.tex			
-c3276dbed2	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	2243	translate	P1	The following missions are required to have gold before you can do this one		必須先以金星完成下列任務才能進行此任務	
-35d9bdc552	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	2248	preserve	-	[{0}] - {1}			
-9f1e578e72	ICE/Ui/MainUi/ModeSelect_Modes/Cosmic_Agenda.cs	40	preserve	-				
-b7babe04b3	ICE/Ui/MainUi/ModeSelect_Modes/Cosmic_Agenda.cs	41	preserve	-				
-10b6c50efd	ICE/Ui/MainUi/ModeSelect_Modes/Cosmic_Agenda.cs	42	preserve	-				
-ed7be43c38	ICE/Ui/MainUi/ModeSelect_Modes/Cosmic_Agenda.cs	46	internal-id	-	Agenda Mode: Tabs			
-72479c2032	ICE/Ui/MainUi/ModeSelect_Modes/Cosmic_Agenda.cs	48	translate	P1	Current Agenda		目前的 Agenda	
-72cc12efd3	ICE/Ui/MainUi/ModeSelect_Modes/Cosmic_Agenda.cs	66	preserve	-	Standard			
-8ed9988ac3	ICE/Ui/MainUi/ModeSelect_Modes/Cosmic_Agenda.cs	69	preserve	-	Relic Grind			
-f6682cd53c	ICE/Ui/MainUi/ModeSelect_Modes/Cosmic_Agenda.cs	74	preserve	-	Leveling Grind			
-8a2636e3d4	ICE/Ui/MainUi/ModeSelect_Modes/Cosmic_Agenda.cs	79	preserve	-	Gold Completion Grind			
-7ad9c2e10e	ICE/Ui/MainUi/ModeSelect_Modes/Cosmic_Agenda.cs	84	preserve	-	Cosmic Agenda			
-972681a711	ICE/Ui/MainUi/ModeSelect_Modes/Cosmic_Agenda.cs	88	translate	P1	{0} Mode		{0} 模式	
-4051232d13	ICE/Ui/MainUi/ModeSelect_Modes/Cosmic_Agenda.cs	98	translate	P1	Mode Selection		模式選擇	
-d2534c23f3	ICE/Ui/MainUi/ModeSelect_Modes/Cosmic_Agenda.cs	100	internal-id	-	Mode Select | Select Mode Window			
-72142ff657	ICE/Ui/MainUi/ModeSelect_Modes/Cosmic_Agenda.cs	102	internal-id	-	Mode Select | Select Mode Window			
-af0d9334b4	ICE/Ui/MainUi/ModeSelect_Modes/Cosmic_Agenda.cs	118	internal-id	-				
-b64a8cce12	ICE/Ui/MainUi/ModeSelect_Modes/Cosmic_Agenda.cs	120	internal-id	-	JobSelectionTable			
-1be7c31537	ICE/Ui/MainUi/ModeSelect_Modes/Cosmic_Agenda.cs	124	translate	P1	Icon		圖示	
-c58b36f342	ICE/Ui/MainUi/ModeSelect_Modes/Cosmic_Agenda.cs	125	translate	P1	Name		名稱	
-0294d3ea71	ICE/Ui/MainUi/ModeSelect_Modes/Cosmic_Agenda.cs	143	preserve	-	{0}			
-8e6d6c0b61	ICE/Ui/MainUi/ModeSelect_Modes/Cosmic_Agenda.cs	163	internal-id	-				
-fc159721bd	ICE/Ui/MainUi/ModeSelect_Modes/Cosmic_Agenda.cs	173	preserve	-	{0}			
-4157e368e7	ICE/Ui/MainUi/ModeSelect_Modes/Cosmic_Agenda.cs	190	translate	P1	Add to Cosmic Agenda		加入 Cosmic Agenda	
-6c499b3121	ICE/Ui/MainUi/ModeSelect_Modes/Cosmic_Agenda.cs	219	translate	P1	Save to Favorites	Favorites=常用列表#Addon:1166:0;Favorites=常用配方#Addon:1406:0;Favorites=顯示我的最愛#Addon:2080:0;Favorites=我的最愛#Addon:2081:0;Favorites=常用技能#Addon:13417:0	儲存至我的最愛	
-4302ae05bd	ICE/Ui/MainUi/ModeSelect_Modes/Cosmic_Agenda.cs	221	internal-id	-	Agenda Info: Profile Save			
-d3c4b78d28	ICE/Ui/MainUi/ModeSelect_Modes/Cosmic_Agenda.cs	224	internal-id	-	Agenda Info: Profile Save			
-dc75cde5bd	ICE/Ui/MainUi/ModeSelect_Modes/Cosmic_Agenda.cs	226	translate	P1	Name		名稱	
-7cf6237fb0	ICE/Ui/MainUi/ModeSelect_Modes/Cosmic_Agenda.cs	227	translate	P1	Description		說明	
-5e3bd776d5	ICE/Ui/MainUi/ModeSelect_Modes/Cosmic_Agenda.cs	230	translate	P1	Save		儲存	
-d4c94b90d3	ICE/Ui/MainUi/ModeSelect_Modes/Cosmic_Agenda.cs	242	preserve	-				
-7e7c1fe806	ICE/Ui/MainUi/ModeSelect_Modes/Cosmic_Agenda.cs	243	preserve	-				
-ab0dd5ee53	ICE/Ui/MainUi/ModeSelect_Modes/Cosmic_Agenda.cs	256	translate	P1	Saved Agenda's		已儲存的 Agenda	
-d575d08c5d	ICE/Ui/MainUi/ModeSelect_Modes/Cosmic_Agenda.cs	261	translate	P1	Export to Clipboard		匯出至剪貼簿	
-eb5578eae6	ICE/Ui/MainUi/ModeSelect_Modes/Cosmic_Agenda.cs	270	internal-id	-				
-4902156f71	ICE/Ui/MainUi/ModeSelect_Modes/Cosmic_Agenda.cs	272	translate	P1	Import		匯入	
-bee07032ae	ICE/Ui/MainUi/ModeSelect_Modes/Cosmic_Agenda.cs	280	preserve	-				
-42c1786d4d	ICE/Ui/MainUi/ModeSelect_Modes/Cosmic_Agenda.cs	285	translate	P0	Invalid import string.		匯入字串無效。	
-5bcd4c6b40	ICE/Ui/MainUi/ModeSelect_Modes/Cosmic_Agenda.cs	296	internal-id	-	Agenda List Viewer			
-32f7fec64d	ICE/Ui/MainUi/ModeSelect_Modes/Cosmic_Agenda.cs	302	internal-id	-	{0}_{1}			
-49cddfd1cb	ICE/Ui/MainUi/ModeSelect_Modes/Cosmic_Agenda.cs	305	preserve	-	→ {0}			
-5ccb7aae82	ICE/Ui/MainUi/ModeSelect_Modes/Cosmic_Agenda.cs	305	preserve	-	{0}			
-8444de7ca8	ICE/Ui/MainUi/ModeSelect_Modes/Cosmic_Agenda.cs	318	internal-id	-	Agenda Viewer: Details			
-8d621df52c	ICE/Ui/MainUi/ModeSelect_Modes/Cosmic_Agenda.cs	321	translate	P1	Profile Name: {0}	profile=設定檔#glossary	設定檔名稱：{0}	
-1a825cdcec	ICE/Ui/MainUi/ModeSelect_Modes/Cosmic_Agenda.cs	322	translate	P1	Description: {0}		說明：{0}	
-3dce825fde	ICE/Ui/MainUi/ModeSelect_Modes/Cosmic_Agenda.cs	327	translate	P1	Apply to agenda		套用至 Agenda	
-c2c9a5b501	ICE/Ui/MainUi/ModeSelect_Modes/Cosmic_Agenda.cs	335	translate	P1	Hold shift to allow applying	Hold=按住#Addon:7793:0;Hold=保留#Addon:8136:0	按住 Shift 才能套用	
-fd8261a329	ICE/Ui/MainUi/ModeSelect_Modes/Cosmic_Agenda.cs	342	translate	P1	Delete Profile	profile=設定檔#glossary	刪除設定檔	
-7e3468780b	ICE/Ui/MainUi/ModeSelect_Modes/Cosmic_Agenda.cs	347	translate	P1	Hold Control to delete profile	Hold=按住#Addon:7793:0;Hold=保留#Addon:8136:0;!Control=加工精度#Addon:275:0;profile=設定檔#glossary	按住 Control 才能刪除設定檔	
-184a2f13ab	ICE/Ui/MainUi/ModeSelect_Modes/Cosmic_Agenda.cs	350	internal-id	-	Agenda Missions Table: Favorites Info			
-6fe199cc56	ICE/Ui/MainUi/ModeSelect_Modes/Cosmic_Agenda.cs	352	translate	P1	Job	!Job=特職技能#Addon:684:0;!Job=特職#Addon:804:0	職業	
-f493a8dbe2	ICE/Ui/MainUi/ModeSelect_Modes/Cosmic_Agenda.cs	353	translate	P1	Agenda		Agenda	
-31d7dafd4b	ICE/Ui/MainUi/ModeSelect_Modes/Cosmic_Agenda.cs	354	translate	P1	Run Until..		執行直到…	
-81784cd822	ICE/Ui/MainUi/ModeSelect_Modes/Cosmic_Agenda.cs	355	translate	P1	Mode Select		模式選擇	
-de399846e3	ICE/Ui/MainUi/ModeSelect_Modes/Cosmic_Agenda.cs	378	preserve	-	{0}			
-e7929ebfdf	ICE/Ui/MainUi/ModeSelect_Modes/Cosmic_Agenda.cs	379	preserve	-	{0}			
-104878e956	ICE/Ui/MainUi/ModeSelect_Modes/Cosmic_Agenda.cs	380	preserve	-	{0}			
-ec2f01283b	ICE/Ui/MainUi/ModeSelect_Modes/Cosmic_Agenda.cs	381	preserve	-	{0}			
-a1f5928314	ICE/Ui/MainUi/ModeSelect_Modes/Cosmic_Agenda.cs	382	preserve	-	{0}			
-160dc61621	ICE/Ui/MainUi/ModeSelect_Modes/Cosmic_Agenda.cs	383	preserve	-	{0}			
-7190df10ed	ICE/Ui/MainUi/ModeSelect_Modes/Cosmic_Agenda.cs	384	preserve	-	{0}			
-2a2f8289e9	ICE/Ui/MainUi/ModeSelect_Modes/Cosmic_Agenda.cs	385	preserve	-				
-73a00b5df3	ICE/Ui/MainUi/ModeSelect_Modes/Cosmic_Agenda.cs	390	preserve	-	{0}			
-3244d2abdc	ICE/Ui/MainUi/ModeSelect_Modes/Cosmic_Agenda.cs	407	translate	P1	You currently don't have any profiles saved! Please either make one and save, or import if you would like to populate this listing		你目前沒有任何已儲存的設定檔！請建立一個並儲存，或是匯入來填入此列表	
-ed59f2c7f9	ICE/Ui/MainUi/ModeSelect_Modes/Cosmic_Agenda.cs	421	preserve	-	Standard			
-3c65b5e50b	ICE/Ui/MainUi/ModeSelect_Modes/Cosmic_Agenda.cs	422	preserve	-	Relic Grind Mode			
-c5741e08f4	ICE/Ui/MainUi/ModeSelect_Modes/Cosmic_Agenda.cs	423	preserve	-	Leveling Mode			
-975a07a325	ICE/Ui/MainUi/ModeSelect_Modes/Cosmic_Agenda.cs	425	preserve	-	Gold Completion Mode			
-acb69daf7a	ICE/Ui/MainUi/ModeSelect_Modes/Cosmic_Agenda.cs	426	preserve	-	Cosmic Agenda Mode			
-15560ade1e	ICE/Ui/MainUi/ModeSelect_Modes/Cosmic_Agenda.cs	427	preserve	-	??? {0}			
-58126ffa8c	ICE/Ui/MainUi/ModeSelect_Modes/Cosmic_Agenda.cs	436	preserve	-	CosmicAgendaDragDrop			
-b8b62ba539	ICE/Ui/MainUi/ModeSelect_Modes/Cosmic_Agenda.cs	437	preserve	-	{0}_{1}_{2}			
-4d3e4f25f3	ICE/Ui/MainUi/ModeSelect_Modes/Cosmic_Agenda.cs	443	internal-id	-	Cosmic Agenda Table			
-7e17069e4a	ICE/Ui/MainUi/ModeSelect_Modes/Cosmic_Agenda.cs	447	internal-id	-				
-a5f57b795c	ICE/Ui/MainUi/ModeSelect_Modes/Cosmic_Agenda.cs	448	translate	P1	Job	!Job=特職技能#Addon:684:0;!Job=特職#Addon:804:0	職業	
-bb4d83fb39	ICE/Ui/MainUi/ModeSelect_Modes/Cosmic_Agenda.cs	449	translate	P1	Agenda		Agenda	
-3358fae167	ICE/Ui/MainUi/ModeSelect_Modes/Cosmic_Agenda.cs	450	translate	P1	Run Until..		執行直到…	
-30a292d35c	ICE/Ui/MainUi/ModeSelect_Modes/Cosmic_Agenda.cs	451	translate	P1	Mode Select		模式選擇	
-0201c0f6c8	ICE/Ui/MainUi/ModeSelect_Modes/Cosmic_Agenda.cs	452	translate	P1	Remove		移除	
-177c3e1cb5	ICE/Ui/MainUi/ModeSelect_Modes/Cosmic_Agenda.cs	453	translate	P1	Progress		進度	
-0d559421b0	ICE/Ui/MainUi/ModeSelect_Modes/Cosmic_Agenda.cs	478	internal-id	-	Job Selection			
-bbee3714cf	ICE/Ui/MainUi/ModeSelect_Modes/Cosmic_Agenda.cs	480	internal-id	-	Job Selection			
-b1c5330f54	ICE/Ui/MainUi/ModeSelect_Modes/Cosmic_Agenda.cs	482	internal-id	-	JobTable			
-5c62f940e8	ICE/Ui/MainUi/ModeSelect_Modes/Cosmic_Agenda.cs	484	translate	P1	Icon		圖示	
-4701db87a5	ICE/Ui/MainUi/ModeSelect_Modes/Cosmic_Agenda.cs	485	translate	P1	Name		名稱	
-0a4db3c2bf	ICE/Ui/MainUi/ModeSelect_Modes/Cosmic_Agenda.cs	500	preserve	-	{0}			
-2dc63d462d	ICE/Ui/MainUi/ModeSelect_Modes/Cosmic_Agenda.cs	521	internal-id	-				
-5fb2021b0f	ICE/Ui/MainUi/ModeSelect_Modes/Cosmic_Agenda.cs	528	preserve	-	{0}			
-4b75c68619	ICE/Ui/MainUi/ModeSelect_Modes/Cosmic_Agenda.cs	548	internal-id	-				
-547d5318b7	ICE/Ui/MainUi/ModeSelect_Modes/Cosmic_Agenda.cs	557	internal-id	-				
-0aa92d1fb3	ICE/Ui/MainUi/ModeSelect_Modes/Cosmic_Agenda.cs	566	internal-id	-				
-4a45a6e310	ICE/Ui/MainUi/ModeSelect_Modes/Cosmic_Agenda.cs	575	internal-id	-				
-ae3afbec1a	ICE/Ui/MainUi/ModeSelect_Modes/Cosmic_Agenda.cs	584	internal-id	-				
-2f8c19b47d	ICE/Ui/MainUi/ModeSelect_Modes/Cosmic_Agenda.cs	593	internal-id	-				
-f1d38d113e	ICE/Ui/MainUi/ModeSelect_Modes/Cosmic_Agenda.cs	603	translate	P1	Current Score: {0:N0}	!Current Score=當前評價#Addon:16787:0	目前分數：{0:N0}	
-365665c83b	ICE/Ui/MainUi/ModeSelect_Modes/Cosmic_Agenda.cs	607	translate	P1	No score can be loaded		無法載入分數	
-dc6d508a28	ICE/Ui/MainUi/ModeSelect_Modes/Cosmic_Agenda.cs	614	internal-id	-				
-4362657701	ICE/Ui/MainUi/ModeSelect_Modes/Cosmic_Agenda.cs	624	translate	P1	Current Mastery: {0:N0}	Mastery=熟練度#Addon:10681:0	目前熟練度：{0:N0}	
-4ac08f2c16	ICE/Ui/MainUi/ModeSelect_Modes/Cosmic_Agenda.cs	628	translate	P1	No Mastery info can be loaded	Mastery=熟練度#Addon:10681:0	無法載入熟練度資訊	
-a00d41c4ab	ICE/Ui/MainUi/ModeSelect_Modes/Cosmic_Agenda.cs	636	internal-id	-				
-2ec8e05a91	ICE/Ui/MainUi/ModeSelect_Modes/Cosmic_Agenda.cs	647	preserve	-	{0}			
-f417c7cf54	ICE/Ui/MainUi/ModeSelect_Modes/Cosmic_Agenda.cs	673	translate	P1	Hey! You seem to not have any standardard missions enabled on the planet/moon you're currently on.\n		嘿！你所在的星球／月球上似乎沒有啟用任何基礎任務。\n	
-03d20604aa	ICE/Ui/MainUi/ModeSelect_Modes/Cosmic_Agenda.cs	674	translate	P1	Please make sure to do so for this job if you don't want it to stall out when there is no timed/weather missions.\n		如果不想在沒有時間限定／天氣限定任務時卡住，請為此職業啟用。\n	
-8d947a9ab3	ICE/Ui/MainUi/ModeSelect_Modes/Cosmic_Agenda.cs	675	translate	P1	Currently enabled on {0}: {1}		目前在 {0} 啟用的數量：{1}	
-d11eac5efc	ICE/Ui/MainUi/ModeSelect_Modes/Cosmic_Agenda.cs	775	translate	P1	Current: {0:N0}		目前：{0:N0}	
-7abe0f0af0	ICE/Ui/MainUi/ModeSelect_Modes/Cosmic_Agenda.cs	776	translate	P1	Goal: {0:N0}		目標：{0:N0}	
+03daeea648	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	188	preserve	-	I			
+a9f358b106	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	188	preserve	-	II	II=貳型#Addon:4373:0;II=II#Addon:13035:0		
+faecfa5363	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	188	preserve	-	III	III=參型#Addon:4374:0;III=III#Addon:13036:0		
+e0ef72efb6	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	188	preserve	-	IV	IV=肆型#Addon:4375:0		
+08c970c438	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	188	preserve	-	V			
+3783439e71	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	188	preserve	-	VI			
+43f295ca74	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	188	preserve	-	VII			
+58ed102631	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	188	preserve	-	?			
+e1cd0dc128	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	189	translate	P1	Exp {0}		經驗值 {0}	
+7556c4f490	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	206	translate	P1	Enabled		已啟用	
+083d12900a	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	207	translate	P1	Name		名稱	
+98ede18fd7	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	208	translate	P1	ID	ID=編號#Addon:1897:0	編號	
+42bcf5863f	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	209	translate	P1	Jobs		職業	
+c7fee205b7	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	210	translate	P1	Rank		階級	
+f1308b0b68	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	211	translate	P1	Status		狀態	
+0dce94ff38	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	212	translate	P1	Goal		目標	
+2fd6d1693c	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	213	translate	P1	Profile	profile=設定檔#glossary	設定檔	
+d65128ec84	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	214	translate	P1	Notes		備註	
+3402886826	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	216	preserve	-	CompletionTable			
+5136670e1e	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	240	internal-id	-	xxx			
+d9c1ee8653	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	249	translate	P1	Enabled		已啟用	
+11488c517a	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	249	translate	P1	Disabled		已停用	
+f236becac7	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	278	internal-id	-	##EnableMission			
+c28ac655f2	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	320	translate	P1	This mission is currently missing stuff to allow it to work. It might be planet locked, or could be just needs mapped out\n		此任務目前缺少能讓它運作的內容。可能是星球限定，或只是還需要標記路線\n	
+a35eaf09ed	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	321	translate	P1	I'll get to it when my world gets to it o/	!World=全 World#Addon:1292:0;!World=world#Addon:1570:0;!World=全世界#Addon:1571:0;!World=界內招募#Addon:10891:0;!World=World內招募#Addon:10917:0;!World=World#Addon:13634:0;!World=World名#Addon:15833:0	等我的世界輪到它的時候我就會處理 o/	
+063ede3128	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	334	translate	P1	This mission doesn't have a fishing preset yet, this is your warning for this.		此任務還沒有釣魚預設，這是給你的警告。	
+50f2148717	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	340	preserve	-	Warning_Collectable			
+58f6eb54d1	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	347	translate	P1	HEY! YOU DON'T HAVE COLLECTABLES UNLOCKED. YOU CAN'T DO THESE MISSIONS		嘿！你還沒解鎖收藏品。你無法進行這些任務	
+1e917e6c8c	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	348	translate	P1	"Go to Idyllshire and accept the quest ""Inscrutable Taste"""		請前往田園郡接取任務「一流工匠的新工作」	
+173e3174a0	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	356	preserve	-	Warning_Reduction			
+589ab8f542	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	363	translate	P1	HEY! YOU DON'T HAVE REDUCABLES UNLOCKED. YOU CAN'T DO THESE MISSIONS		嘿！你還沒解鎖精選。你無法進行這些任務	
+36f845a26b	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	364	translate	P1	"Go to Mor Dhona and accept the quest ""No Longer a Collectable"""	Mor Dhona=Mor Dhona#Addon:1588:0;Mor Dhona=摩杜納#PlaceName:26:0;No Longer a Collectable=生命、精選，另一個答案#Quest:67633:0	請前往摩杜納接取任務「生命、精選，另一個答案」	
+41e10da0be	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	373	log	-	Testing... if this fires off multiple times			
+8c07f8a83a	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	373	log	-	DEBUG TEST			
+880b799a5a	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	376	log	-	Collasped condition: {0}	Condition=狀態#Addon:215:0;Condition=耐久度#Addon:498:0;Condition=條件#Addon:3625:0		
+a18e2732bd	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	381	internal-id	-	Flag_{0}			
+09c7d92337	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	389	translate	P1	X: {0:N0}, Z: {1:N0}		X: {0:N0}, Z: {1:N0}	
+4cbcebf295	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	396	internal-id	-	CriticalFlag_{0}			
+16f6b7348a	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	398	translate	P1	Red Alert: {0}	RED ALERT=EMERGENCY#Addon:16799:0;RED ALERT=緊急任務#Addon:16815:0	緊急任務：{0}	
+bf8a6fea42	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	404	translate	P1	Critical Route: {0}	!CRITICAL=完美#Addon:11249:0	緊急任務路線：{0}	
+f5abce12cd	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	406	translate	P1	Map Cordinates: {0} | {1}	Map=地圖#Addon:467:0;Map=伽馬修正#Addon:4039:0;Map=航海圖#Addon:7018:0;Map=打開地圖#Addon:16932:0	地圖座標：{0} | {1}	
+60d3c33271	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	408	translate	P1	World Position: {0:N2} | {1:N2} | {2:N2}	!World=全 World#Addon:1292:0;!World=world#Addon:1570:0;!World=全世界#Addon:1571:0;!World=界內招募#Addon:10891:0;!World=World內招募#Addon:10917:0;!World=World#Addon:13634:0;!World=World名#Addon:15833:0	世界座標：{0:N2} | {1:N2} | {2:N2}	
+cf61704870	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	418	internal-id	-	xxx			
+03518624f4	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	430	preserve	-	{0}			
+cad200a74e	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	438	translate	P1	Not Completed		未完成	
+9035213fa7	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	438	translate	P1	Completed		已完成	
+4ff3d57161	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	438	translate	P1	Gold		金星	
+26c9a42832	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	441	internal-id	-	xxx			
+b1ec2e2b5f	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	456	internal-id	-	ui/uld/WKSMission_hr1.tex			
+0f954ee49a	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	493	internal-id	-	xxx			
+4aef8c9a51	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	500	preserve	-	{0}			
+7eacb4fed9	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	510	internal-id	-	xxx			
+5f6b6cafd1	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	517	preserve	-	{0}			
+dba1bdda44	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	527	internal-id	-	xxx			
+95e685ed25	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	534	preserve	-	{0}			
+9715dba5fe	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	544	internal-id	-	xxx			
+05ad8d6f5e	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	551	preserve	-	{0}			
+5983ffdf8b	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	560	translate	P1	Has Tokens		有代幣	
+c3dfc54c9c	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	560	translate	P1	No Tokens		無代幣	
+73b204c629	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	563	internal-id	-	xxx			
+5b5d860f1d	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	569	preserve	-	{0}			
+5127152a85	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	583	preserve	-	I			
+4e532da416	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	583	preserve	-	II	II=貳型#Addon:4373:0;II=II#Addon:13035:0		
+2f12b8ee5e	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	583	preserve	-	III	III=參型#Addon:4374:0;III=III#Addon:13036:0		
+6ae562e895	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	583	preserve	-	IV	IV=肆型#Addon:4375:0		
+53c27529a6	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	583	preserve	-	V			
+29289bade3	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	583	preserve	-	VI			
+67e0923e41	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	583	preserve	-	VII			
+4d116fc189	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	599	preserve	-	I			
+87155157d5	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	600	preserve	-	II	II=貳型#Addon:4373:0;II=II#Addon:13035:0		
+546c62bb1a	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	601	preserve	-	III	III=參型#Addon:4374:0;III=III#Addon:13036:0		
+b45ac597d6	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	602	preserve	-	IV	IV=肆型#Addon:4375:0		
+b0f396e123	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	603	preserve	-	V			
+e2239f819e	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	604	preserve	-	VI			
+ba594864c9	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	605	preserve	-	VII			
+c17f1dcf3b	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	606	preserve	-	?			
+840d296bae	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	618	preserve	-	-			
+99930f0a76	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	626	preserve	-	{0}:{1}			
+913232ec79	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	650	preserve	-	I			
+ef5c395060	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	651	preserve	-	II	II=貳型#Addon:4373:0;II=II#Addon:13035:0		
+0607596c09	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	652	preserve	-	III	III=參型#Addon:4374:0;III=III#Addon:13036:0		
+cdb4c6c67b	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	653	preserve	-	IV	IV=肆型#Addon:4375:0		
+3ec8cd094f	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	654	preserve	-	V			
+f43447a80c	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	655	preserve	-	VI			
+247d5b9d40	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	656	preserve	-	VII			
+f66e53cf82	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	657	preserve	-	?			
+6f7175e6e7	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	665	preserve	-	{0}:{1}			
+4a959784e1	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	693	preserve	-	I			
+99783245d5	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	693	preserve	-	II	II=貳型#Addon:4373:0;II=II#Addon:13035:0		
+9fcbad2bcc	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	693	preserve	-	III	III=參型#Addon:4374:0;III=III#Addon:13036:0		
+2a728629af	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	693	preserve	-	IV	IV=肆型#Addon:4375:0		
+3961172dfb	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	693	preserve	-	V			
+9bbcdf505b	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	693	preserve	-	VI			
+0233e5346c	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	693	preserve	-	VII			
+2218cefb65	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	696	internal-id	-	xxx			
+edcc26af23	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	710	preserve	-	-			
+2d02cacd84	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	726	preserve	-	{0}			
+99e369c77d	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	734	preserve	-	{0}			
+0056174b29	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	753	translate	P1	Red Alert	RED ALERT=EMERGENCY#Addon:16799:0;RED ALERT=緊急任務#Addon:16815:0	緊急任務	
+425a467b3f	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	753	translate	P1	Sequence		連續任務	
+87c4c42bbf	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	753	translate	P1	Weather	Weather=天氣#Addon:8555:0	天氣限定	
+004fe5f705	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	753	translate	P1	Timed		時間限定	
+4e611c2d6e	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	753	translate	P1	A Rank		A階	
+1a12304c11	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	753	translate	P1	B Rank		B階	
+88a09b8029	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	753	translate	P1	C Rank		C階	
+d78043d9ac	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	753	translate	P1	D Rank		D階	
+e5a795fd3b	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	753	translate	P1	Master	!Master=公會長#Addon:2622:0;!Master=管理員#Addon:2811:0;!Master=會長#Addon:12952:0	大師	
+81d54ef6a2	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	755	internal-id	-	XX			
+b767086933	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	782	preserve	-	ICE.Resources.Red_Alert.png			
+da289dbcc5	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	799	translate	P1	Time Slot		時段	
+97a44a55a6	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	800	preserve	-	{0:D2}:00 - {1:D2}:00			
+9891ccb911	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	809	translate	P1	Sequence Missions		連續任務	
+c97d9470d3	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	813	translate	P1	Previous Missions		前置任務	
+f8dbaf81d9	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	816	preserve	-	[{0}] {1}			
+75bcee35b3	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	822	translate	P1	Next Missions		後續任務	
+cb9ea39a52	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	825	preserve	-	[{0}] {1}			
+dd6a37bfff	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	836	preserve	-	M			
+09accfb3dc	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	837	preserve	-	A			
+af39f15c4c	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	838	preserve	-	B			
+0db071c522	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	839	preserve	-	C			
+21c56e7a11	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	840	preserve	-	D			
+336ee92b33	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	841	preserve	-	???			
+59be1813b7	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	872	internal-id	-	xxx			
+777bcf3863	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	890	translate	P1	Gold Sequence		金星連續任務	
+0c9d375496	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	891	translate	P1	Master	!Master=公會長#Addon:2622:0;!Master=管理員#Addon:2811:0;!Master=會長#Addon:12952:0	大師	
+35491c6171	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	896	preserve	-	{0:N2}			
+74c7fa47d2	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	907	preserve	-	{0:N2}			
+5268f1cc53	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	932	preserve	-	{0}			
+9b396aeb8b	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	940	translate	P1	Click button to view external details		點擊按鈕檢視外部詳情	
+850b36208d	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	942	translate	P1	[Average] Rewards per minute	Rewards=報酬#Addon:11429:0;Rewards=獎勵#Addon:15887:0	[平均] 每分鐘報酬	
+0393b35f21	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	945	translate	P1	Total Completions: {0:N0}/{1:N0}		總完成次數：{0:N0}/{1:N0}	
+268d49b127	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	947	internal-id	-	Score Info Table_{0}			
+38ab56b296	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	949	translate	P1	Kind		種類	
+4c0451a50e	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	950	translate	P1	Score		分數	
+39aa8dbd21	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	951	translate	P1	Credits	!Credits=戰績#Addon:3465:0	信用點數	
+91bb1e3117	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	952	translate	P1	Planetary		星球	
+0bcdb9f4f3	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	953	translate	P1	Tokens		代幣	
+1314a2572b	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	966	preserve	-	{0} [{1:N0}]			
+c567dc333e	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	969	preserve	-	{0:N2}			
+510ad8d976	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	972	preserve	-	{0:N2}			
+c963140725	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	975	preserve	-	{0:N2}			
+164c581184	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	978	preserve	-	{0:N2}			
+0002d9a803	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	978	preserve	-	-			
+5662a3f95e	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	989	preserve	-	-			
+48bfaab1f2	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1000	translate	P1	Gold		金星	
+2bdcbad4c6	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1000	translate	P1	Silver		銀星	
+78ad9f8330	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1000	translate	P1	Bronze	!Bronze=青銅#Addon:14894:0	銅星	
+e8c3850036	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1034	translate	P1	Auto		自動	
+cc59d385a3	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1038	internal-id	-	Master Settings: Popup	!Master=公會長#Addon:2622:0;!Master=管理員#Addon:2811:0;!Master=會長#Addon:12952:0		
+55229bb11d	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1040	internal-id	-	Mission_{0}			
+cb4dbcdcc3	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1041	translate	P1	Master Settings	!Master=公會長#Addon:2622:0;!Master=管理員#Addon:2811:0;!Master=會長#Addon:12952:0	大師設定	
+f24e3fddbb	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1047	preserve	-	[{0}] - {1}			
+00b374d997	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1058	translate	P1	Timed Turnin		時間到遞交	
+bdc5aeeae5	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1065	translate	P1	Will turnin once the timer runs out\n		會在計時器歸零時遞交\n	
+4340926c3f	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1066	translate	P1	Currently there isn't a way to stop artisan from crafting, it's been requested\n		目前還沒辦法讓 Artisan 停止製作，已經提出需求了\n	
+2de1204b17	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1067	translate	P1	Please give it time		請給它一點時間	
+4d7047d226	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1071	translate	P1	Score Goal		評價目標	
+1da0a26292	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1078	translate	P1	Will turnin when 1 of the 2 things are met:\n		會在以下 2 個條件達成其一時遞交：\n	
+021a8e6b85	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1079	translate	P1	1: Score that you personally have set has been met\n		1：達到你自己設定的評價\n	
+63d1d1c6be	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1080	translate	P1	2: Timer has ran out\n		2：計時器已歸零\n	
+b1cbc01d86	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1081	translate	P1	You can set your score with this mode yourself, due to not knowing the scoring break points\n		由於還不知道評價的門檻，你可以自行在此模式設定評價\n	
+4c757a3707	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1082	translate	P1	Yet		目前是這樣	
+0d3159b4cd	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1087	translate	P1	Score Goal		評價目標	
+8ed87a16b1	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1096	translate	P1	After X Crafts		製作 X 次後	
+3945b7b2c9	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1103	translate	P1	Will turn in after X amount of crafts have been completed\n	turn in=遞交#glossary	會在完成 X 次製作後遞交\n	
+ca50d37186	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1104	translate	P1	Good if you're goal is to just craft a certain amount and not worry bout score\n	!Good=高品質#Addon:227:0;!Good=不錯#Addon:11251:0	適合只想製作一定數量、不在意評價的情況\n	
+a8da2de462	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1105	translate	P1	DO NOT. SET THIS TO SOME REDICULOUS AMOUNT AND ASK WHY IT DOESN'T WORK		不要。把這個設成誇張的數量，然後再來問為什麼不能用	
+4e7db8ac58	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1110	internal-id	-				
+015db0ab2f	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1118	translate	P1	Quick Turnin		快速遞交	
+beed1f506c	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1125	translate	P1	Will turnin the mission as soon as it can\n		會盡快遞交任務\n	
+0ad510a797	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1126	translate	P1	Very useful for quick score farming, mount tokens.\n		非常適合快速刷分數、坐騎代幣。\n	
+aa7bac8312	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1127	translate	P1	For BTN/MIN, this will gather the non-collectable item		對園藝師／採掘師而言，這會採集非收藏品的物品	
+3fce684ae5	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1143	internal-id	-	Mission_{0}			
+57e8b33c80	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1154	internal-id	-				
+9d1e8089ff	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1163	internal-id	-				
+d5f88954c4	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1173	internal-id	-				
+b88aea9d66	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1195	preserve	-	X			
+8a082ae0fa	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1226	internal-id	-	XX			
+16a31f8700	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1242	internal-id	-				
+1adeddd449	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1312	internal-id	-	Mission: {0}			
+af259d03f4	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1324	translate	P1	Crafter Recipies	!Crafter=能工巧匠#Addon:1294:0	製作配方	
+aa092da94a	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1324	internal-id	-	{0}_{1}_Craft			
+5e9812e526	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1326	internal-id	-	Craft Settings: Recipies			
+0ce5306b61	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1329	internal-id	-	Craft Settings: Recipies			
+ba1b35d78e	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1331	preserve	-	{0}			
+c6fc24791e	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1333	translate	P1	Mission: {0}		任務：{0}	
+296c3e4848	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1353	preserve	-	???			
+42b898fc80	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1361	translate	P1	Gather Profile	profile=設定檔#glossary	採集設定檔	
+a75669da7c	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1361	internal-id	-	{0}_{1}_BTN/MIN			
+49e34cae7a	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1363	internal-id	-	Select Gather Profile			
+bace1b230a	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1367	translate	P1	Select gathering profile	profile=設定檔#glossary	選擇採集設定檔	
+90f4f4c609	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1369	internal-id	-	Select Gather Profile			
+108b0adfa3	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1371	translate	P1	Mission: [{0}] {1}		任務：[{0}] {1}	
+89274ceba2	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1372	translate	P1	Currently Selected: {0}		目前選擇：{0}	
+0830246b68	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1379	internal-id	-	{0}_{1}			
+382014e73e	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1394	translate	P1	Collectable / Auto	Collectable=收藏品#Addon:1055:0;Collectable=可採集為收藏品#Addon:3827:0	收藏品／自動	
+239320864e	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1394	preserve	-	{0}_{1}			
+5178eae050	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1404	translate	P1	Fishing Profile	Fishing=釣魚考察#Addon:2342:0;Fishing=釣魚#ContentType:34:0;profile=設定檔#glossary	釣魚設定檔	
+894209b761	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1404	internal-id	-	{0}_{1}_FSH			
+3c33ee6d26	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1406	internal-id	-	Select Fishing Profile			
+86759c7178	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1408	internal-id	-	Select Fishing Profile			
+670dc5eb4a	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1410	translate	P1	Fishing profile: {0}	Fishing=釣魚考察#Addon:2342:0;Fishing=釣魚#ContentType:34:0;profile=設定檔#glossary	釣魚設定檔：{0}	
+e488828883	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1413	translate	P1	Use Built In Preset	Preset=預設#Addon:14686:0;Preset=預設樣式#Addon:15020:0	使用內建預設	
+bfad74f3b0	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1418	translate	P1	Having this enabled means it will use the default preset that is included with the plugin for autohook. \n	plugin=插件#glossary	啟用後會使用插件為 AutoHook 內建的預設。\n	
+306c925d5c	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1419	translate	P1	If you would like to use one that you already have in autohook, you can un-checkmark this and type the name of it below		如果想用你在 AutoHook 裡已有的預設，可以取消勾選，並在下方輸入它的名稱	
+91906abade	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1424	translate	P1	Preset Name	Preset=預設#Addon:14686:0;Preset=預設樣式#Addon:15020:0	預設名稱	
+392627f010	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1429	translate	P1	Try and apply above profile	profile=設定檔#glossary	嘗試套用上方設定檔	
+2df406cf93	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1435	translate	P1	Allows testing to make sure that you have the preset name\n		用來測試你的預設名稱\n	
+39acbaa02f	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1436	translate	P1	typed in correctly. This is *case* specific so		是否輸入正確。這會區分*大小寫*，所以	
+a8e2006afc	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1439	translate	P1	Clear Profile	profile=設定檔#glossary	清除設定檔	
+adb7c4fddf	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1458	translate	P1	Best Score Per Minute		每分鐘最高分數	
+5712eb6b6f	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1458	translate	P1	Sequence		連續任務	
+03fa9dbaed	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1458	translate	P1	Needs Unlocked		需要解鎖	
+f08854d274	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1458	translate	P1	No Notes		無備註	
+648441e760	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1461	internal-id	-	xxx			
+da0e5b68f9	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1477	translate	P1	Average SPM: {0:N2}		平均 SPM：{0:N2}	
+ea8dd504fa	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1478	preserve	-	{0}			
+634fdf0cbc	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1493	translate	P1	Next Sequence:		下一個連續任務：	
+2d23a5657c	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1497	preserve	-	[{0}] {1}			
+e66895cb68	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1502	translate	P1	Previous Sequence:		上一個連續任務：	
+6fcacafa32	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1506	preserve	-	[{0}] {1}			
+9f8b8ec399	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1518	internal-id	-	ui/uld/WKSMission_hr1.tex			
+c32146955d	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1530	translate	P1	The following missions are required to have gold before you can do this one		必須先以金星完成下列任務才能進行此任務	
+e2b85f2aa3	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1535	preserve	-	[{0}] - {1}			
+46192cf742	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1572	internal-id	-	xxx			
+dcb1d7a6c9	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1607	internal-id	-	##EnableMission			
+914f3616e8	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1637	translate	P1	Jobs		職業	
+7d6a3d19f2	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1679	translate	P1	Type		類型	
+7b43895054	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1695	preserve	-	ICE.Resources.Red_Alert.png			
+5e58531c56	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1712	translate	P1	Time Slot		時段	
+06ed115388	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1713	preserve	-	{0:D2}:00 - {1:D2}:00			
+34bbf2ccc5	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1722	translate	P1	Sequence Missions		連續任務	
+04b86ef505	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1726	translate	P1	Previous Missions		前置任務	
+79b4b7d151	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1729	preserve	-	[{0}] {1}			
+2be5c27bff	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1735	translate	P1	Next Missions		後續任務	
+c5eab067e8	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1738	preserve	-	[{0}] {1}			
+fc8ff9645e	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1749	preserve	-	M			
+9fc2f2d3ea	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1750	preserve	-	A			
+c0b7288dbe	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1751	preserve	-	B			
+19aa52c463	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1752	preserve	-	C			
+ffe2b1509e	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1753	preserve	-	D			
+44c884de09	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1754	preserve	-	???			
+cd4ae9c42b	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1770	translate	P1	ID	ID=編號#Addon:1897:0	編號	
+c2dd289b6e	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1771	preserve	-	9999			
+755e3f2e78	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1778	preserve	-	{0}			
+c395293e0d	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1789	translate	P1	Completed		已完成	
+f7089e5b3a	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1804	internal-id	-	ui/uld/WKSMission_hr1.tex			
+4952e4dde7	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1862	translate	P1	Auto		自動	
+b7f3c88c6b	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1866	internal-id	-	Master Settings: Popup	!Master=公會長#Addon:2622:0;!Master=管理員#Addon:2811:0;!Master=會長#Addon:12952:0		
+71222f76a5	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1868	internal-id	-	Mission_{0}			
+7c3ee1ccf8	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1869	translate	P1	Master Settings	!Master=公會長#Addon:2622:0;!Master=管理員#Addon:2811:0;!Master=會長#Addon:12952:0	大師設定	
+ba0139a9fd	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1875	preserve	-	[{0}] - {1}			
+36e83e3a3a	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1886	translate	P1	Timed Turnin		時間到遞交	
+158d50da5c	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1893	translate	P1	Will turnin once the timer runs out\n		會在計時器歸零時遞交\n	
+b5a243515a	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1894	translate	P1	Currently there isn't a way to stop artisan from crafting, it's been requested\n		目前還沒辦法讓 Artisan 停止製作，已經提出需求了\n	
+8da9a205e8	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1895	translate	P1	Please give it time		請給它一點時間	
+a7260798d7	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1899	translate	P1	Score Goal		評價目標	
+ace318f797	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1906	translate	P1	Will turnin when 1 of the 2 things are met:\n		會在以下 2 個條件達成其一時遞交：\n	
+4102b4d759	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1907	translate	P1	1: Score that you personally have set has been met\n		1：達到你自己設定的評價\n	
+13cd66391a	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1908	translate	P1	2: Timer has ran out\n		2：計時器已歸零\n	
+d20fd6c056	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1909	translate	P1	You can set your score with this mode yourself, due to not knowing the scoring break points\n		由於還不知道評價的門檻，你可以自行在此模式設定評價\n	
+577678c4eb	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1910	translate	P1	Yet		目前是這樣	
+9083e45c6d	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1915	translate	P1	Score Goal		評價目標	
+814c11c818	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1924	translate	P1	After X Crafts		製作 X 次後	
+fa7b04f9be	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1931	translate	P1	Will turn in after X amount of crafts have been completed\n	turn in=遞交#glossary	會在完成 X 次製作後遞交\n	
+5f96946c58	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1932	translate	P1	Good if you're goal is to just craft a certain amount and not worry bout score\n	!Good=高品質#Addon:227:0;!Good=不錯#Addon:11251:0	適合只想製作一定數量、不在意評價的情況\n	
+ab48d8471d	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1933	translate	P1	DO NOT. SET THIS TO SOME REDICULOUS AMOUNT AND ASK WHY IT DOESN'T WORK		不要。把這個設成誇張的數量，然後再來問為什麼不能用	
+65c20a4beb	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1938	internal-id	-				
+37b460d5e7	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1946	translate	P1	Quick Turnin		快速遞交	
+7c3be88ea2	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1953	translate	P1	Will turnin the mission as soon as it can\n		會盡快遞交任務\n	
+d60dd459bd	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1954	translate	P1	Very useful for quick score farming, mount tokens.\n		非常適合快速刷分數、坐騎代幣。\n	
+54df9b80e0	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1955	translate	P1	For BTN/MIN, this will gather the non-collectable item		對園藝師／採掘師而言，這會採集非收藏品的物品	
+6d378ab17b	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1971	internal-id	-	Mission_{0}			
+ed8e096c8b	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1982	internal-id	-				
+99724b5495	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	1991	internal-id	-				
+281796d8b6	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	2001	internal-id	-				
+cac3b5177c	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	2029	internal-id	-	Mission: {0}			
+404d210261	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	2041	translate	P1	Crafter Recipies	!Crafter=能工巧匠#Addon:1294:0	製作配方	
+d41865d510	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	2041	preserve	-	{0}_{1}			
+9cd8b5bda3	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	2043	internal-id	-	Craft Settings: Recipies			
+991dc9503b	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	2046	internal-id	-	Craft Settings: Recipies			
+eb02e217e0	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	2048	preserve	-	{0}			
+ccd04959a8	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	2050	translate	P1	Mission: {0}		任務：{0}	
+a6c2882d09	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	2070	preserve	-	???			
+67975f2b27	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	2078	translate	P1	Gather Profile	profile=設定檔#glossary	採集設定檔	
+3c32d6e061	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	2078	preserve	-	{0}_{1}			
+e6999bdd65	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	2080	internal-id	-	Select Gather Profile			
+4e039290a5	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	2084	translate	P1	Select gathering profile	profile=設定檔#glossary	選擇採集設定檔	
+5c370872da	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	2086	internal-id	-	Select Gather Profile			
+d637742539	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	2088	translate	P1	Mission: [{0}] {1}		任務：[{0}] {1}	
+066ab113df	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	2089	translate	P1	Currently Selected: {0}		目前選擇：{0}	
+6033f655ac	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	2096	internal-id	-	{0}_{1}			
+32a06a8bfe	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	2111	translate	P1	Collectable / Auto	Collectable=收藏品#Addon:1055:0;Collectable=可採集為收藏品#Addon:3827:0	收藏品／自動	
+ec123ec293	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	2111	preserve	-	{0}_{1}			
+449a5818f0	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	2121	translate	P1	Fishing Profile	Fishing=釣魚考察#Addon:2342:0;Fishing=釣魚#ContentType:34:0;profile=設定檔#glossary	釣魚設定檔	
+7856cc76dc	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	2121	preserve	-	{0}_{1}			
+8d636c0b30	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	2123	internal-id	-	Select Fishing Profile			
+07d3854b18	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	2125	internal-id	-	Select Fishing Profile			
+a2e753700b	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	2127	translate	P1	Fishing profile: {0}	Fishing=釣魚考察#Addon:2342:0;Fishing=釣魚#ContentType:34:0;profile=設定檔#glossary	釣魚設定檔：{0}	
+9f6305f17f	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	2130	translate	P1	Use Built In Preset	Preset=預設#Addon:14686:0;Preset=預設樣式#Addon:15020:0	使用內建預設	
+807b30bc26	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	2135	translate	P1	Having this enabled means it will use the default preset that is included with the plugin for autohook. \n	plugin=插件#glossary	啟用後會使用插件為 AutoHook 內建的預設。\n	
+f652de0226	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	2136	translate	P1	If you would like to use one that you already have in autohook, you can un-checkmark this and type the name of it below		如果想用你在 AutoHook 裡已有的預設，可以取消勾選，並在下方輸入它的名稱	
+11fb2f8358	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	2141	translate	P1	Preset Name	Preset=預設#Addon:14686:0;Preset=預設樣式#Addon:15020:0	預設名稱	
+6eb37b29b6	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	2146	translate	P1	Try and apply above profile	profile=設定檔#glossary	嘗試套用上方設定檔	
+05dcf0fb9d	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	2152	translate	P1	Allows testing to make sure that you have the preset name\n		用來測試你的預設名稱\n	
+d2f8b81802	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	2153	translate	P1	typed in correctly. This is *case* specific so		是否輸入正確。這會區分*大小寫*，所以	
+b83d7e32a0	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	2156	translate	P1	Clear Profile	profile=設定檔#glossary	清除設定檔	
+6c4f194d27	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	2176	internal-id	-	xxx			
+a9bed18d0e	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	2192	translate	P1	Average SPM: {0:N2}		平均 SPM：{0:N2}	
+c524d50683	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	2193	preserve	-	{0}			
+08c49904af	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	2208	translate	P1	Next Sequence:		下一個連續任務：	
+82228be003	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	2212	preserve	-	[{0}] {1}			
+410d6a7a2c	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	2217	translate	P1	Previous Sequence:		上一個連續任務：	
+8c44518ecb	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	2221	preserve	-	[{0}] {1}			
+cf43f91d57	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	2233	internal-id	-	ui/uld/WKSMission_hr1.tex			
+c3276dbed2	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	2245	translate	P1	The following missions are required to have gold before you can do this one		必須先以金星完成下列任務才能進行此任務	
+35d9bdc552	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	2250	preserve	-	[{0}] - {1}			
+9f1e578e72	ICE/Ui/MainUi/ModeSelect_Modes/Cosmic_Agenda.cs	41	preserve	-				
+b7babe04b3	ICE/Ui/MainUi/ModeSelect_Modes/Cosmic_Agenda.cs	42	preserve	-				
+10b6c50efd	ICE/Ui/MainUi/ModeSelect_Modes/Cosmic_Agenda.cs	43	preserve	-				
+ed7be43c38	ICE/Ui/MainUi/ModeSelect_Modes/Cosmic_Agenda.cs	47	internal-id	-	Agenda Mode: Tabs			
+72479c2032	ICE/Ui/MainUi/ModeSelect_Modes/Cosmic_Agenda.cs	49	translate	P1	Current Agenda		目前的 Agenda	
+72cc12efd3	ICE/Ui/MainUi/ModeSelect_Modes/Cosmic_Agenda.cs	67	preserve	-	Standard			
+8ed9988ac3	ICE/Ui/MainUi/ModeSelect_Modes/Cosmic_Agenda.cs	70	preserve	-	Relic Grind			
+f6682cd53c	ICE/Ui/MainUi/ModeSelect_Modes/Cosmic_Agenda.cs	75	preserve	-	Leveling Grind			
+8a2636e3d4	ICE/Ui/MainUi/ModeSelect_Modes/Cosmic_Agenda.cs	80	preserve	-	Gold Completion Grind			
+7ad9c2e10e	ICE/Ui/MainUi/ModeSelect_Modes/Cosmic_Agenda.cs	85	preserve	-	Cosmic Agenda			
+972681a711	ICE/Ui/MainUi/ModeSelect_Modes/Cosmic_Agenda.cs	89	translate	P1	{0} Mode		{0} 模式	
+4051232d13	ICE/Ui/MainUi/ModeSelect_Modes/Cosmic_Agenda.cs	99	translate	P1	Mode Selection		模式選擇	
+d2534c23f3	ICE/Ui/MainUi/ModeSelect_Modes/Cosmic_Agenda.cs	101	internal-id	-	Mode Select | Select Mode Window			
+72142ff657	ICE/Ui/MainUi/ModeSelect_Modes/Cosmic_Agenda.cs	103	internal-id	-	Mode Select | Select Mode Window			
+af0d9334b4	ICE/Ui/MainUi/ModeSelect_Modes/Cosmic_Agenda.cs	119	internal-id	-				
+b64a8cce12	ICE/Ui/MainUi/ModeSelect_Modes/Cosmic_Agenda.cs	121	internal-id	-	JobSelectionTable			
+1be7c31537	ICE/Ui/MainUi/ModeSelect_Modes/Cosmic_Agenda.cs	125	translate	P1	Icon		圖示	
+c58b36f342	ICE/Ui/MainUi/ModeSelect_Modes/Cosmic_Agenda.cs	126	translate	P1	Name		名稱	
+0294d3ea71	ICE/Ui/MainUi/ModeSelect_Modes/Cosmic_Agenda.cs	144	preserve	-	{0}			
+8e6d6c0b61	ICE/Ui/MainUi/ModeSelect_Modes/Cosmic_Agenda.cs	164	internal-id	-				
+fc159721bd	ICE/Ui/MainUi/ModeSelect_Modes/Cosmic_Agenda.cs	174	preserve	-	{0}			
+4157e368e7	ICE/Ui/MainUi/ModeSelect_Modes/Cosmic_Agenda.cs	191	translate	P1	Add to Cosmic Agenda		加入 Cosmic Agenda	
+6c499b3121	ICE/Ui/MainUi/ModeSelect_Modes/Cosmic_Agenda.cs	220	translate	P1	Save to Favorites	Favorites=常用列表#Addon:1166:0;Favorites=常用配方#Addon:1406:0;Favorites=顯示我的最愛#Addon:2080:0;Favorites=我的最愛#Addon:2081:0;Favorites=常用技能#Addon:13417:0	儲存至我的最愛	
+4302ae05bd	ICE/Ui/MainUi/ModeSelect_Modes/Cosmic_Agenda.cs	222	internal-id	-	Agenda Info: Profile Save			
+d3c4b78d28	ICE/Ui/MainUi/ModeSelect_Modes/Cosmic_Agenda.cs	225	internal-id	-	Agenda Info: Profile Save			
+dc75cde5bd	ICE/Ui/MainUi/ModeSelect_Modes/Cosmic_Agenda.cs	227	translate	P1	Name		名稱	
+7cf6237fb0	ICE/Ui/MainUi/ModeSelect_Modes/Cosmic_Agenda.cs	228	translate	P1	Description		說明	
+5e3bd776d5	ICE/Ui/MainUi/ModeSelect_Modes/Cosmic_Agenda.cs	231	translate	P1	Save		儲存	
+d4c94b90d3	ICE/Ui/MainUi/ModeSelect_Modes/Cosmic_Agenda.cs	243	preserve	-				
+7e7c1fe806	ICE/Ui/MainUi/ModeSelect_Modes/Cosmic_Agenda.cs	244	preserve	-				
+ab0dd5ee53	ICE/Ui/MainUi/ModeSelect_Modes/Cosmic_Agenda.cs	257	translate	P1	Saved Agenda's		已儲存的 Agenda	
+d575d08c5d	ICE/Ui/MainUi/ModeSelect_Modes/Cosmic_Agenda.cs	262	translate	P1	Export to Clipboard		匯出至剪貼簿	
+eb5578eae6	ICE/Ui/MainUi/ModeSelect_Modes/Cosmic_Agenda.cs	271	internal-id	-				
+4902156f71	ICE/Ui/MainUi/ModeSelect_Modes/Cosmic_Agenda.cs	273	translate	P1	Import		匯入	
+bee07032ae	ICE/Ui/MainUi/ModeSelect_Modes/Cosmic_Agenda.cs	281	preserve	-				
+42c1786d4d	ICE/Ui/MainUi/ModeSelect_Modes/Cosmic_Agenda.cs	286	translate	P0	Invalid import string.		匯入字串無效。	
+5bcd4c6b40	ICE/Ui/MainUi/ModeSelect_Modes/Cosmic_Agenda.cs	297	internal-id	-	Agenda List Viewer			
+32f7fec64d	ICE/Ui/MainUi/ModeSelect_Modes/Cosmic_Agenda.cs	303	internal-id	-	{0}_{1}			
+49cddfd1cb	ICE/Ui/MainUi/ModeSelect_Modes/Cosmic_Agenda.cs	306	preserve	-	→ {0}			
+5ccb7aae82	ICE/Ui/MainUi/ModeSelect_Modes/Cosmic_Agenda.cs	306	preserve	-	{0}			
+8444de7ca8	ICE/Ui/MainUi/ModeSelect_Modes/Cosmic_Agenda.cs	319	internal-id	-	Agenda Viewer: Details			
+8d621df52c	ICE/Ui/MainUi/ModeSelect_Modes/Cosmic_Agenda.cs	322	translate	P1	Profile Name: {0}	profile=設定檔#glossary	設定檔名稱：{0}	
+1a825cdcec	ICE/Ui/MainUi/ModeSelect_Modes/Cosmic_Agenda.cs	323	translate	P1	Description: {0}		說明：{0}	
+3dce825fde	ICE/Ui/MainUi/ModeSelect_Modes/Cosmic_Agenda.cs	328	translate	P1	Apply to agenda		套用至 Agenda	
+c2c9a5b501	ICE/Ui/MainUi/ModeSelect_Modes/Cosmic_Agenda.cs	336	translate	P1	Hold shift to allow applying	Hold=按住#Addon:7793:0;Hold=保留#Addon:8136:0	按住 Shift 才能套用	
+fd8261a329	ICE/Ui/MainUi/ModeSelect_Modes/Cosmic_Agenda.cs	343	translate	P1	Delete Profile	profile=設定檔#glossary	刪除設定檔	
+7e3468780b	ICE/Ui/MainUi/ModeSelect_Modes/Cosmic_Agenda.cs	348	translate	P1	Hold Control to delete profile	Hold=按住#Addon:7793:0;Hold=保留#Addon:8136:0;!Control=加工精度#Addon:275:0;profile=設定檔#glossary	按住 Control 才能刪除設定檔	
+184a2f13ab	ICE/Ui/MainUi/ModeSelect_Modes/Cosmic_Agenda.cs	351	internal-id	-	Agenda Missions Table: Favorites Info			
+6fe199cc56	ICE/Ui/MainUi/ModeSelect_Modes/Cosmic_Agenda.cs	353	translate	P1	Job	!Job=特職技能#Addon:684:0;!Job=特職#Addon:804:0	職業	
+f493a8dbe2	ICE/Ui/MainUi/ModeSelect_Modes/Cosmic_Agenda.cs	354	translate	P1	Agenda		Agenda	
+31d7dafd4b	ICE/Ui/MainUi/ModeSelect_Modes/Cosmic_Agenda.cs	355	translate	P1	Run Until..		執行直到…	
+81784cd822	ICE/Ui/MainUi/ModeSelect_Modes/Cosmic_Agenda.cs	356	translate	P1	Mode Select		模式選擇	
+de399846e3	ICE/Ui/MainUi/ModeSelect_Modes/Cosmic_Agenda.cs	381	preserve	-	{0}			
+e7929ebfdf	ICE/Ui/MainUi/ModeSelect_Modes/Cosmic_Agenda.cs	382	preserve	-	{0}			
+104878e956	ICE/Ui/MainUi/ModeSelect_Modes/Cosmic_Agenda.cs	383	preserve	-	{0}			
+ec2f01283b	ICE/Ui/MainUi/ModeSelect_Modes/Cosmic_Agenda.cs	384	preserve	-	{0}			
+a1f5928314	ICE/Ui/MainUi/ModeSelect_Modes/Cosmic_Agenda.cs	385	preserve	-	{0}			
+160dc61621	ICE/Ui/MainUi/ModeSelect_Modes/Cosmic_Agenda.cs	386	preserve	-	{0}			
+7190df10ed	ICE/Ui/MainUi/ModeSelect_Modes/Cosmic_Agenda.cs	387	preserve	-	{0}			
+2a2f8289e9	ICE/Ui/MainUi/ModeSelect_Modes/Cosmic_Agenda.cs	388	preserve	-				
+73a00b5df3	ICE/Ui/MainUi/ModeSelect_Modes/Cosmic_Agenda.cs	393	preserve	-	{0}			
+3244d2abdc	ICE/Ui/MainUi/ModeSelect_Modes/Cosmic_Agenda.cs	410	translate	P1	You currently don't have any profiles saved! Please either make one and save, or import if you would like to populate this listing		你目前沒有任何已儲存的設定檔！請建立一個並儲存，或是匯入來填入此列表	
+ed59f2c7f9	ICE/Ui/MainUi/ModeSelect_Modes/Cosmic_Agenda.cs	424	preserve	-	Standard			
+3c65b5e50b	ICE/Ui/MainUi/ModeSelect_Modes/Cosmic_Agenda.cs	425	preserve	-	Relic Grind Mode			
+c5741e08f4	ICE/Ui/MainUi/ModeSelect_Modes/Cosmic_Agenda.cs	426	preserve	-	Leveling Mode			
+975a07a325	ICE/Ui/MainUi/ModeSelect_Modes/Cosmic_Agenda.cs	428	preserve	-	Gold Completion Mode			
+acb69daf7a	ICE/Ui/MainUi/ModeSelect_Modes/Cosmic_Agenda.cs	429	preserve	-	Cosmic Agenda Mode			
+15560ade1e	ICE/Ui/MainUi/ModeSelect_Modes/Cosmic_Agenda.cs	430	preserve	-	??? {0}			
+58126ffa8c	ICE/Ui/MainUi/ModeSelect_Modes/Cosmic_Agenda.cs	439	preserve	-	CosmicAgendaDragDrop			
+b8b62ba539	ICE/Ui/MainUi/ModeSelect_Modes/Cosmic_Agenda.cs	440	preserve	-	{0}_{1}_{2}			
+4d3e4f25f3	ICE/Ui/MainUi/ModeSelect_Modes/Cosmic_Agenda.cs	446	internal-id	-	Cosmic Agenda Table			
+7e17069e4a	ICE/Ui/MainUi/ModeSelect_Modes/Cosmic_Agenda.cs	450	internal-id	-				
+a5f57b795c	ICE/Ui/MainUi/ModeSelect_Modes/Cosmic_Agenda.cs	451	translate	P1	Job	!Job=特職技能#Addon:684:0;!Job=特職#Addon:804:0	職業	
+bb4d83fb39	ICE/Ui/MainUi/ModeSelect_Modes/Cosmic_Agenda.cs	452	translate	P1	Agenda		Agenda	
+3358fae167	ICE/Ui/MainUi/ModeSelect_Modes/Cosmic_Agenda.cs	453	translate	P1	Run Until..		執行直到…	
+30a292d35c	ICE/Ui/MainUi/ModeSelect_Modes/Cosmic_Agenda.cs	454	translate	P1	Mode Select		模式選擇	
+0201c0f6c8	ICE/Ui/MainUi/ModeSelect_Modes/Cosmic_Agenda.cs	455	translate	P1	Remove		移除	
+177c3e1cb5	ICE/Ui/MainUi/ModeSelect_Modes/Cosmic_Agenda.cs	456	translate	P1	Progress		進度	
+0d559421b0	ICE/Ui/MainUi/ModeSelect_Modes/Cosmic_Agenda.cs	482	internal-id	-	Job Selection			
+bbee3714cf	ICE/Ui/MainUi/ModeSelect_Modes/Cosmic_Agenda.cs	484	internal-id	-	Job Selection			
+b1c5330f54	ICE/Ui/MainUi/ModeSelect_Modes/Cosmic_Agenda.cs	486	internal-id	-	JobTable			
+5c62f940e8	ICE/Ui/MainUi/ModeSelect_Modes/Cosmic_Agenda.cs	488	translate	P1	Icon		圖示	
+4701db87a5	ICE/Ui/MainUi/ModeSelect_Modes/Cosmic_Agenda.cs	489	translate	P1	Name		名稱	
+0a4db3c2bf	ICE/Ui/MainUi/ModeSelect_Modes/Cosmic_Agenda.cs	504	preserve	-	{0}			
+2dc63d462d	ICE/Ui/MainUi/ModeSelect_Modes/Cosmic_Agenda.cs	525	internal-id	-				
+5fb2021b0f	ICE/Ui/MainUi/ModeSelect_Modes/Cosmic_Agenda.cs	535	preserve	-	{0}			
+4b75c68619	ICE/Ui/MainUi/ModeSelect_Modes/Cosmic_Agenda.cs	555	internal-id	-				
+547d5318b7	ICE/Ui/MainUi/ModeSelect_Modes/Cosmic_Agenda.cs	564	internal-id	-				
+0aa92d1fb3	ICE/Ui/MainUi/ModeSelect_Modes/Cosmic_Agenda.cs	573	internal-id	-				
+4a45a6e310	ICE/Ui/MainUi/ModeSelect_Modes/Cosmic_Agenda.cs	582	internal-id	-				
+ae3afbec1a	ICE/Ui/MainUi/ModeSelect_Modes/Cosmic_Agenda.cs	591	internal-id	-				
+2f8c19b47d	ICE/Ui/MainUi/ModeSelect_Modes/Cosmic_Agenda.cs	600	internal-id	-				
+f1d38d113e	ICE/Ui/MainUi/ModeSelect_Modes/Cosmic_Agenda.cs	610	translate	P1	Current Score: {0:N0}	!Current Score=當前評價#Addon:16787:0	目前分數：{0:N0}	
+365665c83b	ICE/Ui/MainUi/ModeSelect_Modes/Cosmic_Agenda.cs	614	translate	P1	No score can be loaded		無法載入分數	
+dc6d508a28	ICE/Ui/MainUi/ModeSelect_Modes/Cosmic_Agenda.cs	621	internal-id	-				
+4362657701	ICE/Ui/MainUi/ModeSelect_Modes/Cosmic_Agenda.cs	631	translate	P1	Current Mastery: {0:N0}	Mastery=熟練度#Addon:10681:0	目前熟練度：{0:N0}	
+4ac08f2c16	ICE/Ui/MainUi/ModeSelect_Modes/Cosmic_Agenda.cs	635	translate	P1	No Mastery info can be loaded	Mastery=熟練度#Addon:10681:0	無法載入熟練度資訊	
+a00d41c4ab	ICE/Ui/MainUi/ModeSelect_Modes/Cosmic_Agenda.cs	643	internal-id	-				
+2ec8e05a91	ICE/Ui/MainUi/ModeSelect_Modes/Cosmic_Agenda.cs	654	preserve	-	{0}			
+f417c7cf54	ICE/Ui/MainUi/ModeSelect_Modes/Cosmic_Agenda.cs	680	translate	P1	Hey! You seem to not have any standardard missions enabled on the planet/moon you're currently on.\n		嘿！你所在的星球／月球上似乎沒有啟用任何基礎任務。\n	
+03d20604aa	ICE/Ui/MainUi/ModeSelect_Modes/Cosmic_Agenda.cs	681	translate	P1	Please make sure to do so for this job if you don't want it to stall out when there is no timed/weather missions.\n		如果不想在沒有時間限定／天氣限定任務時卡住，請為此職業啟用。\n	
+8d947a9ab3	ICE/Ui/MainUi/ModeSelect_Modes/Cosmic_Agenda.cs	682	translate	P1	Currently enabled on {0}: {1}		目前在 {0} 啟用的數量：{1}	
+d11eac5efc	ICE/Ui/MainUi/ModeSelect_Modes/Cosmic_Agenda.cs	782	translate	P1	Current: {0:N0}		目前：{0:N0}	
+7abe0f0af0	ICE/Ui/MainUi/ModeSelect_Modes/Cosmic_Agenda.cs	783	translate	P1	Goal: {0:N0}		目標：{0:N0}	
 0bd70396c7	ICE/Ui/MainUi/ModeSelect_Modes/Expedition_Log.cs	39	internal-id	-	Expedition: Class Selection			
 570839093b	ICE/Ui/MainUi/ModeSelect_Modes/Expedition_Log.cs	47	internal-id	-	Detailed Class View			
 d8179a6853	ICE/Ui/MainUi/ModeSelect_Modes/Expedition_Log.cs	49	internal-id	-	Hide Completed			
@@ -4080,7 +4081,7 @@ d50d98a94b	ICE/Ui/MainUi/SelectableSidebar.cs	166	translate	P1	Need Help?		需�
 c9570d40ea	ICE/Ui/MainUi/SelectableSidebar.cs	170	translate	P1	Plugin Logs	plugin=插件#glossary	插件記錄	
 b81693ec09	ICE/Ui/MainUi/SelectableSidebar.cs	173	translate	P1	Refresh Class info	Class=修理職業#Addon:869:0;Class=職業#Addon:1008:0;Class=種類#Addon:1882:0;Class=職業技能#Addon:8579:0	重新整理職業資訊	
 9afd90c536	ICE/Ui/MainUi/SelectableSidebar.cs	175	translate	P1	Refresh Class info	Class=修理職業#Addon:869:0;Class=職業#Addon:1008:0;Class=種類#Addon:1882:0;Class=職業技能#Addon:8579:0	重新整理職業資訊	
-60d848948b	ICE/Ui/MainUi/SelectableSidebar.cs	197	preserve	-	ICE.Resources.Icon.png			
+60d848948b	ICE/Ui/MainUi/SelectableSidebar.cs	196	preserve	-	ICE.Resources.Icon.png			
 63a0dcf5d5	ICE/Ui/MainUi/Settings/Character_Settings.cs	23	internal-id	-	CharacterSettingsTabs			
 b111abeb71	ICE/Ui/MainUi/Settings/Character_Settings.cs	25	translate	P1	Global		全域	
 f7f1840d09	ICE/Ui/MainUi/Settings/Character_Settings.cs	27	internal-id	-	Global Character Settings			
@@ -4515,7 +4516,7 @@ a1f273aa87	ICE/Ui/MainUi/Settings/Priority_Settings.cs	27	translate	P1	Provision
 d42bf9791e	ICE/Ui/MainUi/Settings/Priority_Settings.cs	43	preserve	-	ProvisionalTypeDragDrop			
 fa4a550d33	ICE/Ui/MainUi/Settings/Priority_Settings.cs	44	preserve	-	{0}_{1}			
 5567dd5a3c	ICE/Ui/MainUi/Settings/Priority_Settings.cs	50	internal-id	-	Type Priority Table			
-2cda142690	ICE/Ui/MainUi/Settings/Priority_Settings.cs	52	preserve	-	ReOrder			
+2cda142690	ICE/Ui/MainUi/Settings/Priority_Settings.cs	52	translate	P1	ReOrder		重新排序	
 7930c1e24d	ICE/Ui/MainUi/Settings/Priority_Settings.cs	53	translate	P1	Icon		圖示	
 df183b5dd1	ICE/Ui/MainUi/Settings/Priority_Settings.cs	54	translate	P1	Type		類型	
 4d3de9f88b	ICE/Ui/MainUi/Settings/Priority_Settings.cs	86	translate	P1	Timed		時間限定	
@@ -4524,43 +4525,43 @@ df183b5dd1	ICE/Ui/MainUi/Settings/Priority_Settings.cs	54	translate	P1	Type		類
 89b188a302	ICE/Ui/MainUi/Settings/Priority_Settings.cs	91	preserve	-	{0}			
 d6a7131f21	ICE/Ui/MainUi/Settings/Priority_Settings.cs	106	translate	P1	Mission Search Priority		任務搜尋優先順序	
 45aa6a3f25	ICE/Ui/MainUi/Settings/Priority_Settings.cs	109	translate	P1	Order you would like to do the actions. It will work from the top down.\n		想執行這些動作的順序。會由上往下進行。\n	
-d1415baacd	ICE/Ui/MainUi/Settings/Priority_Settings.cs	110	translate	P1	So if you Have Red Arert -> Drone Search, if a red alert isn't available, it will proceed to use a drone box if it can	RED ALERT=EMERGENCY#Addon:16799:0;RED ALERT=緊急任務#Addon:16815:0	所以若設定為 緊急任務 -> Drone 搜尋，當沒有緊急任務時，會在可行時改用 Drone 箱	
-bec3c2bc6b	ICE/Ui/MainUi/Settings/Priority_Settings.cs	113	preserve	-	MissionTypeDragDrop			
-2c57591f74	ICE/Ui/MainUi/Settings/Priority_Settings.cs	114	preserve	-	{0}_{1}			
-8e38314a28	ICE/Ui/MainUi/Settings/Priority_Settings.cs	120	internal-id	-	Mission Type Table			
-be7ad43dfe	ICE/Ui/MainUi/Settings/Priority_Settings.cs	122	preserve	-	ReOrder			
-fa197ac30c	ICE/Ui/MainUi/Settings/Priority_Settings.cs	123	translate	P1	Icon		圖示	
-ca94355cb5	ICE/Ui/MainUi/Settings/Priority_Settings.cs	124	translate	P1	Type		類型	
-d1b42279b8	ICE/Ui/MainUi/Settings/Priority_Settings.cs	157	translate	P1	Drone Search		Drone 搜尋	
-eb08310f6b	ICE/Ui/MainUi/Settings/Priority_Settings.cs	158	translate	P1	Red Alert	RED ALERT=EMERGENCY#Addon:16799:0;RED ALERT=緊急任務#Addon:16815:0	緊急任務	
-5785c275c8	ICE/Ui/MainUi/Settings/Priority_Settings.cs	159	translate	P1	Provisional Missions [Weather/Timed/Sequence]	Provisional Missions=臨時任務#Addon:16749:0;Weather=天氣#Addon:8555:0	臨時任務 [天氣限定／時間限定／連續任務]	
-c87b5c0f30	ICE/Ui/MainUi/Settings/Priority_Settings.cs	160	translate	P1	Standard Missions [A->D]		基礎任務 [A->D]	
-0858b94e82	ICE/Ui/MainUi/Settings/Priority_Settings.cs	161	preserve	-	{0}			
-c5a76e83ed	ICE/Ui/MainUi/Settings/Priority_Settings.cs	163	preserve	-	{0}			
-e254c552b5	ICE/Ui/MainUi/Settings/Priority_Settings.cs	168	translate	P1	Finding drone locations is turned off, so we're just going to ignore this. If you want to run this, please enable it		尋找 Drone 位置已關閉，所以會忽略此項。若要執行，請啟用它	
-13d2d89f06	ICE/Ui/MainUi/Settings/Priority_Settings.cs	184	translate	P1	Provisional Job Priority	!Job=特職技能#Addon:684:0;!Job=特職#Addon:804:0	臨時任務職業優先順序	
-7a301a6ff8	ICE/Ui/MainUi/Settings/Priority_Settings.cs	186	translate	P1	Order you would like to do the provisional mission in, if multiple are selected and the option to do multiple classes is enabled		選擇多個職業且啟用多職業選項時，進行臨時任務的職業順序	
-05aba82e1a	ICE/Ui/MainUi/Settings/Priority_Settings.cs	189	internal-id	-	##Provisional_AllJobsToggle			
-1672b75e9b	ICE/Ui/MainUi/Settings/Priority_Settings.cs	189	translate	P1	Allow for all Provisional Jobs		允許所有臨時任務職業	
-74e8250b74	ICE/Ui/MainUi/Settings/Priority_Settings.cs	196	preserve	-	JobPrioDragDrop			
-9fb3d4bf4f	ICE/Ui/MainUi/Settings/Priority_Settings.cs	197	preserve	-	{0}_{1}			
-25a728253d	ICE/Ui/MainUi/Settings/Priority_Settings.cs	203	internal-id	-	Job Priority Order			
-64108a6c8f	ICE/Ui/MainUi/Settings/Priority_Settings.cs	205	preserve	-	ReOrder			
-05a7d94b52	ICE/Ui/MainUi/Settings/Priority_Settings.cs	206	translate	P1	Icon		圖示	
-fb777d6b5d	ICE/Ui/MainUi/Settings/Priority_Settings.cs	207	translate	P1	Type		類型	
-47056ed1b1	ICE/Ui/MainUi/Settings/Priority_Settings.cs	231	preserve	-	{0}			
-4b1c2bd4b0	ICE/Ui/MainUi/Settings/Priority_Settings.cs	247	game-data	-	Carpenter	Carpenter=木工師#Addon:813:0		
-f140df222b	ICE/Ui/MainUi/Settings/Priority_Settings.cs	248	game-data	-	Blacksmith	Blacksmith=鍛造師#Addon:814:0		
-28fd9fb054	ICE/Ui/MainUi/Settings/Priority_Settings.cs	249	game-data	-	Armorer	Armorer=甲冑師#Addon:815:0		
-7ffca0bc68	ICE/Ui/MainUi/Settings/Priority_Settings.cs	250	game-data	-	Goldsmith	Goldsmith=金工師#Addon:816:0		
-815e6cc146	ICE/Ui/MainUi/Settings/Priority_Settings.cs	251	game-data	-	Leatherworker	Leatherworker=皮革師#Addon:817:0		
-8d953622d4	ICE/Ui/MainUi/Settings/Priority_Settings.cs	252	game-data	-	Weaver	Weaver=裁縫師#Addon:818:0		
-d64dd20981	ICE/Ui/MainUi/Settings/Priority_Settings.cs	253	game-data	-	Alchemist	Alchemist=鍊金術師#Addon:819:0		
-e390e49fa4	ICE/Ui/MainUi/Settings/Priority_Settings.cs	254	game-data	-	Culinarian	Culinarian=烹調師#Addon:820:0		
-a438d95eb2	ICE/Ui/MainUi/Settings/Priority_Settings.cs	255	game-data	-	Miner	Miner=採掘師#Addon:821:0		
-cd49a129d2	ICE/Ui/MainUi/Settings/Priority_Settings.cs	256	game-data	-	Botanist	Botanist=園藝師#Addon:822:0		
-89a7ca2db9	ICE/Ui/MainUi/Settings/Priority_Settings.cs	257	game-data	-	Fisher	Fisher=漁師#Addon:823:0		
-27d5035088	ICE/Ui/MainUi/Settings/Priority_Settings.cs	258	translate	P1	Unknown Job	!Job=特職技能#Addon:684:0;!Job=特職#Addon:804:0	未知職業	
+d1415baacd	ICE/Ui/MainUi/Settings/Priority_Settings.cs	111	translate	P1	So if you Have Red Arert -> Drone Search, if a red alert isn't available, it will proceed to use a drone box if it can	RED ALERT=EMERGENCY#Addon:16799:0;RED ALERT=緊急任務#Addon:16815:0	所以若設定為 緊急任務 -> Drone 搜尋，當沒有緊急任務時，會在可行時改用 Drone 箱	
+bec3c2bc6b	ICE/Ui/MainUi/Settings/Priority_Settings.cs	115	preserve	-	MissionTypeDragDrop			
+2c57591f74	ICE/Ui/MainUi/Settings/Priority_Settings.cs	116	preserve	-	{0}_{1}			
+8e38314a28	ICE/Ui/MainUi/Settings/Priority_Settings.cs	122	internal-id	-	Mission Type Table			
+be7ad43dfe	ICE/Ui/MainUi/Settings/Priority_Settings.cs	124	translate	P1	ReOrder		重新排序	
+fa197ac30c	ICE/Ui/MainUi/Settings/Priority_Settings.cs	125	translate	P1	Icon		圖示	
+ca94355cb5	ICE/Ui/MainUi/Settings/Priority_Settings.cs	126	translate	P1	Type		類型	
+d1b42279b8	ICE/Ui/MainUi/Settings/Priority_Settings.cs	161	translate	P1	Drone Search		Drone 搜尋	
+eb08310f6b	ICE/Ui/MainUi/Settings/Priority_Settings.cs	162	translate	P1	Red Alert	RED ALERT=EMERGENCY#Addon:16799:0;RED ALERT=緊急任務#Addon:16815:0	緊急任務	
+5785c275c8	ICE/Ui/MainUi/Settings/Priority_Settings.cs	163	translate	P1	Provisional Missions [Weather/Timed/Sequence]	Provisional Missions=臨時任務#Addon:16749:0;Weather=天氣#Addon:8555:0	臨時任務 [天氣限定／時間限定／連續任務]	
+c87b5c0f30	ICE/Ui/MainUi/Settings/Priority_Settings.cs	164	translate	P1	Standard Missions [A->D]		基礎任務 [A->D]	
+0858b94e82	ICE/Ui/MainUi/Settings/Priority_Settings.cs	165	preserve	-	{0}			
+c5a76e83ed	ICE/Ui/MainUi/Settings/Priority_Settings.cs	167	preserve	-	{0}			
+e254c552b5	ICE/Ui/MainUi/Settings/Priority_Settings.cs	172	translate	P1	Finding drone locations is turned off, so we're just going to ignore this. If you want to run this, please enable it		尋找 Drone 位置已關閉，所以會忽略此項。若要執行，請啟用它	
+13d2d89f06	ICE/Ui/MainUi/Settings/Priority_Settings.cs	188	translate	P1	Provisional Job Priority	!Job=特職技能#Addon:684:0;!Job=特職#Addon:804:0	臨時任務職業優先順序	
+7a301a6ff8	ICE/Ui/MainUi/Settings/Priority_Settings.cs	190	translate	P1	Order you would like to do the provisional mission in, if multiple are selected and the option to do multiple classes is enabled		選擇多個職業且啟用多職業選項時，進行臨時任務的職業順序	
+05aba82e1a	ICE/Ui/MainUi/Settings/Priority_Settings.cs	193	internal-id	-	##Provisional_AllJobsToggle			
+1672b75e9b	ICE/Ui/MainUi/Settings/Priority_Settings.cs	193	translate	P1	Allow for all Provisional Jobs		允許所有臨時任務職業	
+74e8250b74	ICE/Ui/MainUi/Settings/Priority_Settings.cs	200	preserve	-	JobPrioDragDrop			
+9fb3d4bf4f	ICE/Ui/MainUi/Settings/Priority_Settings.cs	201	preserve	-	{0}_{1}			
+25a728253d	ICE/Ui/MainUi/Settings/Priority_Settings.cs	207	internal-id	-	Job Priority Order			
+64108a6c8f	ICE/Ui/MainUi/Settings/Priority_Settings.cs	209	translate	P1	ReOrder		重新排序	
+05a7d94b52	ICE/Ui/MainUi/Settings/Priority_Settings.cs	210	translate	P1	Icon		圖示	
+fb777d6b5d	ICE/Ui/MainUi/Settings/Priority_Settings.cs	211	translate	P1	Type		類型	
+47056ed1b1	ICE/Ui/MainUi/Settings/Priority_Settings.cs	235	preserve	-	{0}			
+4b1c2bd4b0	ICE/Ui/MainUi/Settings/Priority_Settings.cs	251	game-data	-	Carpenter	Carpenter=木工師#Addon:813:0		
+f140df222b	ICE/Ui/MainUi/Settings/Priority_Settings.cs	252	game-data	-	Blacksmith	Blacksmith=鍛造師#Addon:814:0		
+28fd9fb054	ICE/Ui/MainUi/Settings/Priority_Settings.cs	253	game-data	-	Armorer	Armorer=甲冑師#Addon:815:0		
+7ffca0bc68	ICE/Ui/MainUi/Settings/Priority_Settings.cs	254	game-data	-	Goldsmith	Goldsmith=金工師#Addon:816:0		
+815e6cc146	ICE/Ui/MainUi/Settings/Priority_Settings.cs	255	game-data	-	Leatherworker	Leatherworker=皮革師#Addon:817:0		
+8d953622d4	ICE/Ui/MainUi/Settings/Priority_Settings.cs	256	game-data	-	Weaver	Weaver=裁縫師#Addon:818:0		
+d64dd20981	ICE/Ui/MainUi/Settings/Priority_Settings.cs	257	game-data	-	Alchemist	Alchemist=鍊金術師#Addon:819:0		
+e390e49fa4	ICE/Ui/MainUi/Settings/Priority_Settings.cs	258	game-data	-	Culinarian	Culinarian=烹調師#Addon:820:0		
+a438d95eb2	ICE/Ui/MainUi/Settings/Priority_Settings.cs	259	game-data	-	Miner	Miner=採掘師#Addon:821:0		
+cd49a129d2	ICE/Ui/MainUi/Settings/Priority_Settings.cs	260	game-data	-	Botanist	Botanist=園藝師#Addon:822:0		
+89a7ca2db9	ICE/Ui/MainUi/Settings/Priority_Settings.cs	261	game-data	-	Fisher	Fisher=漁師#Addon:823:0		
+27d5035088	ICE/Ui/MainUi/Settings/Priority_Settings.cs	262	translate	P1	Unknown Job	!Job=特職技能#Addon:684:0;!Job=特職#Addon:804:0	未知職業	
 c0224e96ba	ICE/Ui/MainUi/Settings/Settings_Misc/DebugUi.cs	13	translate	P2	Debug			
 cb55144300	ICE/Ui/MainUi/Settings/Settings_Misc/DebugUi.cs	17	preserve	-	Weather Forecast	Weather Forecast=天氣預報#Addon:8550:0		
 9511980c2f	ICE/Ui/MainUi/Settings/Settings_Misc/DebugUi.cs	19	preserve	-	Weather	Weather=天氣#Addon:8555:0		
@@ -5054,43 +5055,43 @@ d47e62e72d	ICE/Ui/MainUi/Settings/TravelSettings.cs	338	translate	P1	Remove		移
 73b1a1215f	ICE/Ui/MainUi/Settings/TravelSettings.cs	340	preserve	-	{0}			
 9ccdda4d4a	ICE/Ui/MainUi/Settings/TravelSettings.cs	349	preserve	-	{0:N2}			
 07cafe70e4	ICE/Ui/MainUi/Settings/TravelSettings.cs	357	translate	P1	Current planet has no stored fishing holes in the sheets. (Might need to be added?)		目前星球在資料表中沒有已儲存的釣魚點。（可能需要新增？）	
-c44e1021ae	ICE/Ui/MainWindow.cs	22	preserve	-	Ice's Cosmic Exploration {0} [Debug Build] 	Ice=冰#Addon:248:0;Cosmic Exploration=宇宙探索#Addon:3849:0		
-0ecd9cc129	ICE/Ui/MainWindow.cs	24	preserve	-	Ice's Cosmic Exploration {0} 	Ice=冰#Addon:248:0;Cosmic Exploration=宇宙探索#Addon:3849:0		
-338859df18	ICE/Ui/MainWindow.cs	33	translate	P1	♥ Ko-fi (Buy me an ice coffee)		♥ Ko-fi（請我喝杯冰咖啡）	
-dae39bf7f5	ICE/Ui/MainWindow.cs	33	preserve	-	https://ko-fi.com/ice643269			
-7522e1c073	ICE/Ui/MainWindow.cs	55	internal-id	-	mainBody_WindowV3			
-9c0f979161	ICE/Ui/MainWindow.cs	99	translate	P1	Hehe		嘿嘿	
-7d40c0e95c	ICE/Ui/MainWindow.cs	111	translate	P1	Select Mode		選擇模式	
-380783a98b	ICE/Ui/MainWindow.cs	114	preserve	-	Standard			
-2d110ea11b	ICE/Ui/MainWindow.cs	120	preserve	-	Relic Grind			
-212fe5f50f	ICE/Ui/MainWindow.cs	127	preserve	-	Leveling Grind			
-8365c741e6	ICE/Ui/MainWindow.cs	133	preserve	-	Gold Completion Grind			
-924088bbae	ICE/Ui/MainWindow.cs	139	preserve	-	Agenda Mode			
-226bc197a6	ICE/Ui/MainWindow.cs	151	preserve	-	Standard Mode \n			
-17f3355a1b	ICE/Ui/MainWindow.cs	152	translate	P1	-> Used to select which missions you want to grind. It'll priortize in the following order by default:\n		-> 用來選擇要刷的任務。預設依下列順序優先：\n	
-30ea7810bf	ICE/Ui/MainWindow.cs	153	translate	P1	-> Critical -> Provisional [Sequence/Timed/Weather] -> Standard [A->D] -> Mastery (if applicable)\n	!CRITICAL=完美#Addon:11249:0;Weather=天氣#Addon:8555:0;Mastery=熟練度#Addon:10681:0	-> 緊急任務 -> 臨時任務 [連續/時間限定/天氣限定] -> 基礎任務 [A->D] -> 熟練度（若適用）\n	
-d453c59350	ICE/Ui/MainWindow.cs	154	translate	P1	-> Select which missions you want to do, and go at it.\n		-> 選好要做的任務，然後開跑。\n	
-ff1f8b28e1	ICE/Ui/MainWindow.cs	155	translate	P1	-> If you would like to change the priority, set it in Settings -> Mission Priority		-> 若要變更優先順序，請到 設定 -> 任務優先順序 設定	
-5caf1ff96c	ICE/Ui/MainWindow.cs	157	preserve	-	Leveling Grind\n			
-1ae2358278	ICE/Ui/MainWindow.cs	158	translate	P1	-> Will automatically select which mission is the best for leveling your current class based on what level bracket you're in\n		-> 會依你所在的等級區間，自動選擇最適合目前職業練等的任務\n	
-e0120efd8a	ICE/Ui/MainWindow.cs	159	translate	P1	-> These are hand picked by me, and determined by the time it takes to complete it\n		-> 這些是我親自挑選的，依完成所需時間決定\n	
-52d513fd0b	ICE/Ui/MainWindow.cs	160	translate	P1	-> For crafters it's whatever missions take the least amount of progress		-> 製作職業選所需進展最少的任務	
-f9661f7038	ICE/Ui/MainWindow.cs	161	translate	P1	-> For gathering, it's whatever is the least pain to do w/ the minimum amount of skills\n		-> 採集職業選用最少技能、最不痛苦的任務\n	
-bc0a4c3a86	ICE/Ui/MainWindow.cs	162	translate	P1	**These will automatically set settings for using these modes temporarily**		**這些模式會暫時自動套用對應的設定**	
-eecfc23e1c	ICE/Ui/MainWindow.cs	164	preserve	-	Relic Grind\n			
-af372bf4a1	ICE/Ui/MainWindow.cs	165	translate	P1	-> Automatically select which missions that are best to finish up your relic\n		-> 自動選擇最適合完成宇宙工具的任務\n	
-2625052557	ICE/Ui/MainWindow.cs	166	translate	P1	-> These are weighed based on what is needed to complete the tool to the next step\n		-> 依工具升到下一階段所需的內容加權\n	
-d2d052e2da	ICE/Ui/MainWindow.cs	167	translate	P1	-> If you want to only do certain missions, enable the option and select which ones you want to do		-> 若只想做特定任務，請啟用該選項並選擇要做的任務	
-94756c4736	ICE/Ui/MainWindow.cs	169	translate	P1	This mode is if you want to do a series of things in a particular order. So for example, if you wanted to grind out all the relics on all the classes back to back\n		此模式用於依特定順序完成一連串事項。例如想連續把所有職業的宇宙工具都刷完\n	
-de2189d59a	ICE/Ui/MainWindow.cs	170	translate	P1	Or if you wanted to do the relic on WVR -> Then farm score on BTN -> Farm credits on BSM\n		或是先做裁縫師的宇宙工具 -> 再用園藝師刷分數 -> 再用鍛造師刷信用點數\n	
-8173f078e9	ICE/Ui/MainWindow.cs	171	translate	P1	"Really is the ""I want to do this order of things"" kind of thing.\n"		就是「我想照這個順序做事」的那種東西。\n	
-24b2900100	ICE/Ui/MainWindow.cs	172	translate	P1	Note. I'm not responsible if you leave this on and get banned for it. I'm not one for leaving things at their pc, but people are watching always. Keep this in mind		注意：若你開著這個掛機而被停權，我概不負責。我不是會離開電腦掛著的人，但總是有人在看。請記住這點	
-a4dbaa2264	ICE/Ui/MainWindow.cs	174	preserve	-	Gold Completion Mode\n			
-e6bd4cfcdb	ICE/Ui/MainWindow.cs	175	translate	P1	-> Will automatically pick all the missions that you do not have currently gold, AND ONLY THOSE MISSIONS.\n		-> 會自動選出所有目前未達成金星的任務，而且「只有」這些任務。\n	
-8990563d72	ICE/Ui/MainWindow.cs	176	translate	P1	-> If it is apart of a sequence chain, it will grab the mission that are needed previously to help complete it, and the missions post if necessary\n		-> 若屬於連續任務，會接取完成它所需的前置任務，必要時也會接後續任務\n	
-1ed7873d35	ICE/Ui/MainWindow.cs	177	translate	P1	-> If it runs out of missions to reroll, it will just continually swap tabs until the mission is available (via provisional or critical)\n		-> 若沒有可重抽的任務，會持續切換分頁直到任務出現（透過臨時任務或緊急任務）\n	
-7690bd59ba	ICE/Ui/MainWindow.cs	178	translate	P1	**This will respect the want to grind off class provisionals, and criticals if you have those enabled		**若你啟用了刷其他職業的臨時任務與緊急任務，此模式也會遵守	
-604c35a539	ICE/Ui/MainWindow.cs	179	translate	P1	???? For some reason we're missing this. Please Report this to I		???? 不知為何缺少這項說明。請回報給 I	
+c44e1021ae	ICE/Ui/MainWindow.cs	23	preserve	-	Ice's Cosmic Exploration {0} [Debug Build] 	Ice=冰#Addon:248:0;Cosmic Exploration=宇宙探索#Addon:3849:0		
+0ecd9cc129	ICE/Ui/MainWindow.cs	25	preserve	-	Ice's Cosmic Exploration {0} 	Ice=冰#Addon:248:0;Cosmic Exploration=宇宙探索#Addon:3849:0		
+338859df18	ICE/Ui/MainWindow.cs	34	translate	P1	♥ Ko-fi (Buy me an ice coffee)		♥ Ko-fi（請我喝杯冰咖啡）	
+dae39bf7f5	ICE/Ui/MainWindow.cs	34	preserve	-	https://ko-fi.com/ice643269			
+7522e1c073	ICE/Ui/MainWindow.cs	56	internal-id	-	mainBody_WindowV3			
+9c0f979161	ICE/Ui/MainWindow.cs	102	translate	P1	Hehe		嘿嘿	
+7d40c0e95c	ICE/Ui/MainWindow.cs	114	translate	P1	Select Mode		選擇模式	
+380783a98b	ICE/Ui/MainWindow.cs	117	preserve	-	Standard			
+2d110ea11b	ICE/Ui/MainWindow.cs	123	preserve	-	Relic Grind			
+212fe5f50f	ICE/Ui/MainWindow.cs	130	preserve	-	Leveling Grind			
+8365c741e6	ICE/Ui/MainWindow.cs	136	preserve	-	Gold Completion Grind			
+924088bbae	ICE/Ui/MainWindow.cs	142	preserve	-	Agenda Mode			
+226bc197a6	ICE/Ui/MainWindow.cs	154	preserve	-	Standard Mode \n			
+17f3355a1b	ICE/Ui/MainWindow.cs	155	translate	P1	-> Used to select which missions you want to grind. It'll priortize in the following order by default:\n		-> 用來選擇要刷的任務。預設依下列順序優先：\n	
+30ea7810bf	ICE/Ui/MainWindow.cs	156	translate	P1	-> Critical -> Provisional [Sequence/Timed/Weather] -> Standard [A->D] -> Mastery (if applicable)\n	!CRITICAL=完美#Addon:11249:0;Weather=天氣#Addon:8555:0;Mastery=熟練度#Addon:10681:0	-> 緊急任務 -> 臨時任務 [連續/時間限定/天氣限定] -> 基礎任務 [A->D] -> 熟練度（若適用）\n	
+d453c59350	ICE/Ui/MainWindow.cs	157	translate	P1	-> Select which missions you want to do, and go at it.\n		-> 選好要做的任務，然後開跑。\n	
+ff1f8b28e1	ICE/Ui/MainWindow.cs	158	translate	P1	-> If you would like to change the priority, set it in Settings -> Mission Priority		-> 若要變更優先順序，請到 設定 -> 任務優先順序 設定	
+5caf1ff96c	ICE/Ui/MainWindow.cs	160	preserve	-	Leveling Grind\n			
+1ae2358278	ICE/Ui/MainWindow.cs	161	translate	P1	-> Will automatically select which mission is the best for leveling your current class based on what level bracket you're in\n		-> 會依你所在的等級區間，自動選擇最適合目前職業練等的任務\n	
+e0120efd8a	ICE/Ui/MainWindow.cs	162	translate	P1	-> These are hand picked by me, and determined by the time it takes to complete it\n		-> 這些是我親自挑選的，依完成所需時間決定\n	
+52d513fd0b	ICE/Ui/MainWindow.cs	163	translate	P1	-> For crafters it's whatever missions take the least amount of progress		-> 製作職業選所需進展最少的任務	
+f9661f7038	ICE/Ui/MainWindow.cs	164	translate	P1	-> For gathering, it's whatever is the least pain to do w/ the minimum amount of skills\n		-> 採集職業選用最少技能、最不痛苦的任務\n	
+bc0a4c3a86	ICE/Ui/MainWindow.cs	165	translate	P1	**These will automatically set settings for using these modes temporarily**		**這些模式會暫時自動套用對應的設定**	
+eecfc23e1c	ICE/Ui/MainWindow.cs	167	preserve	-	Relic Grind\n			
+af372bf4a1	ICE/Ui/MainWindow.cs	168	translate	P1	-> Automatically select which missions that are best to finish up your relic\n		-> 自動選擇最適合完成宇宙工具的任務\n	
+2625052557	ICE/Ui/MainWindow.cs	169	translate	P1	-> These are weighed based on what is needed to complete the tool to the next step\n		-> 依工具升到下一階段所需的內容加權\n	
+d2d052e2da	ICE/Ui/MainWindow.cs	170	translate	P1	-> If you want to only do certain missions, enable the option and select which ones you want to do		-> 若只想做特定任務，請啟用該選項並選擇要做的任務	
+94756c4736	ICE/Ui/MainWindow.cs	172	translate	P1	This mode is if you want to do a series of things in a particular order. So for example, if you wanted to grind out all the relics on all the classes back to back\n		此模式用於依特定順序完成一連串事項。例如想連續把所有職業的宇宙工具都刷完\n	
+de2189d59a	ICE/Ui/MainWindow.cs	173	translate	P1	Or if you wanted to do the relic on WVR -> Then farm score on BTN -> Farm credits on BSM\n		或是先做裁縫師的宇宙工具 -> 再用園藝師刷分數 -> 再用鍛造師刷信用點數\n	
+8173f078e9	ICE/Ui/MainWindow.cs	174	translate	P1	"Really is the ""I want to do this order of things"" kind of thing.\n"		就是「我想照這個順序做事」的那種東西。\n	
+24b2900100	ICE/Ui/MainWindow.cs	175	translate	P1	Note. I'm not responsible if you leave this on and get banned for it. I'm not one for leaving things at their pc, but people are watching always. Keep this in mind		注意：若你開著這個掛機而被停權，我概不負責。我不是會離開電腦掛著的人，但總是有人在看。請記住這點	
+a4dbaa2264	ICE/Ui/MainWindow.cs	177	preserve	-	Gold Completion Mode\n			
+e6bd4cfcdb	ICE/Ui/MainWindow.cs	178	translate	P1	-> Will automatically pick all the missions that you do not have currently gold, AND ONLY THOSE MISSIONS.\n		-> 會自動選出所有目前未達成金星的任務，而且「只有」這些任務。\n	
+8990563d72	ICE/Ui/MainWindow.cs	179	translate	P1	-> If it is apart of a sequence chain, it will grab the mission that are needed previously to help complete it, and the missions post if necessary\n		-> 若屬於連續任務，會接取完成它所需的前置任務，必要時也會接後續任務\n	
+1ed7873d35	ICE/Ui/MainWindow.cs	180	translate	P1	-> If it runs out of missions to reroll, it will just continually swap tabs until the mission is available (via provisional or critical)\n		-> 若沒有可重抽的任務，會持續切換分頁直到任務出現（透過臨時任務或緊急任務）\n	
+7690bd59ba	ICE/Ui/MainWindow.cs	181	translate	P1	**This will respect the want to grind off class provisionals, and criticals if you have those enabled		**若你啟用了刷其他職業的臨時任務與緊急任務，此模式也會遵守	
+604c35a539	ICE/Ui/MainWindow.cs	182	translate	P1	???? For some reason we're missing this. Please Report this to I		???? 不知為何缺少這項說明。請回報給 I	
 a34d0e214c	ICE/Ui/OverlayWindow.cs	19	translate	P0	ICE Overlay	overlay=覆蓋層#glossary	ICE 覆蓋層	
 1443374d64	ICE/Ui/OverlayWindow.cs	28	translate	P1	Overlay Settings	overlay=覆蓋層#glossary	覆蓋層設定	
 5524beecd8	ICE/Ui/OverlayWindow.cs	31	internal-id	-	OverlaySettingsPopup			
@@ -5456,7 +5457,7 @@ fc2ec84ecf	ICE/Utilities/Cosmic_Helper/CosmicMoonRegistry.cs	101	preserve	-	ICE.
 74034c9673	ICE/Utilities/Cosmic_Helper/CosmicMoonRegistry.cs	124	preserve	-	ICE.Resources.Auxesia.png			
 24164e0e1e	ICE/Utilities/Cosmic_Helper/CosmicMoonRegistry.cs	137	preserve	-	1319_Auxesia			
 44afa3013d	ICE/Utilities/Cosmic_Helper/CosmicMoonRegistry.cs	140	preserve	-	ICE.Resources.ResearchIcons.expert.png			
-742d23d550	ICE/Utilities/Cosmic_Helper/CosmicMoonRegistry.cs	195	preserve	-	Zone_{0}			
+742d23d550	ICE/Utilities/Cosmic_Helper/CosmicMoonRegistry.cs	198	preserve	-	Zone_{0}			
 a4dd2d6914	ICE/Utilities/Cosmic_Helper/CosmicSheets.cs	21	preserve	-	???			
 439f7021a2	ICE/Utilities/Cosmic_Helper/CosmicSheets.cs	184	preserve	-				
 a9f99ade83	ICE/Utilities/Cosmic_Helper/CosmicSheets.cs	191	preserve	-				
@@ -5905,20 +5906,20 @@ c9efc0b4a5	ICE/Utilities/ImGuiTools/ImGui_Ice.cs	37	preserve	-	ICE.Resources.Gre
 65e24fbecf	ICE/Utilities/ImGuiTools/ImGui_Ice.cs	42	preserve	-	ICE.Resources.GreyscaleJobs.Default.png			
 bbcc3de5ca	ICE/Utilities/ImGuiTools/ImGui_Ice.cs	169	internal-id	-				
 95c66d3301	ICE/Utilities/ImGuiTools/ImGui_Ice.cs	222	internal-id	-				
-2efcd19217	ICE/Utilities/ImGuiTools/ImGui_Ice.cs	519	internal-id	-				
-954da8d44e	ICE/Utilities/ImGuiTools/ImGui_Ice.cs	730	internal-id	-				
-ff2d744e41	ICE/Utilities/ImGuiTools/ImGui_Ice.cs	805	internal-id	-				
-4f001b3fbf	ICE/Utilities/ImGuiTools/ImGui_Ice.cs	855	preserve	-	A			
-7e334d9936	ICE/Utilities/ImGuiTools/ImGui_Ice.cs	859	preserve	-	A			
-86c66b7854	ICE/Utilities/ImGuiTools/ImGui_Ice.cs	890	internal-id	-				
-0621612127	ICE/Utilities/ImGuiTools/ImGui_Ice.cs	912	internal-id	-				
-ea09b37a66	ICE/Utilities/ImGuiTools/ImGui_Ice.cs	995	internal-id	-				
-2ab209d12c	ICE/Utilities/ImGuiTools/ImGui_Ice.cs	1026	translate	P1	Relic Lv. {0} / 20		宇宙工具 Lv. {0} / 20	
-4ba54ad366	ICE/Utilities/ImGuiTools/ImGui_Ice.cs	1029	translate	P1	Exp {0}: {1} / {2}		經驗值 {0}：{1} / {2}	
-d592730479	ICE/Utilities/ImGuiTools/ImGui_Ice.cs	1038	translate	P1	Type: {0}		類型：{0}	
-72fa98a3e4	ICE/Utilities/ImGuiTools/ImGui_Ice.cs	1041	translate	P1	Current: {0}		目前：{0}	
-dd037cdbb8	ICE/Utilities/ImGuiTools/ImGui_Ice.cs	1042	translate	P1	Need: {0}		需要：{0}	
-798b1c4dda	ICE/Utilities/ImGuiTools/ImGui_Ice.cs	1043	translate	P1	Max: {0}		最大：{0}	
+2efcd19217	ICE/Utilities/ImGuiTools/ImGui_Ice.cs	515	internal-id	-				
+954da8d44e	ICE/Utilities/ImGuiTools/ImGui_Ice.cs	726	internal-id	-				
+ff2d744e41	ICE/Utilities/ImGuiTools/ImGui_Ice.cs	801	internal-id	-				
+4f001b3fbf	ICE/Utilities/ImGuiTools/ImGui_Ice.cs	851	preserve	-	A			
+7e334d9936	ICE/Utilities/ImGuiTools/ImGui_Ice.cs	855	preserve	-	A			
+86c66b7854	ICE/Utilities/ImGuiTools/ImGui_Ice.cs	886	internal-id	-				
+0621612127	ICE/Utilities/ImGuiTools/ImGui_Ice.cs	908	internal-id	-				
+ea09b37a66	ICE/Utilities/ImGuiTools/ImGui_Ice.cs	991	internal-id	-				
+2ab209d12c	ICE/Utilities/ImGuiTools/ImGui_Ice.cs	1022	translate	P1	Relic Lv. {0} / 20		宇宙工具 Lv. {0} / 20	
+4ba54ad366	ICE/Utilities/ImGuiTools/ImGui_Ice.cs	1025	translate	P1	Exp {0}: {1} / {2}		經驗值 {0}：{1} / {2}	
+d592730479	ICE/Utilities/ImGuiTools/ImGui_Ice.cs	1034	translate	P1	Type: {0}		類型：{0}	
+72fa98a3e4	ICE/Utilities/ImGuiTools/ImGui_Ice.cs	1037	translate	P1	Current: {0}		目前：{0}	
+dd037cdbb8	ICE/Utilities/ImGuiTools/ImGui_Ice.cs	1038	translate	P1	Need: {0}		需要：{0}	
+798b1c4dda	ICE/Utilities/ImGuiTools/ImGui_Ice.cs	1039	translate	P1	Max: {0}		最大：{0}	
 410a6fb275	ICE/Utilities/ImGuiTools/Table_Tools.cs	33	internal-id	-				
 2093e3fce4	ICE/Utilities/ImGuiTools/Table_Tools.cs	108	internal-id	-	ui/uld/WKSMission_hr1.tex			
 86368bc3c3	ICE/Utilities/ImGuiTools/Table_Tools.cs	139	internal-id	-	ui/uld/WKSMission_hr1.tex			
