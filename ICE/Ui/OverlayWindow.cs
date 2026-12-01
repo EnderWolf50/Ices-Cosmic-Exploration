@@ -154,11 +154,11 @@ namespace ICE.Ui
 
             var modeName = C.SelectedMode switch
             {
-                ModeSelect.Standard => "Standard",
-                ModeSelect.RelicMode => "Relic Grind",
-                ModeSelect.LevelMode => "Leveling Grind",
-                ModeSelect.AgendaMode => "Cosmic Agenda",
-                ModeSelect.MissionGoldMode => "Gold Completion Grind",
+                ModeSelect.Standard => Loc.T("Standard"),
+                ModeSelect.RelicMode => Loc.T("Relic Grind"),
+                ModeSelect.LevelMode => Loc.T("Leveling Grind"),
+                ModeSelect.AgendaMode => Loc.T("Cosmic Agenda"),
+                ModeSelect.MissionGoldMode => Loc.T("Gold Completion Grind"),
                 _ => C.SelectedMode.ToString(),
             };
             ImGui.Text($"{modeName} - {SchedulerMain.State}");

@@ -64,25 +64,25 @@ namespace ICE.Ui.MainUi.ModeSelect_Modes
 
 
                     if (standard)
-                        modeType = "Standard";
+                        modeType = Loc.T("Standard");
                     else if (relicMode)
                     {
-                        modeType = "Relic Grind";
+                        modeType = Loc.T("Relic Grind");
                         modeIcon = FontAwesomeIcon.ArrowUpRightDots;
                     }
                     else if (xpLeveling)
                     {
-                        modeType = "Leveling Grind";
+                        modeType = Loc.T("Leveling Grind");
                         modeIcon = FontAwesomeIcon.Leaf;
                     }
                     else if (goldMode)
                     {
-                        modeType = "Gold Completion Grind";
+                        modeType = Loc.T("Gold Completion Grind");
                         modeIcon = FontAwesomeIcon.Trophy;
                     }
                     else if (agendaMode)
                     {
-                        modeType = "Cosmic Agenda";
+                        modeType = Loc.T("Cosmic Agenda");
                         modeIcon = FontAwesomeIcon.ClipboardList;
                     }
 
@@ -421,12 +421,12 @@ namespace ICE.Ui.MainUi.ModeSelect_Modes
         {
             return mode switch
             {
-                ModeSelect.Standard => "Standard",
-                ModeSelect.RelicMode => "Relic Grind Mode",
-                ModeSelect.LevelMode => "Leveling Mode",
+                ModeSelect.Standard => Loc.T("Standard"),
+                ModeSelect.RelicMode => Loc.T("Relic Grind Mode"),
+                ModeSelect.LevelMode => Loc.T("Leveling Mode"),
                 // ModeSelect.ScoreMode => "Scoring Mode",
-                ModeSelect.MissionGoldMode => "Gold Completion Mode",
-                ModeSelect.AgendaMode => "Cosmic Agenda Mode",
+                ModeSelect.MissionGoldMode => Loc.T("Gold Completion Mode"),
+                ModeSelect.AgendaMode => Loc.T("Cosmic Agenda Mode"),
                 _ => $"??? {mode}"
             };
         }

@@ -114,32 +114,32 @@ namespace ICE.Ui
             ImGui.Text(Loc.T("Select Mode"));
             ImGui.Separator();
 
-            if (ImGui.RadioButton("Standard", standard))
+            if (ImGui.RadioButton(Loc.Label("Standard"), standard))
             {
                 C.SelectedMode = ModeSelect.Standard;
                 C.Save();
             }
             ImGuiEx.HelpMarker(HelpInfoText(ModeSelect.Standard));
-            if (ImGui.RadioButton("Relic Grind", relicMode))
+            if (ImGui.RadioButton(Loc.Label("Relic Grind"), relicMode))
             {
                 C.SelectedMode = ModeSelect.RelicMode;
                 C.Save();
             }
             ImGuiEx.HelpMarker(HelpInfoText(ModeSelect.RelicMode));
 
-            if (ImGui.RadioButton("Leveling Grind", xpLeveling))
+            if (ImGui.RadioButton(Loc.Label("Leveling Grind"), xpLeveling))
             {
                 C.SelectedMode = ModeSelect.LevelMode;
                 C.Save();
             }
             ImGuiEx.HelpMarker(HelpInfoText(ModeSelect.LevelMode));
-            if (ImGui.RadioButton("Gold Completion Grind", goldMode))
+            if (ImGui.RadioButton(Loc.Label("Gold Completion Grind"), goldMode))
             {
                 C.SelectedMode = ModeSelect.MissionGoldMode;
                 C.Save();
             }
             ImGuiEx.HelpMarker(HelpInfoText(ModeSelect.MissionGoldMode));
-            if (ImGui.RadioButton("Agenda Mode", agendaMode))
+            if (ImGui.RadioButton(Loc.Label("Agenda Mode"), agendaMode))
             {
                 C.SelectedMode = ModeSelect.AgendaMode;
                 C.Save();
@@ -151,20 +151,20 @@ namespace ICE.Ui
             return mode switch
             {
                 ModeSelect.Standard =>
-                    "Standard Mode \n" +
+                    Loc.T("Standard Mode") + " \n" +
                     Loc.T("-> Used to select which missions you want to grind. It'll priortize in the following order by default:\n") +
                     Loc.T("-> Critical -> Provisional [Sequence/Timed/Weather] -> Standard [A->D] -> Mastery (if applicable)\n") +
                     Loc.T("-> Select which missions you want to do, and go at it.\n") +
                     Loc.T("-> If you would like to change the priority, set it in Settings -> Mission Priority"),
                 ModeSelect.LevelMode =>
-                    "Leveling Grind\n" +
+                    Loc.T("Leveling Grind") + "\n" +
                     Loc.T("-> Will automatically select which mission is the best for leveling your current class based on what level bracket you're in\n") +
                     Loc.T("-> These are hand picked by me, and determined by the time it takes to complete it\n") +
                     Loc.T("-> For crafters it's whatever missions take the least amount of progress") +
                     Loc.T("-> For gathering, it's whatever is the least pain to do w/ the minimum amount of skills\n") +
                     Loc.T("**These will automatically set settings for using these modes temporarily**"),
                 ModeSelect.RelicMode =>
-                    "Relic Grind\n" +
+                    Loc.T("Relic Grind") + "\n" +
                     Loc.T("-> Automatically select which missions that are best to finish up your relic\n") +
                     Loc.T("-> These are weighed based on what is needed to complete the tool to the next step\n") +
                     Loc.T("-> If you want to only do certain missions, enable the option and select which ones you want to do"),
@@ -174,7 +174,7 @@ namespace ICE.Ui
                     Loc.T("Really is the \"I want to do this order of things\" kind of thing.\n") +
                     Loc.T("Note. I'm not responsible if you leave this on and get banned for it. I'm not one for leaving things at their pc, but people are watching always. Keep this in mind"),
                 ModeSelect.MissionGoldMode =>
-                    "Gold Completion Mode\n" +
+                    Loc.T("Gold Completion Mode") + "\n" +
                     Loc.T("-> Will automatically pick all the missions that you do not have currently gold, AND ONLY THOSE MISSIONS.\n") +
                     Loc.T("-> If it is apart of a sequence chain, it will grab the mission that are needed previously to help complete it, and the missions post if necessary\n") +
                     Loc.T("-> If it runs out of missions to reroll, it will just continually swap tabs until the mission is available (via provisional or critical)\n") +

@@ -37,8 +37,8 @@ namespace ICE.Ui.MainUi
                 if (ImGui_Ice.Sidebar_CollaspableHeader(Loc.T("Cosmic Helper"), SidebarTabs.CosmicHelper, icon: FontAwesomeIcon.ListAlt))
                 {
                     ImGui_Ice.DrawSelectable_Icon(FontAwesomeIcon.List, Loc.T("Mission Setup"), WindowSelection.MissionSetup);
-                    ImGui_Ice.DrawSelectable_Icon(FontAwesomeIcon.ClipboardList, "Cosmic Agenda", WindowSelection.CosmicAgenda);
-                    ImGui_Ice.DrawSelectable_Icon(FontAwesomeIcon.Trophy, "Expedition Log", WindowSelection.ExpeditionLogs);
+                    ImGui_Ice.DrawSelectable_Icon(FontAwesomeIcon.ClipboardList, Loc.T("Cosmic Agenda"), WindowSelection.CosmicAgenda);
+                    ImGui_Ice.DrawSelectable_Icon(FontAwesomeIcon.Trophy, Loc.T("Expedition Log"), WindowSelection.ExpeditionLogs);
                 }
                 if (ImGui_Ice.Sidebar_CollaspableHeader(Loc.T("Planet Selection"), SidebarTabs.PlanetSelection, FontAwesomeIcon.Moon))
                 {

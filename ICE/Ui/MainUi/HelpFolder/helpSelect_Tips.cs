@@ -24,7 +24,7 @@ namespace ICE.Ui.MainUi.HelpFolder
             {
                 Help_Selection.Welcome => Loc.T("Welcome"),
                 Help_Selection.ModeSelection => Loc.T("Mode Selection"),
-                Help_Selection.AgendaMode => "Cosmic Agenda",
+                Help_Selection.AgendaMode => Loc.T("Cosmic Agenda"),
                 _ => tipSelected.ToString()
             };
         }

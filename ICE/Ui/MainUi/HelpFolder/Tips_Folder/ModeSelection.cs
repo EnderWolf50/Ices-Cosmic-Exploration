@@ -14,31 +14,31 @@ namespace ICE.Ui.MainUi.HelpFolder.Tips_Folder
 
             if (ImGui.BeginTabBar("Mode Selection Info"))
             {
-                if (ImGui.BeginTabItem("Standard"))
+                if (ImGui.BeginTabItem(Loc.Label("Standard")))
                 {
                     StandardMode();
                     ImGui.EndTabItem();
                 }
 
-                if (ImGui.BeginTabItem("Relic Grind"))
+                if (ImGui.BeginTabItem(Loc.Label("Relic Grind")))
                 {
                     RelicGrind();
                     ImGui.EndTabItem();
                 }
 
-                if (ImGui.BeginTabItem("Leveling Mode"))
+                if (ImGui.BeginTabItem(Loc.Label("Leveling Mode")))
                 {
                     LevelingMode();
                     ImGui.EndTabItem();
                 }
 
-                if (ImGui.BeginTabItem("Gold Completion Grind"))
+                if (ImGui.BeginTabItem(Loc.Label("Gold Completion Grind")))
                 {
                     GoldCompletion();
                     ImGui.EndTabItem();
                 }
 
-                if (ImGui.BeginTabItem("Agenda Mode"))
+                if (ImGui.BeginTabItem(Loc.Label("Agenda Mode")))
                 {
                     ImGui.EndTabItem();
                 }
@@ -50,7 +50,7 @@ namespace ICE.Ui.MainUi.HelpFolder.Tips_Folder
         private static void StandardMode()
         {
             ImGui.Dummy(new(0, 5));
-            ImGuiEx.IconWithText(FontAwesomeIcon.List, "Standard");
+            ImGuiEx.IconWithText(FontAwesomeIcon.List, Loc.T("Standard"));
             ImGui.TextWrapped(
                 Loc.T("The most straightforward mode. Standard runs only the missions you have enabled ") +
                 Loc.T("for your current class — you pick what you want done, and it handles the rest."));
@@ -67,7 +67,7 @@ namespace ICE.Ui.MainUi.HelpFolder.Tips_Folder
         private static void RelicGrind()
         {
             ImGui.Dummy(new(0, 5));
-            ImGuiEx.IconWithText(FontAwesomeIcon.ArrowUpRightDots, "Relic Grind");
+            ImGuiEx.IconWithText(FontAwesomeIcon.ArrowUpRightDots, Loc.T("Relic Grind"));
 
             ImGui.TextWrapped(
                 Loc.T("A mode designed to automate mission selection for relic progression with minimal intervention. ") +
@@ -88,7 +88,7 @@ namespace ICE.Ui.MainUi.HelpFolder.Tips_Folder
         public static void GoldCompletion()
         {
             ImGui.Dummy(new(0, 5));
-            ImGuiEx.IconWithText(FontAwesomeIcon.Trophy, "Gold Completion");
+            ImGuiEx.IconWithText(FontAwesomeIcon.Trophy, Loc.T("Gold Completion"));
 
             ImGui.TextWrapped(
                 Loc.T("A very direct mode of aiming to get a gold completion of every single mission that is not currently gold-completed.") +
@@ -104,7 +104,7 @@ namespace ICE.Ui.MainUi.HelpFolder.Tips_Folder
         public static void LevelingMode()
         {
             ImGui.Dummy(new(0, 5));
-            ImGuiEx.IconWithText(FontAwesomeIcon.Leaf, "Leveling Mode");
+            ImGuiEx.IconWithText(FontAwesomeIcon.Leaf, Loc.T("Leveling Mode"));
 
             ImGui.TextWrapped(Loc.T("A mode designed around selecting the best missions that give both the most experience, while also") +
                 Loc.T("choosing the missions that can be done the quickest. These are all completed on bronze completion (aka the fastest you can complete a mission)") +
@@ -129,7 +129,7 @@ namespace ICE.Ui.MainUi.HelpFolder.Tips_Folder
         public static void CosmicAgenda()
         {
             ImGui.Dummy(new(0, 5));
-            ImGuiEx.IconWithText(FontAwesomeIcon.ClipboardList, "Cosmic Agenda | Agenda Mode");
+            ImGuiEx.IconWithText(FontAwesomeIcon.ClipboardList, Loc.T("Cosmic Agenda | Agenda Mode"));
 
             ImGui.TextWrapped(Loc.T("The mode to help combine (most) of the other modes into one little playlist so you can set and forget.") +
                 Loc.T("The purpose of this is to allow you to organize when and what order you want to do things"));

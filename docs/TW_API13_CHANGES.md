@@ -57,6 +57,7 @@ Evidence for the 7.3 values:
 - Lumina columns: byte offsets read from both Lumina.Excel builds, the `.exh` column tables of the Taiwan data, and upstream's own 7.3 code in ICE 0.0.73.39 (`9c95ac3`). `ICE/Api13/SheetCompat.cs` quotes them per field.
 - Signatures in `AgentWKSMissionEx`, scanned in the Taiwan `ffxiv_dx11.exe`: `GetCriticalMissions` 1 hit, `JobIndexToClassJobId` 1 hit, `GetMasterMissions` 0 hits, and the `WKSAetheryte` static address 1 hit. Only the aethernet path that API 13 disables reads that address.
 - `ShopExchangeItem`: a Taiwan client dump of the Phaenna booklet exchange, with two rows (mount 47336 for 60 booklets, booklet 47343 for 100 tokens 47594). The row count stays at index 3. Owned quantity 698 follows the same two-entry shift, but the dump showed only zeros there.
+- Kept-English decisions (the user's sheet): the mode and feature names now show in Traditional Chinese wherever ICE draws them: Cosmic Agenda 宇宙行程, Cosmic Agenda Mode 宇宙行程模式, Agenda 行程, Agenda Mode 行程模式, Standard 標準, Standard Mode 標準模式, Relic Grind 反覆強化工具, Relic Mode 工具強化模式, Leveling Grind 反覆練等, Gold Completion Grind 刷金牌完成度, Gold Completion Mode 金牌完成模式, Expedition Log 探索記錄, Stellar Hand 宇宙穩手, Dronebit 無人機晶片. The mode radio buttons (`Ui/MainWindow.cs`) and the mode help tabs (`Ui/MainUi/HelpFolder/Tips_Folder/ModeSelection.cs`) go through `Loc.Label`, so their English IDs stay; the mode headers, the agenda mode combo, the overlay mode text, the help list and the sidebar entries go through `Loc.T`; `{0} Mode` became `{0}模式`. Names derived from those decisions for the variants the sheet did not list: Leveling Mode 練等模式, Relic Grind Mode 反覆強化工具模式, Gold Completion 金牌完成. `Raphael` stays as the user's rendering.
 
 ## Build and package
 
@@ -98,6 +99,7 @@ Pending, each needing an in-game check:
 4. The mission timeout from `WKSMissionInfomation` text node 23, upstream's 7.3 check.
 5. Dependent plugins (vnavmesh, Lifestream, Artisan, AutoHook) at their API 13 versions.
 6. The Traditional Chinese interface: with Dalamud's language `tw`, the sidebar, settings pages, mode help, `/ice help`, the stop notifications, the mission table and its filters, mission setup, Cosmic Agenda, Expedition Log, the overlay, mission details, the help pages, the gather, character, priority and shop settings show Chinese; after switching Dalamud to English they show English again (window titles, table column labels, mission notes and jokes, set once when built, follow after a reload).
+7. The kept-English decisions: with Dalamud's language `tw`, the mode radio buttons and their help markers, the help window's mode tabs, the mode headers on Mission Setup and Cosmic Agenda, the agenda table's mode combo, the overlay mode text and the sidebar (宇宙行程, 探索記錄, 無人機晶片設定) show the decided names, and switching mode still selects the right mode; with English, the same places show the original English.
 
 ## Rebase policy
 

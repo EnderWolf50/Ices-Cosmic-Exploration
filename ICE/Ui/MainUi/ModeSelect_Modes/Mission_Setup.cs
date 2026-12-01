@@ -76,25 +76,25 @@ namespace ICE.Ui.MainUi.ModeSelect_Modes
 
 
                 if (standard)
-                    modeType = "Standard";
+                    modeType = Loc.T("Standard");
                 else if (relicMode)
                 {
-                    modeType = "Relic Grind";
+                    modeType = Loc.T("Relic Grind");
                     modeIcon = FontAwesomeIcon.ArrowUpRightDots;
                 }
                 else if (xpLeveling)
                 {
-                    modeType = "Leveling Grind";
+                    modeType = Loc.T("Leveling Grind");
                     modeIcon = FontAwesomeIcon.Leaf;
                 }
                 else if (goldMode)
                 {
-                    modeType = "Gold Completion Grind";
+                    modeType = Loc.T("Gold Completion Grind");
                     modeIcon = FontAwesomeIcon.Trophy;
                 }
                 else if (agendaMode)
                 {
-                    modeType = "Cosmic Agenda";
+                    modeType = Loc.T("Cosmic Agenda");
                     modeIcon = FontAwesomeIcon.ClipboardList;
                 }
 
