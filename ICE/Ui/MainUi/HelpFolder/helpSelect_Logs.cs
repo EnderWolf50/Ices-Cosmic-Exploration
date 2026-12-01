@@ -20,12 +20,12 @@ namespace ICE.Ui.MainUi.HelpFolder
                 if (!headerChild.Success) return; // Ensures that it was loaded properly before continuing.
                 if (ImGui.BeginTabBar("Ice Log Tabs"))
                 {
-                    if (ImGui.BeginTabItem(Loc.T("Main Logs")))
+                    if (ImGui.BeginTabItem(Loc.Label("Main Logs")))
                     {
                         LogHelperViewer();
                         ImGui.EndTabItem();
                     }
-                    if (ImGui.BeginTabItem(Loc.T("Destination Logs")))
+                    if (ImGui.BeginTabItem(Loc.Label("Destination Logs")))
                     {
                         DestinationLogViewer();
                         ImGui.EndTabItem();
@@ -38,7 +38,7 @@ namespace ICE.Ui.MainUi.HelpFolder
 
         public static void Draw_Debug()
         {
-            if (ImGui.Button(Loc.T("Copy logs to clipboard") + "###Copy logs to clipboard"))
+            if (ImGui.Button(Loc.Label("Copy logs to clipboard")))
             {
                 LogSystem.CopyToClipboard();
             }
@@ -52,7 +52,7 @@ namespace ICE.Ui.MainUi.HelpFolder
             ImGui.InputTextWithHint("##LogSearch", Loc.T("Search logs..."), ref searchFilter, 256);
 
             ImGui.SameLine();
-            if (ImGui.Button(Loc.T("Copy Logs")))
+            if (ImGui.Button(Loc.Label("Copy Logs")))
             {
                 LogSystem.CopyToClipboard();
             }
@@ -175,7 +175,7 @@ namespace ICE.Ui.MainUi.HelpFolder
                     Table_VertCenterText($"{log.Distance}");
 
                     ImGui.TableNextColumn();
-                    if (ImGui.Button(Loc.T("Copy Info")))
+                    if (ImGui.Button(Loc.Label("Copy Info")))
                     {
                         var clipboardText = new StringBuilder();
                         clipboardText.AppendLine($"Start: X: {log.PlayerStart.X:N2}, Y: {log.PlayerStart.Y:N2}, Z: {log.PlayerStart.Z:N2}");

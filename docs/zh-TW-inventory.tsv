@@ -7,10 +7,11 @@ d6102a4cd1	ICE/Api13/AddonDump.cs	24	log	-	# {0} AtkValuesCount={1} game={2} tim
 eb808b980c	ICE/Api13/AddonDump.cs	41	preserve	-	{0}\t{1}\t{2}			
 eb1b101eb9	ICE/Api13/AddonDump.cs	44	internal-id	-	api13-{0}-{1:yyyyMMdd-HHmmss}.txt			
 e3ac14da10	ICE/Api13/AddonDump.cs	46	log	-	[ICE API13] Dumped {0} AtkValues of {1} to {2}			
-03a43d8aa6	ICE/Api13/ContentGate.cs	34	preserve	-	{0} ({1})			
-161760323b	ICE/Api13/ContentGate.cs	36	log	-	[ICE API13] Hiding moons this client has not released: {0}			
-afe704770a	ICE/Api13/ContentGate.cs	36	preserve	-	, 			
-02bdc51efa	ICE/Api13/ContentGate.cs	42	log	-	[ICE API13] Could not read TerritoryType; showing every moon.			
+b994f5af28	ICE/Api13/ContentGate.cs	28	log	-	[ICE API13] Could not read Item; hiding Dronebit controls.			
+03a43d8aa6	ICE/Api13/ContentGate.cs	42	preserve	-	{0} ({1})			
+161760323b	ICE/Api13/ContentGate.cs	44	log	-	[ICE API13] Hiding moons this client has not released: {0}			
+afe704770a	ICE/Api13/ContentGate.cs	44	preserve	-	, 			
+02bdc51efa	ICE/Api13/ContentGate.cs	50	log	-	[ICE API13] Could not read TerritoryType; showing every moon.			
 0fcb00d557	ICE/Api13/IpcProbe.cs	37	internal-id	-	Name			
 2019baf8b1	ICE/Api13/IpcProbe.cs	45	parser	-	%m			
 d82b6512bc	ICE/Api13/IpcProbe.cs	45	parser	-	%p			
@@ -3388,7 +3389,6 @@ ae9215f6d0	ICE/Ui/MainUi/HelpFolder/Tips_Folder/Welcome.cs	18	translate	P1	Or ju
 664debeacb	ICE/Ui/MainUi/HelpFolder/helpSelect_Logs.cs	23	translate	P1	Main Logs		主要記錄	
 33e9a7309e	ICE/Ui/MainUi/HelpFolder/helpSelect_Logs.cs	28	translate	P1	Destination Logs	Destination=目的地#Addon:6605:0;Destination=航線#Addon:13606:0;Destination=貼上至#Addon:15497:0	目的地記錄	
 97b734b3a9	ICE/Ui/MainUi/HelpFolder/helpSelect_Logs.cs	41	translate	P1	Copy logs to clipboard		將日誌複製到剪貼簿	
-0bfc271441	ICE/Ui/MainUi/HelpFolder/helpSelect_Logs.cs	41	internal-id	-				
 74cc57bfb6	ICE/Ui/MainUi/HelpFolder/helpSelect_Logs.cs	52	internal-id	-				
 2cd3eb6111	ICE/Ui/MainUi/HelpFolder/helpSelect_Logs.cs	52	translate	P1	Search logs...		搜尋記錄…	
 404a3ba4c2	ICE/Ui/MainUi/HelpFolder/helpSelect_Logs.cs	55	translate	P1	Copy Logs		複製記錄	
@@ -5905,21 +5905,22 @@ c9efc0b4a5	ICE/Utilities/ImGuiTools/ImGui_Ice.cs	37	preserve	-	ICE.Resources.Gre
 744528d521	ICE/Utilities/ImGuiTools/ImGui_Ice.cs	41	preserve	-	ICE.Resources.GreyscaleJobs.FSH.png			
 65e24fbecf	ICE/Utilities/ImGuiTools/ImGui_Ice.cs	42	preserve	-	ICE.Resources.GreyscaleJobs.Default.png			
 bbcc3de5ca	ICE/Utilities/ImGuiTools/ImGui_Ice.cs	169	internal-id	-				
-95c66d3301	ICE/Utilities/ImGuiTools/ImGui_Ice.cs	222	internal-id	-				
-2efcd19217	ICE/Utilities/ImGuiTools/ImGui_Ice.cs	515	internal-id	-				
-954da8d44e	ICE/Utilities/ImGuiTools/ImGui_Ice.cs	726	internal-id	-				
-ff2d744e41	ICE/Utilities/ImGuiTools/ImGui_Ice.cs	801	internal-id	-				
-4f001b3fbf	ICE/Utilities/ImGuiTools/ImGui_Ice.cs	851	preserve	-	A			
-7e334d9936	ICE/Utilities/ImGuiTools/ImGui_Ice.cs	855	preserve	-	A			
-86c66b7854	ICE/Utilities/ImGuiTools/ImGui_Ice.cs	886	internal-id	-				
-0621612127	ICE/Utilities/ImGuiTools/ImGui_Ice.cs	908	internal-id	-				
-ea09b37a66	ICE/Utilities/ImGuiTools/ImGui_Ice.cs	991	internal-id	-				
-2ab209d12c	ICE/Utilities/ImGuiTools/ImGui_Ice.cs	1022	translate	P1	Relic Lv. {0} / 20		宇宙工具 Lv. {0} / 20	
-4ba54ad366	ICE/Utilities/ImGuiTools/ImGui_Ice.cs	1025	translate	P1	Exp {0}: {1} / {2}		經驗值 {0}：{1} / {2}	
-d592730479	ICE/Utilities/ImGuiTools/ImGui_Ice.cs	1034	translate	P1	Type: {0}		類型：{0}	
-72fa98a3e4	ICE/Utilities/ImGuiTools/ImGui_Ice.cs	1037	translate	P1	Current: {0}		目前：{0}	
-dd037cdbb8	ICE/Utilities/ImGuiTools/ImGui_Ice.cs	1038	translate	P1	Need: {0}		需要：{0}	
-798b1c4dda	ICE/Utilities/ImGuiTools/ImGui_Ice.cs	1039	translate	P1	Max: {0}		最大：{0}	
+9203905fd5	ICE/Utilities/ImGuiTools/ImGui_Ice.cs	221	internal-id	-	###{0}			
+ccad587504	ICE/Utilities/ImGuiTools/ImGui_Ice.cs	221	internal-id	-	##{0}_{1}			
+2efcd19217	ICE/Utilities/ImGuiTools/ImGui_Ice.cs	512	internal-id	-				
+954da8d44e	ICE/Utilities/ImGuiTools/ImGui_Ice.cs	723	internal-id	-				
+ff2d744e41	ICE/Utilities/ImGuiTools/ImGui_Ice.cs	798	internal-id	-				
+4f001b3fbf	ICE/Utilities/ImGuiTools/ImGui_Ice.cs	848	preserve	-	A			
+7e334d9936	ICE/Utilities/ImGuiTools/ImGui_Ice.cs	852	preserve	-	A			
+86c66b7854	ICE/Utilities/ImGuiTools/ImGui_Ice.cs	883	internal-id	-				
+0621612127	ICE/Utilities/ImGuiTools/ImGui_Ice.cs	905	internal-id	-				
+ea09b37a66	ICE/Utilities/ImGuiTools/ImGui_Ice.cs	988	internal-id	-				
+2ab209d12c	ICE/Utilities/ImGuiTools/ImGui_Ice.cs	1019	translate	P1	Relic Lv. {0} / 20		宇宙工具 Lv. {0} / 20	
+4ba54ad366	ICE/Utilities/ImGuiTools/ImGui_Ice.cs	1022	translate	P1	Exp {0}: {1} / {2}		經驗值 {0}：{1} / {2}	
+d592730479	ICE/Utilities/ImGuiTools/ImGui_Ice.cs	1031	translate	P1	Type: {0}		類型：{0}	
+72fa98a3e4	ICE/Utilities/ImGuiTools/ImGui_Ice.cs	1034	translate	P1	Current: {0}		目前：{0}	
+dd037cdbb8	ICE/Utilities/ImGuiTools/ImGui_Ice.cs	1035	translate	P1	Need: {0}		需要：{0}	
+798b1c4dda	ICE/Utilities/ImGuiTools/ImGui_Ice.cs	1036	translate	P1	Max: {0}		最大：{0}	
 410a6fb275	ICE/Utilities/ImGuiTools/Table_Tools.cs	33	internal-id	-				
 2093e3fce4	ICE/Utilities/ImGuiTools/Table_Tools.cs	108	internal-id	-	ui/uld/WKSMission_hr1.tex			
 86368bc3c3	ICE/Utilities/ImGuiTools/Table_Tools.cs	139	internal-id	-	ui/uld/WKSMission_hr1.tex			

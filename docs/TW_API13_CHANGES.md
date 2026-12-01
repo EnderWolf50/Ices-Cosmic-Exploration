@@ -9,9 +9,11 @@
 
 ## Changes
 
-- Hide Cosmodrome controls when the loaded game data lacks Dronebits. The API 13 registry checks for released `TerritoryType` rows and both named Dronebit `Item` rows for that moon. The sidebar, restored shop tab, live overlay, mission priority and table, agenda selectors and saved rows, and debug buttons use that availability. The image row draws its label on the left if the icon is missing or still loading. Localize the copy-logs button and the mission-priority reorder headers with the existing `tw` catalog.
+- Hide Cosmodrome controls when the loaded game data lacks Dronebits. The API 13 registry checks for released `TerritoryType` rows and both named Dronebit `Item` rows for that moon. The sidebar, restored shop tab, live overlay, mission priority and table, agenda selectors and saved rows, and debug buttons use that availability. The image row keeps its label beside the icon's space if the icon is missing or still loading. Localize the copy-logs button and the mission-priority reorder headers with the existing `tw` catalog.
 
   The last upstream API 13 build (`9c95ac3`) had no Dronebit row. Upstream added it in `4f27d25` and added the outside-hub bypass and registry-based per-hub check in `a567f15`. The API 13 registry already filters unfinished moons, but the bypass did not consult it. The localization commit `8a67942` wrapped the existing label. A Lumina read of the installed Taiwan sqpack found empty names on `Item` 49170/49171, absent rows 50414/50415, zero `PlaceName` on `TerritoryType` 1310/1319, and both resolution variants of icon 65138 absent. The deployed `ICE.dll` (SHA-256 `f4c7b48160e3ef64e09e97bdcb4747ca850384d85a651e3d88adfeab5b186300`) already embeds `Dronebit Settings` → `Dronebit 設定`. On a missing icon, the old renderer called `SameLine()` after the full-width selectable, moving the label beyond the sidebar's clip rect.
+
+- `ContentGate.HasDronebitItems` catches a failed `Item` read like `ReleasedMoons` does and then hides the Dronebit controls. The sidebar's image rows draw upstream's layout again and reserve the icon's space with a `Dummy` while it loads, so the label no longer jumps and every row keeps one height; with `tw` their selectable ID is the tab, not the translated label. The Logs tabs and buttons use `Loc.Label`, so the English IDs stay upstream's and the `tw` IDs do not follow the translation.
 
 Committed on `api13-latest`: `7dcdf25` is the port and `ba1232f` the AutoHook preset change.
 

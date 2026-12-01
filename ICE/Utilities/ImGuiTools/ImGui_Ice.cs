@@ -218,8 +218,8 @@ public static partial class ImGui_Ice
 
         float width = ImGui.GetContentRegionAvail().X;
 
-        // Invisible selectable as the clickable area (scaled height)
-        if (ImGui.Selectable($"##{label}_{tab.ToString()}", isSelected, ImGuiSelectableFlags.None, new Vector2(width, 25 * scale)))
+        string selectableId = Loc.IsTraditionalChinese ? $"###{tab}" : $"##{label}_{tab.ToString()}";
+        if (ImGui.Selectable(selectableId, isSelected, ImGuiSelectableFlags.None, new Vector2(width, 25 * scale)))
         {
             C.SelectedTab = tab;
             C.SaveDebounced();
@@ -242,20 +242,17 @@ public static partial class ImGui_Ice
             );
         }
 
-        var textPosition = ImGui.GetItemRectMin() + new Vector2(8 * scale, 4 * scale);
+        // Upstream's layout: the icon at (8, 4) and the label beside it. While the icon is still loading,
+        // a Dummy of the icon's size keeps the label in place and the row as tall as one with the icon.
+        ImGui.SetCursorScreenPos(ImGui.GetItemRectMin() + new Vector2(8 * scale, 4 * scale));
+        Vector2 imageSize = new Vector2(25 * scale, 25 * scale);
         if (Svc.Texture.TryGetFromGameIcon(iconId, out var iconImage)
             && iconImage.TryGetWrap(out var image, out _))
-        {
-            ImGui.SetCursorScreenPos(textPosition);
-            Vector2 imageSize = new Vector2(25 * scale, 25 * scale);
             ImGui.Image(image.Handle, imageSize);
-            ImGui.SameLine();
-            ImGui.TextUnformatted(label);
-        }
         else
-        {
-            ImGui.GetWindowDrawList().AddText(textPosition, ImGui.GetColorU32(ImGuiCol.Text), label);
-        }
+            ImGui.Dummy(imageSize);
+        ImGui.SameLine();
+        ImGui.TextUnformatted(label);
     }
     public static bool DrawStyledImageButton(IDalamudTextureWrap? icon, Vector2 size, bool enabled = true)
     {

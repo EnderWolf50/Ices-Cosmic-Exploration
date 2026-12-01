@@ -14,6 +14,8 @@ internal static class Loc
     private static IReadOnlyDictionary<string, string>? catalog;
     private static volatile bool active;
 
+    public static bool IsTraditionalChinese => active;
+
     public static void Init(IDalamudPluginInterface pluginInterface)
     {
         Dispose();
@@ -54,6 +56,15 @@ internal static class Loc
             return english;
 
         return suffix < 0 ? translated : translated + english[suffix..];
+    }
+
+    // For a label that is also an ImGui ID (window, tab, popup, combo item, header): the English stays
+    // exactly as it was, so English IDs and saved window state do not change; the translation keeps the
+    // English as its ID, so it stays stable while the language is tw.
+    public static string Label(string english)
+    {
+        var translated = T(english);
+        return ReferenceEquals(translated, english) || translated == english ? english : translated + "###" + english;
     }
 
     public static string F(string englishTemplate, params object?[] args) =>
