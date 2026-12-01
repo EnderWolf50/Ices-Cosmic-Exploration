@@ -588,7 +588,7 @@ ad24f26ec0	ICE/Scheduler/Tasks/Task_CheckMissions.cs	116	internal-id	-	Recheck s
 1bbaddd20c	ICE/Scheduler/Tasks/Task_CheckMissions.cs	173	log	-	Current TerritoryID: {0}			
 72ee944495	ICE/Scheduler/Tasks/Task_CheckMissions.cs	306	log	-	We're missing a mission from the config, please report back so I can fix this.\n			
 ed8f963e0a	ICE/Scheduler/Tasks/Task_CheckMissions.cs	307	log	-	MissionID: {0} | Job (First) {1} | Rank: {2}	Job=特職技能#Addon:684:0;Job=特職#Addon:804:0		
-bbf3d50f51	ICE/Scheduler/Tasks/Task_CheckMissions.cs	315	translate	P0	"""Only selected missions"" is enabled for Relic Grind, but no selected missions match your current job. Please select missions for this job, switch jobs, or disable the option."		反覆強化工具已啟用「僅所選任務」，但沒有符合目前職業的所選任務。請為此職業選擇任務、切換職業，或停用此選項。	
+bbf3d50f51	ICE/Scheduler/Tasks/Task_CheckMissions.cs	315	translate	P0	"""Only selected missions"" is enabled for Relic Grind, but no selected missions match your current job. Please select missions for this job, switch jobs, or disable the option."		強化工具已啟用「僅所選任務」，但沒有符合目前職業的所選任務。請為此職業選擇任務、切換職業，或停用此選項。	
 299c85fd36	ICE/Scheduler/Tasks/Task_CheckMissions.cs	315	preserve	-	[I.C.E.]			
 1a31d5ba78	ICE/Scheduler/Tasks/Task_CheckMissions.cs	323	log	-	We currently have no viable missions... which is odd. Please make sure you have some enabled, or report back if this is incorrect\n			
 ebf33f6aae	ICE/Scheduler/Tasks/Task_CheckMissions.cs	324	log	-	Config Mode: {0} | Mode going into this: {1}			
@@ -3320,7 +3320,7 @@ a2be653602	ICE/Ui/InfoWindow.cs	81	internal-id	-	IceGatherProfile_eyJJZCI6MCwiTm
 0893f5a990	ICE/Ui/MainUi/HelpFolder/Tips_Folder/ModeSelection.cs	13	translate	P1	Depending on what you want / what your goal is, these all serve all different functions.		依照你想做的事／目標不同，它們各有不同的用途。	
 92333e651a	ICE/Ui/MainUi/HelpFolder/Tips_Folder/ModeSelection.cs	15	internal-id	-	Mode Selection Info			
 e36d18a1ac	ICE/Ui/MainUi/HelpFolder/Tips_Folder/ModeSelection.cs	17	translate	P1	Standard		標準	kept-English decision
-91d7df3bc3	ICE/Ui/MainUi/HelpFolder/Tips_Folder/ModeSelection.cs	23	translate	P1	Relic Grind		反覆強化工具	kept-English decision
+91d7df3bc3	ICE/Ui/MainUi/HelpFolder/Tips_Folder/ModeSelection.cs	23	translate	P1	Relic Grind		強化工具	kept-English decision
 892f63d8cc	ICE/Ui/MainUi/HelpFolder/Tips_Folder/ModeSelection.cs	29	translate	P1	Leveling Mode		練等模式	kept-English decision
 b4df84785d	ICE/Ui/MainUi/HelpFolder/Tips_Folder/ModeSelection.cs	35	translate	P1	Gold Completion Grind		刷金星完成度	kept-English decision
 5e15a6e37a	ICE/Ui/MainUi/HelpFolder/Tips_Folder/ModeSelection.cs	41	translate	P1	Agenda Mode		行程模式	kept-English decision
@@ -3334,7 +3334,7 @@ bb26496c35	ICE/Ui/MainUi/HelpFolder/Tips_Folder/ModeSelection.cs	60	translate	P1
 060223761f	ICE/Ui/MainUi/HelpFolder/Tips_Folder/ModeSelection.cs	62	translate	P1	Basic missions (Ranks D→A) will only pull from the class you started on. 	Basic Missions=基礎任務#Addon:16748:0;!pull=開怪#glossary	基礎任務（D→A 階）只會從你開始時所用的職業選取。	
 4b8baa5850	ICE/Ui/MainUi/HelpFolder/Tips_Folder/ModeSelection.cs	63	translate	P1	Provisional missions (Weather, Timed, and Sequence) and Red Alerts will be picked up 	Provisional Missions=臨時任務#Addon:16749:0;Weather=天氣#Addon:8555:0	臨時任務（天氣限定、時間限定與連續任務）以及緊急任務，會在任務之間	
 e505df1d89	ICE/Ui/MainUi/HelpFolder/Tips_Folder/ModeSelection.cs	64	translate	P1	between missions — enable the multi-class setting to allow switching classes for these as well.		順便接取——啟用多職業設定即可讓這些任務也能切換職業。	
-5a2db08ebe	ICE/Ui/MainUi/HelpFolder/Tips_Folder/ModeSelection.cs	70	translate	P1	Relic Grind		反覆強化工具	kept-English decision
+5a2db08ebe	ICE/Ui/MainUi/HelpFolder/Tips_Folder/ModeSelection.cs	70	translate	P1	Relic Grind		強化工具	kept-English decision
 b896a56b2a	ICE/Ui/MainUi/HelpFolder/Tips_Folder/ModeSelection.cs	73	translate	P1	A mode designed to automate mission selection for relic progression with minimal intervention. 	Mission Selection=任務領取#Addon:16746:0	此模式能在最少介入下，為宇宙工具進度自動化任務領取。	
 891c2de29e	ICE/Ui/MainUi/HelpFolder/Tips_Folder/ModeSelection.cs	74	translate	P1	It scans all available missions, evaluates the experience each one provides, and picks whichever 		它會掃描所有可接的任務，評估每個任務提供的經驗值，並挑選	
 ea01f5c55e	ICE/Ui/MainUi/HelpFolder/Tips_Folder/ModeSelection.cs	75	translate	P1	yields the most for your current level.		對你目前等級收益最高的任務。	
@@ -3799,7 +3799,7 @@ b7babe04b3	ICE/Ui/MainUi/ModeSelect_Modes/Cosmic_Agenda.cs	42	preserve	-
 ed7be43c38	ICE/Ui/MainUi/ModeSelect_Modes/Cosmic_Agenda.cs	47	internal-id	-	Agenda Mode: Tabs			
 72479c2032	ICE/Ui/MainUi/ModeSelect_Modes/Cosmic_Agenda.cs	49	translate	P1	Current Agenda		目前的行程	
 72cc12efd3	ICE/Ui/MainUi/ModeSelect_Modes/Cosmic_Agenda.cs	67	translate	P1	Standard		標準	kept-English decision
-8ed9988ac3	ICE/Ui/MainUi/ModeSelect_Modes/Cosmic_Agenda.cs	70	translate	P1	Relic Grind		反覆強化工具	kept-English decision
+8ed9988ac3	ICE/Ui/MainUi/ModeSelect_Modes/Cosmic_Agenda.cs	70	translate	P1	Relic Grind		強化工具	kept-English decision
 f6682cd53c	ICE/Ui/MainUi/ModeSelect_Modes/Cosmic_Agenda.cs	75	translate	P1	Leveling Grind		反覆練等	kept-English decision
 8a2636e3d4	ICE/Ui/MainUi/ModeSelect_Modes/Cosmic_Agenda.cs	80	translate	P1	Gold Completion Grind		刷金星完成度	kept-English decision
 7ad9c2e10e	ICE/Ui/MainUi/ModeSelect_Modes/Cosmic_Agenda.cs	85	translate	P1	Cosmic Agenda		宇宙行程	kept-English decision
@@ -3963,7 +3963,7 @@ bdfb9d061d	ICE/Ui/MainUi/ModeSelect_Modes/Mission_Setup.cs	39	game-data	-	Machin
 ed3fbe6411	ICE/Ui/MainUi/ModeSelect_Modes/Mission_Setup.cs	46	game-data	-	Pictomancer	Pictomancer=繪靈法師#ClassJob:42:0		
 a2aad26596	ICE/Ui/MainUi/ModeSelect_Modes/Mission_Setup.cs	61	internal-id	-				
 c98754a19d	ICE/Ui/MainUi/ModeSelect_Modes/Mission_Setup.cs	79	translate	P1	Standard		標準	kept-English decision
-ddad7b6df9	ICE/Ui/MainUi/ModeSelect_Modes/Mission_Setup.cs	82	translate	P1	Relic Grind		反覆強化工具	kept-English decision
+ddad7b6df9	ICE/Ui/MainUi/ModeSelect_Modes/Mission_Setup.cs	82	translate	P1	Relic Grind		強化工具	kept-English decision
 208e5208f9	ICE/Ui/MainUi/ModeSelect_Modes/Mission_Setup.cs	87	translate	P1	Leveling Grind		反覆練等	kept-English decision
 dc9de0b75e	ICE/Ui/MainUi/ModeSelect_Modes/Mission_Setup.cs	92	translate	P1	Gold Completion Grind		刷金星完成度	kept-English decision
 a9812baa02	ICE/Ui/MainUi/ModeSelect_Modes/Mission_Setup.cs	97	translate	P1	Cosmic Agenda		宇宙行程	kept-English decision
@@ -4013,8 +4013,8 @@ b3d7f6ff7d	ICE/Ui/MainUi/ModeSelect_Modes/Mission_Setup.cs	299	translate	P1	\t- 
 ff2dd39439	ICE/Ui/MainUi/ModeSelect_Modes/Mission_Setup.cs	300	translate	P1	"3: This will take prio over ""Stop @ Relic Turnin"", in the sense that if you have both enabled, it will turnin vs stop. And continue about it's day\n"		3：這會優先於「可繳交宇宙工具時停止」，也就是兩者都啟用時，會繳交而不是停止，然後繼續做事\n	
 f084ef8766	ICE/Ui/MainUi/ModeSelect_Modes/Mission_Setup.cs	301	translate	P1	4: If you're on a crafting class, it will return you back to the stop you were crafting post turnin. \n		4：若你是製作職業，繳交後會帶你回到原本製作的地點。\n	
 f075643b31	ICE/Ui/MainUi/ModeSelect_Modes/Mission_Setup.cs	302	translate	P1	\t- This is optional, you can disable it at your own free will, I just like this so I can just go back to an isolated area of my choosing		\t- 這是可選的，你可以隨意停用，我只是喜歡這樣可以回到我自己選的偏僻地點	
-80927bc00c	ICE/Ui/MainUi/ModeSelect_Modes/Mission_Setup.cs	307	translate	P1	Relic Mode: Allow Red Alerts		工具強化模式：允許緊急任務	
-cc3ce27b17	ICE/Ui/MainUi/ModeSelect_Modes/Mission_Setup.cs	314	translate	P1	Relic Mode: Only Enabled		工具強化模式：只做已啟用的	
+80927bc00c	ICE/Ui/MainUi/ModeSelect_Modes/Mission_Setup.cs	307	translate	P1	Relic Mode: Allow Red Alerts		強化工具模式：允許緊急任務	
+cc3ce27b17	ICE/Ui/MainUi/ModeSelect_Modes/Mission_Setup.cs	314	translate	P1	Relic Mode: Only Enabled		強化工具模式：只做已啟用的	
 d79c5160ad	ICE/Ui/MainUi/ModeSelect_Modes/Mission_Setup.cs	319	translate	P1	Open Job Swap Settings	!Job=特職技能#Addon:684:0;!Job=特職#Addon:804:0	開啟職業切換設定	
 fb05073337	ICE/Ui/MainUi/ModeSelect_Modes/Mission_Setup.cs	324	translate	P1	Save Current Mission Preset	Preset=預設#Addon:14686:0;Preset=預設樣式#Addon:15020:0	儲存目前的任務預設	
 2d50173090	ICE/Ui/MainUi/ModeSelect_Modes/Mission_Setup.cs	326	internal-id	-	Preset Save Editor			
@@ -5063,7 +5063,7 @@ dae39bf7f5	ICE/Ui/MainWindow.cs	34	preserve	-	https://ko-fi.com/ice643269
 9c0f979161	ICE/Ui/MainWindow.cs	102	translate	P1	Hehe		嘿嘿	
 7d40c0e95c	ICE/Ui/MainWindow.cs	114	translate	P1	Select Mode		選擇模式	
 380783a98b	ICE/Ui/MainWindow.cs	117	translate	P1	Standard		標準	kept-English decision
-2d110ea11b	ICE/Ui/MainWindow.cs	123	translate	P1	Relic Grind		反覆強化工具	kept-English decision
+2d110ea11b	ICE/Ui/MainWindow.cs	123	translate	P1	Relic Grind		強化工具	kept-English decision
 212fe5f50f	ICE/Ui/MainWindow.cs	130	translate	P1	Leveling Grind		反覆練等	kept-English decision
 8365c741e6	ICE/Ui/MainWindow.cs	136	translate	P1	Gold Completion Grind		刷金星完成度	kept-English decision
 924088bbae	ICE/Ui/MainWindow.cs	142	translate	P1	Agenda Mode		行程模式	kept-English decision
@@ -5080,7 +5080,7 @@ e0120efd8a	ICE/Ui/MainWindow.cs	162	translate	P1	-> These are hand picked by me,
 52d513fd0b	ICE/Ui/MainWindow.cs	163	translate	P1	-> For crafters it's whatever missions take the least amount of progress		-> 製作職業選所需進展最少的任務	
 f9661f7038	ICE/Ui/MainWindow.cs	164	translate	P1	-> For gathering, it's whatever is the least pain to do w/ the minimum amount of skills\n		-> 採集職業選用最少技能、最不痛苦的任務\n	
 bc0a4c3a86	ICE/Ui/MainWindow.cs	165	translate	P1	**These will automatically set settings for using these modes temporarily**		**這些模式會暫時自動套用對應的設定**	
-71e5189162	ICE/Ui/MainWindow.cs	167	translate	P1	Relic Grind		反覆強化工具	
+71e5189162	ICE/Ui/MainWindow.cs	167	translate	P1	Relic Grind		強化工具	
 283a557ce3	ICE/Ui/MainWindow.cs	167	preserve	-	\n			
 af372bf4a1	ICE/Ui/MainWindow.cs	168	translate	P1	-> Automatically select which missions that are best to finish up your relic\n		-> 自動選擇最適合完成宇宙工具的任務\n	
 2625052557	ICE/Ui/MainWindow.cs	169	translate	P1	-> These are weighed based on what is needed to complete the tool to the next step\n		-> 依工具升到下一階段所需的內容加權\n	
@@ -5115,7 +5115,7 @@ b1ca59a954	ICE/Ui/OverlayWindow.cs	126	translate	P1	Change mode		變更模式
 85a6f553fe	ICE/Ui/OverlayWindow.cs	149	translate	P1	Stop Drone Finder		停止 Drone 搜尋	
 b9123aad6e	ICE/Ui/OverlayWindow.cs	149	translate	P1	Run Drone Finder		執行 Drone 搜尋	
 b86a7db7ca	ICE/Ui/OverlayWindow.cs	157	translate	P1	Standard		標準	kept-English decision
-c13f9805f7	ICE/Ui/OverlayWindow.cs	158	translate	P1	Relic Grind		反覆強化工具	kept-English decision
+c13f9805f7	ICE/Ui/OverlayWindow.cs	158	translate	P1	Relic Grind		強化工具	kept-English decision
 b2d2548732	ICE/Ui/OverlayWindow.cs	159	translate	P1	Leveling Grind		反覆練等	kept-English decision
 1ffb14ce6c	ICE/Ui/OverlayWindow.cs	160	translate	P1	Cosmic Agenda		宇宙行程	kept-English decision
 ac339a4803	ICE/Ui/OverlayWindow.cs	161	translate	P1	Gold Completion Grind		刷金星完成度	kept-English decision
