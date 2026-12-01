@@ -3347,7 +3347,7 @@ c83b9718f5	ICE/Ui/MainUi/HelpFolder/Tips_Folder/ModeSelection.cs	78	translate	P1
 88c9f590db	ICE/Ui/MainUi/HelpFolder/Tips_Folder/ModeSelection.cs	83	translate	P1	Auxesia - Rank VII Max		Auxesia - 最高 Rank VII	
 d14f2d6fdb	ICE/Ui/MainUi/HelpFolder/Tips_Folder/ModeSelection.cs	84	translate	P1	So make sure that you're on the correct planet to accomodate for the exp that you need		所以請確認你在正確的星球上，以取得需要的經驗值	
 6cc47b9165	ICE/Ui/MainUi/HelpFolder/Tips_Folder/ModeSelection.cs	85	translate	P1	and to allow for completion your relic.		並能完成你的宇宙工具。	
-1f16b9017d	ICE/Ui/MainUi/HelpFolder/Tips_Folder/ModeSelection.cs	91	translate	P1	Gold Completion		金牌完成	kept-English decision
+1f16b9017d	ICE/Ui/MainUi/HelpFolder/Tips_Folder/ModeSelection.cs	91	translate	P1	Gold Completion		完成金牌	kept-English decision
 32a8323e54	ICE/Ui/MainUi/HelpFolder/Tips_Folder/ModeSelection.cs	94	translate	P1	A very direct mode of aiming to get a gold completion of every single mission that is not currently gold-completed.		非常直接的模式，目標是讓每個尚未達成金星的任務都達成金星。	
 4967fd3be3	ICE/Ui/MainUi/HelpFolder/Tips_Folder/ModeSelection.cs	95	translate	P1	Removed the need of selecting each mission that you want to do, and will automatically pick->choose the missions based on		不必逐一選擇要做的任務，會依照	
 9c148cf2aa	ICE/Ui/MainUi/HelpFolder/Tips_Folder/ModeSelection.cs	96	translate	P1	the priority that you currently have set.		你目前設定的優先順序自動挑選任務。	
@@ -3856,9 +3856,9 @@ a1f5928314	ICE/Ui/MainUi/ModeSelect_Modes/Cosmic_Agenda.cs	385	preserve	-	{0}
 73a00b5df3	ICE/Ui/MainUi/ModeSelect_Modes/Cosmic_Agenda.cs	393	preserve	-	{0}			
 3244d2abdc	ICE/Ui/MainUi/ModeSelect_Modes/Cosmic_Agenda.cs	410	translate	P1	You currently don't have any profiles saved! Please either make one and save, or import if you would like to populate this listing		你目前沒有任何已儲存的設定檔！請建立一個並儲存，或是匯入來填入此列表	
 ed59f2c7f9	ICE/Ui/MainUi/ModeSelect_Modes/Cosmic_Agenda.cs	424	translate	P1	Standard		標準	kept-English decision
-3c65b5e50b	ICE/Ui/MainUi/ModeSelect_Modes/Cosmic_Agenda.cs	425	translate	P1	Relic Grind Mode		反覆強化工具模式	kept-English decision
+3c65b5e50b	ICE/Ui/MainUi/ModeSelect_Modes/Cosmic_Agenda.cs	425	translate	P1	Relic Grind Mode		強化工具模式	kept-English decision
 c5741e08f4	ICE/Ui/MainUi/ModeSelect_Modes/Cosmic_Agenda.cs	426	translate	P1	Leveling Mode		練等模式	kept-English decision
-975a07a325	ICE/Ui/MainUi/ModeSelect_Modes/Cosmic_Agenda.cs	428	translate	P1	Gold Completion Mode		金牌完成模式	kept-English decision
+975a07a325	ICE/Ui/MainUi/ModeSelect_Modes/Cosmic_Agenda.cs	428	translate	P1	Gold Completion Mode		完成金牌模式	kept-English decision
 acb69daf7a	ICE/Ui/MainUi/ModeSelect_Modes/Cosmic_Agenda.cs	429	translate	P1	Cosmic Agenda Mode		宇宙行程模式	kept-English decision
 15560ade1e	ICE/Ui/MainUi/ModeSelect_Modes/Cosmic_Agenda.cs	430	preserve	-	??? {0}			
 58126ffa8c	ICE/Ui/MainUi/ModeSelect_Modes/Cosmic_Agenda.cs	439	preserve	-	CosmicAgendaDragDrop			
@@ -5089,7 +5089,7 @@ d2d052e2da	ICE/Ui/MainWindow.cs	170	translate	P1	-> If you want to only do certa
 de2189d59a	ICE/Ui/MainWindow.cs	173	translate	P1	Or if you wanted to do the relic on WVR -> Then farm score on BTN -> Farm credits on BSM\n		或是先做裁縫師的宇宙工具 -> 再用園藝師刷分數 -> 再用鍛造師刷信用點數\n	
 8173f078e9	ICE/Ui/MainWindow.cs	174	translate	P1	"Really is the ""I want to do this order of things"" kind of thing.\n"		就是「我想照這個順序做事」的那種東西。\n	
 24b2900100	ICE/Ui/MainWindow.cs	175	translate	P1	Note. I'm not responsible if you leave this on and get banned for it. I'm not one for leaving things at their pc, but people are watching always. Keep this in mind		注意：若你開著這個掛機而被停權，我概不負責。我不是會離開電腦掛著的人，但總是有人在看。請記住這點	
-22c328e6a7	ICE/Ui/MainWindow.cs	177	translate	P1	Gold Completion Mode		金牌完成模式	
+22c328e6a7	ICE/Ui/MainWindow.cs	177	translate	P1	Gold Completion Mode		完成金牌模式	
 5319456f64	ICE/Ui/MainWindow.cs	177	preserve	-	\n			
 e6bd4cfcdb	ICE/Ui/MainWindow.cs	178	translate	P1	-> Will automatically pick all the missions that you do not have currently gold, AND ONLY THOSE MISSIONS.\n		-> 會自動選出所有目前未達成金星的任務，而且「只有」這些任務。\n	
 8990563d72	ICE/Ui/MainWindow.cs	179	translate	P1	-> If it is apart of a sequence chain, it will grab the mission that are needed previously to help complete it, and the missions post if necessary\n		-> 若屬於連續任務，會接取完成它所需的前置任務，必要時也會接後續任務\n	
