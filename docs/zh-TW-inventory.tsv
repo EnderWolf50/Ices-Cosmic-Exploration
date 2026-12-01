@@ -3322,7 +3322,7 @@ a2be653602	ICE/Ui/InfoWindow.cs	81	internal-id	-	IceGatherProfile_eyJJZCI6MCwiTm
 e36d18a1ac	ICE/Ui/MainUi/HelpFolder/Tips_Folder/ModeSelection.cs	17	translate	P1	Standard		標準	kept-English decision
 91d7df3bc3	ICE/Ui/MainUi/HelpFolder/Tips_Folder/ModeSelection.cs	23	translate	P1	Relic Grind		反覆強化工具	kept-English decision
 892f63d8cc	ICE/Ui/MainUi/HelpFolder/Tips_Folder/ModeSelection.cs	29	translate	P1	Leveling Mode		練等模式	kept-English decision
-b4df84785d	ICE/Ui/MainUi/HelpFolder/Tips_Folder/ModeSelection.cs	35	translate	P1	Gold Completion Grind		刷金牌完成度	kept-English decision
+b4df84785d	ICE/Ui/MainUi/HelpFolder/Tips_Folder/ModeSelection.cs	35	translate	P1	Gold Completion Grind		刷金星完成度	kept-English decision
 5e15a6e37a	ICE/Ui/MainUi/HelpFolder/Tips_Folder/ModeSelection.cs	41	translate	P1	Agenda Mode		行程模式	kept-English decision
 dff3775495	ICE/Ui/MainUi/HelpFolder/Tips_Folder/ModeSelection.cs	53	translate	P1	Standard		標準	kept-English decision
 e52bce72a2	ICE/Ui/MainUi/HelpFolder/Tips_Folder/ModeSelection.cs	55	translate	P1	The most straightforward mode. Standard runs only the missions you have enabled 		最直接的模式。「標準」只會執行你為目前職業啟用的任務	
@@ -3347,7 +3347,7 @@ c83b9718f5	ICE/Ui/MainUi/HelpFolder/Tips_Folder/ModeSelection.cs	78	translate	P1
 88c9f590db	ICE/Ui/MainUi/HelpFolder/Tips_Folder/ModeSelection.cs	83	translate	P1	Auxesia - Rank VII Max		Auxesia - 最高 Rank VII	
 d14f2d6fdb	ICE/Ui/MainUi/HelpFolder/Tips_Folder/ModeSelection.cs	84	translate	P1	So make sure that you're on the correct planet to accomodate for the exp that you need		所以請確認你在正確的星球上，以取得需要的經驗值	
 6cc47b9165	ICE/Ui/MainUi/HelpFolder/Tips_Folder/ModeSelection.cs	85	translate	P1	and to allow for completion your relic.		並能完成你的宇宙工具。	
-1f16b9017d	ICE/Ui/MainUi/HelpFolder/Tips_Folder/ModeSelection.cs	91	translate	P1	Gold Completion		完成金牌	kept-English decision
+1f16b9017d	ICE/Ui/MainUi/HelpFolder/Tips_Folder/ModeSelection.cs	91	translate	P1	Gold Completion		達成金星	kept-English decision
 32a8323e54	ICE/Ui/MainUi/HelpFolder/Tips_Folder/ModeSelection.cs	94	translate	P1	A very direct mode of aiming to get a gold completion of every single mission that is not currently gold-completed.		非常直接的模式，目標是讓每個尚未達成金星的任務都達成金星。	
 4967fd3be3	ICE/Ui/MainUi/HelpFolder/Tips_Folder/ModeSelection.cs	95	translate	P1	Removed the need of selecting each mission that you want to do, and will automatically pick->choose the missions based on		不必逐一選擇要做的任務，會依照	
 9c148cf2aa	ICE/Ui/MainUi/HelpFolder/Tips_Folder/ModeSelection.cs	96	translate	P1	the priority that you currently have set.		你目前設定的優先順序自動挑選任務。	
@@ -3801,7 +3801,7 @@ ed7be43c38	ICE/Ui/MainUi/ModeSelect_Modes/Cosmic_Agenda.cs	47	internal-id	-	Agen
 72cc12efd3	ICE/Ui/MainUi/ModeSelect_Modes/Cosmic_Agenda.cs	67	translate	P1	Standard		標準	kept-English decision
 8ed9988ac3	ICE/Ui/MainUi/ModeSelect_Modes/Cosmic_Agenda.cs	70	translate	P1	Relic Grind		反覆強化工具	kept-English decision
 f6682cd53c	ICE/Ui/MainUi/ModeSelect_Modes/Cosmic_Agenda.cs	75	translate	P1	Leveling Grind		反覆練等	kept-English decision
-8a2636e3d4	ICE/Ui/MainUi/ModeSelect_Modes/Cosmic_Agenda.cs	80	translate	P1	Gold Completion Grind		刷金牌完成度	kept-English decision
+8a2636e3d4	ICE/Ui/MainUi/ModeSelect_Modes/Cosmic_Agenda.cs	80	translate	P1	Gold Completion Grind		刷金星完成度	kept-English decision
 7ad9c2e10e	ICE/Ui/MainUi/ModeSelect_Modes/Cosmic_Agenda.cs	85	translate	P1	Cosmic Agenda		宇宙行程	kept-English decision
 972681a711	ICE/Ui/MainUi/ModeSelect_Modes/Cosmic_Agenda.cs	89	translate	P1	{0} Mode		{0}模式	
 4051232d13	ICE/Ui/MainUi/ModeSelect_Modes/Cosmic_Agenda.cs	99	translate	P1	Mode Selection		模式選擇	
@@ -3858,7 +3858,7 @@ a1f5928314	ICE/Ui/MainUi/ModeSelect_Modes/Cosmic_Agenda.cs	385	preserve	-	{0}
 ed59f2c7f9	ICE/Ui/MainUi/ModeSelect_Modes/Cosmic_Agenda.cs	424	translate	P1	Standard		標準	kept-English decision
 3c65b5e50b	ICE/Ui/MainUi/ModeSelect_Modes/Cosmic_Agenda.cs	425	translate	P1	Relic Grind Mode		強化工具模式	kept-English decision
 c5741e08f4	ICE/Ui/MainUi/ModeSelect_Modes/Cosmic_Agenda.cs	426	translate	P1	Leveling Mode		練等模式	kept-English decision
-975a07a325	ICE/Ui/MainUi/ModeSelect_Modes/Cosmic_Agenda.cs	428	translate	P1	Gold Completion Mode		完成金牌模式	kept-English decision
+975a07a325	ICE/Ui/MainUi/ModeSelect_Modes/Cosmic_Agenda.cs	428	translate	P1	Gold Completion Mode		達成金星模式	kept-English decision
 acb69daf7a	ICE/Ui/MainUi/ModeSelect_Modes/Cosmic_Agenda.cs	429	translate	P1	Cosmic Agenda Mode		宇宙行程模式	kept-English decision
 15560ade1e	ICE/Ui/MainUi/ModeSelect_Modes/Cosmic_Agenda.cs	430	preserve	-	??? {0}			
 58126ffa8c	ICE/Ui/MainUi/ModeSelect_Modes/Cosmic_Agenda.cs	439	preserve	-	CosmicAgendaDragDrop			
@@ -3965,7 +3965,7 @@ a2aad26596	ICE/Ui/MainUi/ModeSelect_Modes/Mission_Setup.cs	61	internal-id	-
 c98754a19d	ICE/Ui/MainUi/ModeSelect_Modes/Mission_Setup.cs	79	translate	P1	Standard		標準	kept-English decision
 ddad7b6df9	ICE/Ui/MainUi/ModeSelect_Modes/Mission_Setup.cs	82	translate	P1	Relic Grind		反覆強化工具	kept-English decision
 208e5208f9	ICE/Ui/MainUi/ModeSelect_Modes/Mission_Setup.cs	87	translate	P1	Leveling Grind		反覆練等	kept-English decision
-dc9de0b75e	ICE/Ui/MainUi/ModeSelect_Modes/Mission_Setup.cs	92	translate	P1	Gold Completion Grind		刷金牌完成度	kept-English decision
+dc9de0b75e	ICE/Ui/MainUi/ModeSelect_Modes/Mission_Setup.cs	92	translate	P1	Gold Completion Grind		刷金星完成度	kept-English decision
 a9812baa02	ICE/Ui/MainUi/ModeSelect_Modes/Mission_Setup.cs	97	translate	P1	Cosmic Agenda		宇宙行程	kept-English decision
 b565acb63c	ICE/Ui/MainUi/ModeSelect_Modes/Mission_Setup.cs	101	translate	P1	{0} Mode		{0}模式	
 ff9fc13ca0	ICE/Ui/MainUi/ModeSelect_Modes/Mission_Setup.cs	111	translate	P1	Mode Selection		模式選擇	
@@ -5065,7 +5065,7 @@ dae39bf7f5	ICE/Ui/MainWindow.cs	34	preserve	-	https://ko-fi.com/ice643269
 380783a98b	ICE/Ui/MainWindow.cs	117	translate	P1	Standard		標準	kept-English decision
 2d110ea11b	ICE/Ui/MainWindow.cs	123	translate	P1	Relic Grind		反覆強化工具	kept-English decision
 212fe5f50f	ICE/Ui/MainWindow.cs	130	translate	P1	Leveling Grind		反覆練等	kept-English decision
-8365c741e6	ICE/Ui/MainWindow.cs	136	translate	P1	Gold Completion Grind		刷金牌完成度	kept-English decision
+8365c741e6	ICE/Ui/MainWindow.cs	136	translate	P1	Gold Completion Grind		刷金星完成度	kept-English decision
 924088bbae	ICE/Ui/MainWindow.cs	142	translate	P1	Agenda Mode		行程模式	kept-English decision
 1cf52a3f1c	ICE/Ui/MainWindow.cs	154	translate	P1	Standard Mode		標準模式	
 1bcdb39bb1	ICE/Ui/MainWindow.cs	154	preserve	-	 \n			
@@ -5089,7 +5089,7 @@ d2d052e2da	ICE/Ui/MainWindow.cs	170	translate	P1	-> If you want to only do certa
 de2189d59a	ICE/Ui/MainWindow.cs	173	translate	P1	Or if you wanted to do the relic on WVR -> Then farm score on BTN -> Farm credits on BSM\n		或是先做裁縫師的宇宙工具 -> 再用園藝師刷分數 -> 再用鍛造師刷信用點數\n	
 8173f078e9	ICE/Ui/MainWindow.cs	174	translate	P1	"Really is the ""I want to do this order of things"" kind of thing.\n"		就是「我想照這個順序做事」的那種東西。\n	
 24b2900100	ICE/Ui/MainWindow.cs	175	translate	P1	Note. I'm not responsible if you leave this on and get banned for it. I'm not one for leaving things at their pc, but people are watching always. Keep this in mind		注意：若你開著這個掛機而被停權，我概不負責。我不是會離開電腦掛著的人，但總是有人在看。請記住這點	
-22c328e6a7	ICE/Ui/MainWindow.cs	177	translate	P1	Gold Completion Mode		完成金牌模式	
+22c328e6a7	ICE/Ui/MainWindow.cs	177	translate	P1	Gold Completion Mode		達成金星模式	
 5319456f64	ICE/Ui/MainWindow.cs	177	preserve	-	\n			
 e6bd4cfcdb	ICE/Ui/MainWindow.cs	178	translate	P1	-> Will automatically pick all the missions that you do not have currently gold, AND ONLY THOSE MISSIONS.\n		-> 會自動選出所有目前未達成金星的任務，而且「只有」這些任務。\n	
 8990563d72	ICE/Ui/MainWindow.cs	179	translate	P1	-> If it is apart of a sequence chain, it will grab the mission that are needed previously to help complete it, and the missions post if necessary\n		-> 若屬於連續任務，會接取完成它所需的前置任務，必要時也會接後續任務\n	
@@ -5118,7 +5118,7 @@ b86a7db7ca	ICE/Ui/OverlayWindow.cs	157	translate	P1	Standard		標準	kept-Englis
 c13f9805f7	ICE/Ui/OverlayWindow.cs	158	translate	P1	Relic Grind		反覆強化工具	kept-English decision
 b2d2548732	ICE/Ui/OverlayWindow.cs	159	translate	P1	Leveling Grind		反覆練等	kept-English decision
 1ffb14ce6c	ICE/Ui/OverlayWindow.cs	160	translate	P1	Cosmic Agenda		宇宙行程	kept-English decision
-ac339a4803	ICE/Ui/OverlayWindow.cs	161	translate	P1	Gold Completion Grind		刷金牌完成度	kept-English decision
+ac339a4803	ICE/Ui/OverlayWindow.cs	161	translate	P1	Gold Completion Grind		刷金星完成度	kept-English decision
 d94dd4b343	ICE/Ui/OverlayWindow.cs	164	preserve	-	{0} - {1}			
 d578984765	ICE/Ui/OverlayWindow.cs	170	internal-id	-				
 9d3c09788d	ICE/Ui/OverlayWindow.cs	182	translate	P1	Stop		停止	
