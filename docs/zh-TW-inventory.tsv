@@ -3353,7 +3353,7 @@ d14f2d6fdb	ICE/Ui/MainUi/HelpFolder/Tips_Folder/ModeSelection.cs	84	translate	P1
 9c148cf2aa	ICE/Ui/MainUi/HelpFolder/Tips_Folder/ModeSelection.cs	96	translate	P1	the priority that you currently have set.		你目前設定的優先順序自動挑選任務。	
 16151a4507	ICE/Ui/MainUi/HelpFolder/Tips_Folder/ModeSelection.cs	97	translate	P1	PLEASE NOTE: that this has no other internal logic. It has no way to tell it can't do the mission due to either		請注意：這沒有其他內部邏輯。它無法判斷是否因為	
 6b082300ff	ICE/Ui/MainUi/HelpFolder/Tips_Folder/ModeSelection.cs	98	translate	P1	"a set of missing stats, no food... ect. This is just meant to be the most direct ""auto select missions that it can do""."		能力值不足、沒有食物……等原因而無法完成任務。這只是最直接的「自動選擇能做的任務」。	
-d18ffe952b	ICE/Ui/MainUi/HelpFolder/Tips_Folder/ModeSelection.cs	99	translate	P1	If you want some control over WHICH missions that you know you can do, select standard mode and choose the missions that need completed		如果想自己掌控要做「哪些」你確定能做的任務，請選擇 標準模式並選擇需要完成的任務	
+d18ffe952b	ICE/Ui/MainUi/HelpFolder/Tips_Folder/ModeSelection.cs	99	translate	P1	If you want some control over WHICH missions that you know you can do, select standard mode and choose the missions that need completed		如果想自己掌控要做「哪些」你確定能做的任務，請選擇標準模式並選擇需要完成的任務	
 ebb085735d	ICE/Ui/MainUi/HelpFolder/Tips_Folder/ModeSelection.cs	100	translate	P1	This mode also respects the settings of being able to grind off class provisionals		此模式也會遵守刷其他職業臨時任務的設定	
 fe392f0270	ICE/Ui/MainUi/HelpFolder/Tips_Folder/ModeSelection.cs	107	translate	P1	Leveling Mode		練等模式	kept-English decision
 0aff799f98	ICE/Ui/MainUi/HelpFolder/Tips_Folder/ModeSelection.cs	109	translate	P1	A mode designed around selecting the best missions that give both the most experience, while also		此模式會挑選經驗值最多、同時	
@@ -3500,7 +3500,7 @@ d9c1ee8653	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	249	trans
 11488c517a	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	249	translate	P1	Disabled		已停用	
 f236becac7	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	278	internal-id	-	##EnableMission			
 c28ac655f2	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	320	translate	P1	This mission is currently missing stuff to allow it to work. It might be planet locked, or could be just needs mapped out\n		此任務目前缺少能讓它運作的內容。可能是星球限定，或只是還需要標記路線\n	
-a35eaf09ed	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	321	translate	P1	I'll get to it when my world gets to it o/	!World=全 World#Addon:1292:0;!World=world#Addon:1570:0;!World=全世界#Addon:1571:0;!World=界內招募#Addon:10891:0;!World=World內招募#Addon:10917:0;!World=World#Addon:13634:0;!World=World名#Addon:15833:0	等我的世界輪到它的時候我就會處理 o/	reject World: the speaker's own world, not a game World
+a35eaf09ed	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	321	translate	P1	I'll get to it when my world gets to it o/	World=伺服器#glossary	等我的伺服器輪到它的時候我就會處理 o/	reject World: the speaker's own world, not a game World
 063ede3128	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	334	translate	P1	This mission doesn't have a fishing preset yet, this is your warning for this.		此任務還沒有釣魚預設，這是給你的警告。	
 50f2148717	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	340	preserve	-	Warning_Collectable			
 58f6eb54d1	ICE/Ui/MainUi/ModeSelect_Modes/CosmicTable/Mission_Table.cs	347	translate	P1	HEY! YOU DON'T HAVE COLLECTABLES UNLOCKED. YOU CAN'T DO THESE MISSIONS		嘿！你還沒解鎖收藏品。你無法進行這些任務	
